@@ -1,0 +1,45 @@
+// The owner's page: how many people come, from where, and what they wrote. The server only answers the owner's account.
+(() => {
+  const box = $("admin"), NEW = "#2b5ce6", BACK = "#eb6834", nf = n => n.toLocaleString("en-GB"); let days = 30;
+  const PAGE = { index: "My visa", study: "Lessons", cards: "Flashcards", test: "Visa test", timeline: "Timeline", notes: "Group notes", about: "About", questions: "Question pages" };
+  const country = c => { try { return c === "unknown" ? "Unknown" : new Intl.DisplayNames("en", { type: "region" }).of(c); } catch { return c; } };
+  const NAME = { page: n => PAGE[n] || n, from: n => ({ direct: "Direct or unknown", other: "Other" })[n] || n, country, device: n => n === "phone" ? "Phone" : "Computer", subject: n => SUBJECTS.find(s => s.id === n)?.label || n, stage: n => STAGES[+n]?.[1] || n };
+  const short = d => new Date(d + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+
+  // one bar for each day: new visitors below, returning ones on top
+  function chart(rows) {
+    const W = 720, H = 220, L = 34, B = 24, top = Math.max(4, ...rows.map(r => r.new + r.back)), step = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 5000, 10000].find(s => top / s <= 4) || top, max = Math.ceil(top / step) * step;
+    const w = (W - L) / rows.length, bw = Math.min(24, Math.max(3, w - 2)), y = v => (H - B) - v / max * (H - B - 12), every = Math.ceil(rows.length / 6);
+    const bar = (x, a, b, color, round) => { const y0 = y(a), y1 = y(b), h = y0 - y1; if (h <= 0) return ""; const r = round ? Math.min(4, h, bw / 2) : 0; return `<path fill="${color}" d="M${x},${y0}V${y1 + r}q0,${-r} ${r},${-r}h${bw - 2 * r}q${r},0 ${r},${r}V${y0}z"/>`; };
+    return `<div class="legend"><span><i style="background:${NEW}"></i>New</span><span><i style="background:${BACK}"></i>Returning</span></div><div class="plot"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Visitors for each day. The same numbers are in the table below.">
+      ${Array.from({ length: Math.round(max / step) + 1 }, (_, i) => `<line x1="${L}" x2="${W}" y1="${y(i * step)}" y2="${y(i * step)}" stroke="#e3e7f0"/><text x="${L - 8}" y="${y(i * step) + 4}" text-anchor="end">${nf(i * step)}</text>`).join("")}
+      ${rows.map((r, i) => { const x = L + i * w + (w - bw) / 2, both = r.new && r.back; return bar(x, 0, r.new, NEW, !r.back) + bar(x, r.new + (both ? max * 2 / (H - B - 12) : 0), r.new + r.back + (both ? max * 2 / (H - B - 12) : 0), BACK, true) + ((rows.length - 1 - i) % every === 0 ? `<text x="${x + bw / 2}" y="${H - 6}" text-anchor="${i === rows.length - 1 ? "end" : "middle"}">${short(r.day)}</text>` : "") + `<rect class="hit" data-i="${i}" x="${L + i * w}" y="0" width="${w}" height="${H - B}" fill="transparent"/>`; }).join("")}</svg><div class="tip" id="tip" hidden></div></div>
+      <details class="sub"><summary><span>Show as a table</span></summary><div class="tbl"><table><thead><tr><th>Day</th><th>New</th><th>Returning</th><th>Pages opened</th></tr></thead><tbody>${[...rows].reverse().map(r => `<tr><td>${short(r.day)}</td><td>${nf(r.new)}</td><td>${nf(r.back)}</td><td>${nf(r.page)}</td></tr>`).join("")}</tbody></table></div></details>`;
+  }
+  const list = (d, kind, title, note = "") => { const rows = d.totals.filter(r => r.kind === kind).sort((a, b) => kind === "stage" ? a.name - b.name : b.n - a.n), top = Math.max(1, ...rows.map(r => r.n)); return `<section class="card"><h3>${title}</h3>${note ? `<p class="small">${note}</p>` : ""}${rows.length ? `<ol class="rank">${rows.slice(0, 8).map(r => `<li><span>${esc(NAME[kind](r.name))}</span><b>${nf(r.n)}</b><i style="width:${100 * r.n / top}%"></i></li>`).join("")}</ol>${rows.length > 8 ? `<p class="small">and ${rows.length - 8} more</p>` : ""}` : '<p class="small mt">Nothing yet.</p>'}</section>`; };
+
+  function draw(d) {
+    const map = {}; for (const r of d.daily) (map[r.day] ||= { new: 0, back: 0, page: 0 })[r.name] = r.n;
+    const end = new Date(d.today + "T12:00:00"), rows = Array.from({ length: d.days }, (_, i) => { const k = dayKey(new Date(end.getTime() - (d.days - 1 - i) * DAY_MS)); return { day: k, new: 0, back: 0, page: 0, ...map[k] }; });
+    const sum = f => rows.reduce((t, r) => t + f(r), 0), t = rows.at(-1), tile = (v, l) => `<div><strong>${nf(v)}</strong><span>${l}</span></div>`;
+    box.innerHTML = `<div class="head"><h1>Site numbers</h1><button class="round" id="again" aria-label="Load again">${icon("refresh-cw")}</button></div>
+      <div class="nums four">${tile(d.online, "online now")}${tile(t.new + t.back, "visitors today")}${tile(sum(r => r.new), `new people, ${d.days} days`)}${tile(d.accounts, `accounts, ${nf(d.joined)} new`)}</div>
+      <section style="margin-top:28px"><div class="seg" role="group" aria-label="Period" style="max-width:24rem">${[7, 30, 90].map(n => `<button data-days="${n}" aria-pressed="${n === d.days}">${n} days</button>`).join("")}</div>
+      <div class="card mt"><h2>Visitors each day</h2>${sum(r => r.new + r.back) ? chart(rows) : '<p class="small mt">No visits in this period yet.</p>'}</div></section>
+      <section style="margin-top:20px"><div class="ranks">${list(d, "page", "Pages opened")}${list(d, "from", "Where they came from", "Telegram and WhatsApp often hide this. A link with ?via=telegram at the end is counted by that name.")}${list(d, "subject", "Degrees chosen")}${list(d, "stage", "Stages chosen")}${list(d, "country", "Countries")}${list(d, "device", "Phone or computer")}</div></section>
+      <section><h2>Messages</h2><div class="stack mt" id="msgs">${d.messages.length ? d.messages.map(m => `<div class="card"><p class="small">${esc({ question: "Test questions", news: "Something new", mistake: "A mistake", other: "Other" }[m.kind])}${m.subject ? `, ${esc(NAME.subject(m.subject))}` : ""}. ${short(m.sent)}</p><p style="white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 12px">${esc(m.body)}</p><button class="btn btn--small" data-del="${esc(m.id)}">Delete</button></div>`).join("") : '<p class="small">Nobody has written yet.</p>'}</div></section>
+      <section><h2>Email updates</h2>${d.emails.length ? `<div class="card stack mt"><p><b>${nf(d.emails.length)}</b> ${d.emails.length === 1 ? "person wants" : "people want"} updates.</p><p class="small">Paste the addresses into BCC, so people don’t see each other. If somebody asks you to stop, remove them here.</p><div class="row"><button class="btn btn--small" id="copy">Copy all addresses</button></div><details class="sub"><summary><span>Show the list</span></summary><ul class="mails">${d.emails.map(m => `<li><span><b>${esc(m.email)}</b><span class="small">Since ${short(m.since)}</span></span><button class="btn btn--small" data-stop="${esc(m.id)}" aria-label="Remove ${esc(m.email)}">Remove</button></li>`).join("")}</ul></details></div>` : '<p class="small mt">Nobody has asked for updates yet.</p>'}</section>`;
+    $("again").onclick = get; box.querySelectorAll("[data-days]").forEach(b => b.onclick = () => { days = +b.dataset.days; get(); });
+    box.querySelectorAll("[data-del]").forEach(b => b.onclick = async () => { if (!confirm("Delete this message?")) return; await Account.send("DELETE", "message?id=" + b.dataset.del); get(); });
+    box.querySelectorAll("[data-stop]").forEach(b => b.onclick = async () => { if (!confirm("Stop updates for this person and delete the address?")) return; await Account.send("DELETE", "updates?id=" + b.dataset.stop); get(); });
+    if ($("copy")) $("copy").onclick = async ev => { const b = ev.currentTarget; try { await navigator.clipboard.writeText(d.emails.map(m => m.email).join(", ")); b.textContent = "Copied"; } catch { b.textContent = "Not copied. Open the list instead"; } };
+    const tip = $("tip"), plot = box.querySelector(".plot"); plot?.addEventListener("pointermove", ev => { const h = ev.target.closest?.(".hit"); if (!h) return; const r = rows[+h.dataset.i], a = h.getBoundingClientRect(), p = plot.getBoundingClientRect(); tip.hidden = false; tip.innerHTML = `<b>${short(r.day)}</b><br>${nf(r.new)} new<br>${nf(r.back)} returning`; tip.style.left = Math.min(p.width - 130, Math.max(0, a.left - p.left - 50)) + "px"; }); plot?.addEventListener("pointerleave", () => { tip.hidden = true; });
+  }
+  async function get() {
+    const r = await Account.send("GET", "numbers?days=" + days).catch(() => ({}));
+    if (r.status === 200) return draw(r);
+    if (r.status === 401) { box.innerHTML = '<h1>Site numbers</h1><p class="lead">Only for the owner of this site.</p><div class="card stack mt2" data-account="Sign in" data-plain style="max-width:26rem" hidden></div>'; return Account.paint(); }
+    box.innerHTML = `<h1>Site numbers</h1><p class="lead">${r.status === 403 ? "This account isn’t the owner’s." : "The numbers didn’t load. Try again in a minute."}</p>`;
+  }
+  document.addEventListener("server", () => { if (document.body.dataset.server === "on") get(); else box.innerHTML = '<h1>Site numbers</h1><p class="lead">The database isn’t connected yet.</p>'; });
+})();

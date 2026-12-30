@@ -1,0 +1,418 @@
+{
+"label":"Physics",
+"topics":[
+"Mechanics",
+"Energy & Work",
+"Electricity",
+"Waves & Optics",
+"Heat & Matter",
+"Modern & Units"
+],
+"cards":[
+{
+"id":"c5bdae463",
+"t":1,
+"q":"What is the difference between potential energy and kinetic energy?",
+"a":"Potential energy is stored energy due to position or state, such as a book on a high shelf. Kinetic energy is the energy of a moving object, such as a rolling ball. As an object falls, its potential energy converts into kinetic energy.",
+"w":"Energy changes form between stored and moving states without disappearing.",
+"s":0,
+"r":1
+},
+{
+"id":"c0ef62e87",
+"t":1,
+"q":"What is gravitational potential energy and how is it expressed?",
+"a":"Gravitational potential energy is the energy an object stores because of its height above the ground. It is expressed as PE = mgh, where m is mass in kg, g is gravity (9.8 m/s^2), and h is height in meters.",
+"w":"Lifting a heavier object or lifting it higher stores more energy.",
+"s":0,
+"r":1
+},
+{
+"id":"cf82a43f1",
+"t":0,
+"q":"Explain Newton's first law of motion with a real life example.",
+"a":"An object stays at rest or keeps moving at a constant velocity unless a net external force acts on it. For example, passengers lurch forward when a moving bus brakes suddenly because their bodies tend to keep moving.",
+"w":"This property of resisting changes in motion is called inertia.",
+"s":0,
+"r":1
+},
+{
+"id":"cc81dd888",
+"t":0,
+"q":"State Newton's three laws of motion.",
+"a":"First law: an object stays at rest or moves at a constant velocity unless acted on by a net external force. Second law: net force equals mass times acceleration (F = ma). Third law: every action has an equal and opposite reaction.",
+"w":"These three laws form the foundation of classical mechanics.",
+"s":0,
+"r":1
+},
+{
+"id":"c965c8680",
+"t":0,
+"q":"Define acceleration due to gravity and state its numerical value on Earth.",
+"a":"Acceleration due to gravity (g) is the constant rate at which a freely falling object speeds up under Earth's gravitational pull, ignoring air resistance. Its standard value near Earth's surface is 9.8 m/s^2 (often rounded to 10 m/s^2).",
+"w":"In a vacuum, heavy and light objects fall at the same acceleration.",
+"s":0,
+"r":1
+},
+{
+"id":"c757898fa",
+"t":0,
+"q":"What is force and what is its formula?",
+"a":"Force is a push or pull that can change an object's motion or shape. It is calculated by F = ma (mass times acceleration) and measured in newtons (N).",
+"w":"One newton is the force needed to accelerate 1 kg by 1 m/s^2.",
+"s":0,
+"r":1
+},
+{
+"id":"c25a17806",
+"t":0,
+"q":"What is mechanics in physics?",
+"a":"Mechanics is the branch of physics that studies the motion of objects and the forces that cause or change that motion. It includes kinematics (describing motion) and dynamics (relating motion to forces).",
+"w":"Mechanics explains everything from falling objects to bridges and vehicles.",
+"s":0,
+"r":1
+},
+{
+"id":"c19a73552",
+"t":0,
+"q":"What is centrifugal force?",
+"a":"Centrifugal force is the outward feeling experienced by an object moving in a circular path. It is an apparent force caused by inertia, while the real inward pull keeping the object in a circle is centripetal force.",
+"w":"When a car turns sharply, your body wants to keep going straight.",
+"s":0,
+"r":1
+},
+{
+"id":"cfc429e80",
+"t":0,
+"q":"What is torque and what is its formula?",
+"a":"Torque is the turning effect of a force around a pivot point. It is calculated as T = F * r (force times perpendicular distance from the pivot) and measured in newton-meters (N m).",
+"w":"A longer wrench gives more torque with the same hand force.",
+"s":0,
+"r":1
+},
+{
+"id":"cebdc7989",
+"t":4,
+"q":"Define stress and strain and state how they differ.",
+"a":"Stress is the internal force applied per unit cross-sectional area (Stress = F / A, in pascals). Strain is the ratio of change in length to original length (Strain = delta L / L) and has no unit. Stress is the cause; strain is the resulting deformation.",
+"w":"Comparing stress to strain tells you how stiff a material is.",
+"s":0,
+"r":1
+},
+{
+"id":"c7c143cb4",
+"t":0,
+"q":"What is the difference between a dead load and a live load?",
+"a":"A dead load is a permanent, fixed weight on a structure, such as the weight of walls, floors, and roof beams. A live load is a temporary or moving weight, such as people, furniture, or vehicles.",
+"w":"Structures must safely support both their own weight and changing loads.",
+"s":0,
+"r":1
+},
+{
+"id":"c48f2bb11",
+"t":1,
+"q":"What is power, its formula, and its SI unit?",
+"a":"Power is the rate at which work is done or energy is transferred. Its formula is P = W / t (or P = V * I in electricity), and its SI unit is the watt (W), where 1 W equals 1 joule per second.",
+"w":"Two machines can do the same work, but the faster one has higher power.",
+"s":0,
+"r":1
+},
+{
+"id":"c406ee3cf",
+"t":3,
+"q":"State the wave speed formula and define each variable.",
+"a":"The wave speed formula is v = f * lambda. Here v is wave speed (m/s), f is frequency in hertz (waves per second), and lambda is wavelength in meters (distance between two adjacent crests).",
+"w":"If a wave's speed stays fixed, higher frequency means shorter wavelength.",
+"s":0,
+"r":1
+},
+{
+"id":"c00899754",
+"t":4,
+"q":"State the first law of thermodynamics.",
+"a":"Energy cannot be created or destroyed, only converted from one form to another. In formula form, delta U = Q - W, meaning the change in internal energy equals heat added minus work done by the system.",
+"w":"It is simply the law of conservation of energy applied to heat.",
+"s":0,
+"r":1
+},
+{
+"id":"c6fd2f32c",
+"t":2,
+"q":"Explain Ohm's law.",
+"a":"Ohm's law states that the current through a conductor is directly proportional to the voltage across it, provided temperature stays constant. It is written as V = I * R, where V is voltage, I is current, and R is resistance.",
+"w":"Doubling the voltage across a fixed resistor doubles the current.",
+"s":0,
+"r":1
+},
+{
+"id":"cdcec75b7",
+"t":2,
+"q":"What is the difference between electric current and voltage?",
+"a":"Voltage (in volts) is the electrical potential difference that pushes charge through a circuit. Current (in amperes) is the actual rate of flow of electric charge past a point.",
+"w":"Think of voltage as water pressure and current as the flow rate of water.",
+"s":0,
+"r":1
+},
+{
+"id":"c48eecdfc",
+"t":2,
+"q":"What is electrical resistance?",
+"a":"Resistance is the opposition a material offers to the flow of electric current. It is measured in ohms and depends on the material, length, thickness, and temperature of the conductor.",
+"w":"Higher resistance means less current flows for the same voltage.",
+"s":0,
+"r":1
+},
+{
+"id":"c832ac41a",
+"t":2,
+"q":"What is a short circuit?",
+"a":"A short circuit happens when an unintended low-resistance path forms between two points of different voltage. Because resistance is very low, a dangerously large current flows, which can cause overheating or fire.",
+"w":"By I = V / R, tiny resistance creates huge current.",
+"s":0,
+"r":1
+},
+{
+"id":"caeeb7c87",
+"t":2,
+"q":"What is the difference between a circuit breaker and a fuse?",
+"a":"Both protect circuits by cutting off excessive current. A fuse has a thin metal wire that melts once and must be replaced, while a circuit breaker is a switch that trips open and can be reset and reused.",
+"w":"Circuit breakers give reusable protection against overloads and short circuits.",
+"s":0,
+"r":1
+},
+{
+"id":"c05555a41",
+"t":0,
+"q":"A force of 20 N acts on a 5 kg object. Find its acceleration.",
+"a":"Using a = F / m: a = 20 / 5 = 4 m/s^2.",
+"w":"Divide net force in newtons by mass in kilograms to get acceleration.",
+"s":1,
+"r":1
+},
+{
+"id":"c386f43e2",
+"t":0,
+"q":"Find the force needed to accelerate a 6 kg mass at 3 m/s^2.",
+"a":"Using F = m * a: F = 6 * 3 = 18 N.",
+"w":"Force grows in direct proportion to both mass and acceleration.",
+"s":1,
+"r":1
+},
+{
+"id":"c0d147e22",
+"t":4,
+"q":"A pressure of 50 Pa acts on an area of 4 m^2. Find the force.",
+"a":"Since P = F / A, we rearrange to F = P * A. F = 50 * 4 = 200 N.",
+"w":"Pressure is force spread over area, so multiplying back gives total force.",
+"s":1,
+"r":1
+},
+{
+"id":"c43de95e3",
+"t":1,
+"q":"A constant force of 30 N pushes a box 5 m in the direction of the force. Find the work done.",
+"a":"Using W = F * d: W = 30 * 5 = 150 J.",
+"w":"Work is done only when a force moves an object through a distance.",
+"s":1,
+"r":1
+},
+{
+"id":"c88d28c1d",
+"t":4,
+"q":"A wire of original length 2 m stretches by 0.04 m. Find the strain.",
+"a":"Using Strain = extension / original length: Strain = 0.04 / 2 = 0.02 (no unit).",
+"w":"Both lengths are in meters, so the units cancel out.",
+"s":1,
+"r":1
+},
+{
+"id":"c20b7575f",
+"t":1,
+"q":"A machine has a work input of 200 J and a work output of 150 J. Find its efficiency.",
+"a":"Efficiency = (work output / work input) * 100%. Efficiency = (150 / 200) * 100 = 75%.",
+"w":"Real machines always lose some input energy to friction or heat.",
+"s":1,
+"r":1
+},
+{
+"id":"cf8a40b33",
+"t":1,
+"q":"Calculate the kinetic energy of a 4 kg object moving at 5 m/s.",
+"a":"Using KE = 0.5 * m * v^2: KE = 0.5 * 4 * 5^2 = 2 * 25 = 50 J.",
+"w":"Remember to square the speed before multiplying by half the mass.",
+"s":1,
+"r":1
+},
+{
+"id":"cbae56519",
+"t":0,
+"q":"Calculate the average speed of a car that covers 160 km in 2 hours.",
+"a":"Using speed = distance / time: speed = 160 / 2 = 80 km/h.",
+"w":"Average speed is total distance divided by total time taken.",
+"s":1,
+"r":1
+},
+{
+"id":"c5087ead8",
+"t":0,
+"q":"If a car travels 60 kilometres in 1 hour, how many kilometres will it travel in 2.5 hours?",
+"a":"Using distance = speed * time: distance = 60 * 2.5 = 150 km.",
+"w":"At constant speed, distance scales directly with time.",
+"s":1,
+"r":1
+},
+{
+"id":"c4d20103e",
+"t":0,
+"q":"If a vehicle travels at 80 km/h, how long would it take to cover 240 km?",
+"a":"Using time = distance / speed: time = 240 / 80 = 3 hours.",
+"w":"Divide total distance by speed to find travel time.",
+"s":1,
+"r":1
+},
+{
+"id":"c167f1184",
+"t":4,
+"q":"If a temperature increases from 10 degrees C to 15 degrees C, what is the increase?",
+"a":"Temperature increase = final - initial = 15 - 10 = 5 degrees C (which is also 5 K).",
+"w":"A change of 1 degree Celsius equals a change of 1 kelvin.",
+"s":1,
+"r":1
+},
+{
+"id":"c2db824c1",
+"t":2,
+"q":"A 12 V battery is connected across a 4 ohm resistor. Calculate the current.",
+"a":"Using Ohm's law I = V / R: I = 12 / 4 = 3 A.",
+"w":"Current equals voltage divided by resistance.",
+"s":1,
+"r":1
+},
+{
+"id":"c74b99a9f",
+"t":2,
+"q":"A resistor carries a current of 2 A when 10 V is applied across it. Calculate its resistance.",
+"a":"Using Ohm's law R = V / I: R = 10 / 2 = 5 ohms.",
+"w":"Resistance is the ratio of voltage to current.",
+"s":1,
+"r":1
+},
+{
+"id":"c611b0c20",
+"t":2,
+"q":"An electric heater draws 5 A from a 200 V supply. Calculate its power in kilowatts (kW).",
+"a":"Using P = V * I: P = 200 * 5 = 1000 W. Divide by 1000 to convert watts to kilowatts: 1000 / 1000 = 1 kW.",
+"w":"1 kilowatt equals 1000 watts.",
+"s":1,
+"r":1
+},
+{
+"id":"c29815751",
+"t":2,
+"q":"A 2 kW electric iron is used for 3 hours. How much electrical energy is used in kWh?",
+"a":"Using Energy = Power (kW) * Time (h): Energy = 2 * 3 = 6 kWh.",
+"w":"Kilowatt-hour (kWh) is a unit of energy, not power, used on electricity bills.",
+"s":1,
+"r":1
+},
+{
+"id":"ceab0a151",
+"t":0,
+"q":"What is the difference between a scalar and a vector quantity?",
+"a":"A scalar has magnitude only, such as mass, speed, or temperature. A vector has both magnitude and direction, such as force, velocity, or displacement.",
+"w":"Direction matters when adding vectors like forces.",
+"s":0,
+"r":0
+},
+{
+"id":"cf7b218f7",
+"t":0,
+"q":"What is the difference between mass and weight?",
+"a":"Mass is the amount of matter in an object, measured in kilograms, and it stays the same everywhere. Weight is the gravitational force on that mass (W = mg), measured in newtons, and it changes if gravity changes.",
+"w":"Your mass is the same on the Moon, but your weight is smaller.",
+"s":0,
+"r":0
+},
+{
+"id":"c3b70b3f8",
+"t":1,
+"q":"State the law of conservation of energy.",
+"a":"Total energy in an isolated system remains constant. Energy cannot be created or destroyed, only transformed from one form to another, such as chemical to thermal or potential to kinetic.",
+"w":"Energy accounting always balances when you include heat and sound losses.",
+"s":0,
+"r":0
+},
+{
+"id":"c7fda2cb2",
+"t":2,
+"q":"How do resistors behave in series compared to parallel?",
+"a":"In series, the same current flows through every resistor and total resistance adds up (R = R1 + R2). In parallel, every resistor has the same voltage and total resistance is smaller than the smallest resistor (1/R = 1/R1 + 1/R2).",
+"w":"Adding parallel paths gives current more ways to flow, lowering resistance.",
+"s":0,
+"r":0
+},
+{
+"id":"c59327842",
+"t":3,
+"q":"What is the difference between transverse and longitudinal waves?",
+"a":"In a transverse wave, oscillations are perpendicular to the wave direction, like waves on a string or light waves. In a longitudinal wave, particles vibrate parallel to the wave direction, like sound waves.",
+"w":"Only transverse waves can be polarized.",
+"s":0,
+"r":0
+},
+{
+"id":"c0bdcddaa",
+"t":3,
+"q":"What is the difference between reflection and refraction of light?",
+"a":"Reflection is when light bounces off a surface so the angle of incidence equals the angle of reflection. Refraction is the bending of light when it passes from one medium to another and changes speed.",
+"w":"Refraction is why a straw looks bent in a glass of water.",
+"s":0,
+"r":0
+},
+{
+"id":"cab926db7",
+"t":3,
+"q":"How does a convex lens differ from a concave lens?",
+"a":"A convex (converging) lens is thicker in the middle and bends parallel light rays together to a focal point. A concave (diverging) lens is thinner in the middle and spreads parallel rays apart.",
+"w":"Convex lenses can form real images on a screen; concave lenses form upright virtual images.",
+"s":0,
+"r":0
+},
+{
+"id":"c2f1c2df2",
+"t":4,
+"q":"Name and briefly explain the three modes of heat transfer.",
+"a":"Conduction transfers heat through direct contact in solids. Convection transfers heat by the movement of heated fluids (liquids or gases). Radiation transfers heat as electromagnetic waves and needs no medium.",
+"w":"Sunlight reaches Earth across empty space only by radiation.",
+"s":0,
+"r":0
+},
+{
+"id":"c7d8a2be1",
+"t":4,
+"q":"State the second law of thermodynamics.",
+"a":"Heat flows naturally from a hotter object to a colder object, never the reverse without external work. Equivalently, the total entropy (disorder) of an isolated system never decreases.",
+"w":"This is why no heat engine can ever be 100% efficient.",
+"s":0,
+"r":0
+},
+{
+"id":"c249c59dd",
+"t":5,
+"q":"What is the photoelectric effect?",
+"a":"The photoelectric effect is the emission of electrons from a metal surface when light of a high enough frequency shines on it. It shows that light carries energy in discrete packets called photons (E = hf).",
+"w":"Classical wave theory could not explain why dim blue light ejects electrons while bright red light may not.",
+"s":0,
+"r":0
+},
+{
+"id":"c51e5defb",
+"t":5,
+"q":"Name five common SI base quantities and their units.",
+"a":"Length is measured in meters (m), mass in kilograms (kg), time in seconds (s), electric current in amperes (A), and temperature in kelvin (K).",
+"w":"All other physics units, like newtons and joules, are built from SI base units.",
+"s":0,
+"r":0
+}
+]
+}

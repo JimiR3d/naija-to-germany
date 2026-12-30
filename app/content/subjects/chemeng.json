@@ -1,0 +1,418 @@
+{
+"label":"Chemical, petroleum and materials engineering",
+"topics":[
+"Chemistry and Materials",
+"Thermodynamics and Heat",
+"Mass and Energy Balances",
+"Fluid Flow and Separation",
+"Reactors and Process Safety",
+"Petroleum and Refining"
+],
+"cards":[
+{
+"id":"c9419436e",
+"t":0,
+"q":"You dissolve 4 moles of NaCl in water to make 2 litres of solution. What is the molarity of the solution?",
+"a":"Molarity = moles / volume in litres = 4 / 2 = 2 mol/L (2 M).",
+"w":"Molarity measures how concentrated a solution is in moles per litre.",
+"s":1,
+"r":1
+},
+{
+"id":"cdb7f4f49",
+"t":0,
+"q":"What is the difference between an ionic bond and a covalent bond?",
+"a":"An ionic bond forms when one atom transfers electrons to another, creating opposite charges that attract. A covalent bond forms when two atoms share one or more pairs of electrons.",
+"w":"Ionic bonds usually form between metals and non-metals, while covalent bonds form between non-metals.",
+"s":0,
+"r":1
+},
+{
+"id":"c81a8a583",
+"t":1,
+"q":"A pump takes 500 J of work input and delivers 400 J of useful work output. What is its efficiency?",
+"a":"Efficiency = (work output / work input) x 100 = (400 / 500) x 100 = 80%.",
+"w":"Efficiency is always below 100% in real machines because some energy is lost as heat and friction.",
+"s":1,
+"r":1
+},
+{
+"id":"c3f13ec25",
+"t":1,
+"q":"State the first law of thermodynamics.",
+"a":"Energy cannot be created or destroyed; it can only change from one form to another. For a closed system, the change in internal energy equals heat added minus work done by the system (dU = Q - W).",
+"w":"It is the conservation of energy and forms the basis of every energy balance in a chemical plant.",
+"s":0,
+"r":1
+},
+{
+"id":"c001257f7",
+"t":3,
+"q":"A fluid exerts a pressure of 200 Pa on a flat plate of area 5 m^2. What is the force on the plate?",
+"a":"Force = pressure x area = 200 x 5 = 1000 N.",
+"w":"Pressure is force per unit area, so multiplying pressure by area gives the total load on a vessel wall.",
+"s":1,
+"r":1
+},
+{
+"id":"c95b3f686",
+"t":2,
+"q":"How do you calculate percentage yield?",
+"a":"Divide the actual yield obtained from the reaction by the theoretical yield calculated from stoichiometry, then multiply by 100. Formula: % yield = (actual yield / theoretical yield) x 100.",
+"w":"Percentage yield shows how much of the maximum possible product a process actually makes.",
+"s":0,
+"r":1
+},
+{
+"id":"c14f4ee5c",
+"t":0,
+"q":"List the four main macromolecules found in living organisms.",
+"a":"The four main biological macromolecules are carbohydrates, proteins, lipids, and nucleic acids.",
+"w":"They are large molecules built from smaller units and are key in bioprocess and polymer engineering.",
+"s":0,
+"r":1
+},
+{
+"id":"c7601ab03",
+"t":0,
+"q":"What are the main types of chemical bonds?",
+"a":"The three primary bonds are ionic, covalent, and metallic bonds. Secondary intermolecular bonds include hydrogen bonds and van der Waals forces.",
+"w":"Bond type controls a material's melting point, strength, and electrical conductivity.",
+"s":0,
+"r":1
+},
+{
+"id":"c1aa7639e",
+"t":2,
+"q":"What is the general mass balance equation for a process unit?",
+"a":"Accumulation = Input - Output + Generation - Consumption. At steady state with no chemical reaction, Input simply equals Output.",
+"w":"Mass balances let engineers size pipes, tanks, and streams without missing lost material.",
+"s":0,
+"r":0
+},
+{
+"id":"c69b7f78c",
+"t":2,
+"q":"A mixer receives 120 kg/h of stream A and 80 kg/h of stream B at steady state. What is the mass flow rate of the outlet stream?",
+"a":"At steady state, total mass in equals total mass out. Outlet flow = 120 + 80 = 200 kg/h.",
+"w":"No mass accumulates in a steady-state mixer, so the outlet is the sum of the inlets.",
+"s":1,
+"r":0
+},
+{
+"id":"cf357f251",
+"t":2,
+"q":"A reaction has a theoretical yield of 50 kg of product, and you collect 35 kg. What is the percentage yield?",
+"a":"Percentage yield = (actual / theoretical) x 100 = (35 / 50) x 100 = 70%.",
+"w":"Side reactions, incomplete conversion, and handling losses keep actual yield below 100%.",
+"s":1,
+"r":0
+},
+{
+"id":"c686f7dfc",
+"t":2,
+"q":"You feed 100 kg/h of a 20% salt solution into an evaporator and boil off 50 kg/h of pure water. What is the salt percentage in the remaining 50 kg/h stream?",
+"a":"Salt entering = 0.20 x 100 = 20 kg/h, and no salt leaves in the vapour. New salt % = (20 / 50) x 100 = 40%.",
+"w":"Component balances track a single substance when water or solvent is removed.",
+"s":1,
+"r":0
+},
+{
+"id":"c2697698b",
+"t":2,
+"q":"Why are recycle and purge streams used in chemical plants?",
+"a":"A recycle stream returns unreacted feed back to the reactor to improve overall conversion. A purge stream bleeds off a small fraction of the recycle so inert impurities do not build up.",
+"w":"Without a purge stream, non-reacting gases would accumulate until the reactor stalls.",
+"s":0,
+"r":0
+},
+{
+"id":"cc3bcd3bf",
+"t":2,
+"q":"A reactor converts 80 mol/h out of 100 mol/h of reactant A fed to it. What is the percentage conversion?",
+"a":"Conversion = (moles reacted / moles fed) x 100 = (80 / 100) x 100 = 80%.",
+"w":"Conversion measures how much of the feed reacted, regardless of which product formed.",
+"s":1,
+"r":0
+},
+{
+"id":"ccf399ae4",
+"t":1,
+"q":"What are the three modes of heat transfer?",
+"a":"Conduction moves heat through a solid or stationary fluid by direct contact. Convection moves heat by bulk fluid motion, and radiation transfers heat by electromagnetic waves even through a vacuum.",
+"w":"Knowing the dominant mode tells you whether to add insulation, fins, or reflective shields.",
+"s":0,
+"r":0
+},
+{
+"id":"ca855ee14",
+"t":1,
+"q":"What is the second law of thermodynamics?",
+"a":"Heat flows spontaneously only from a hotter body to a colder body, never the reverse without external work. It also means total entropy increases in any real process, so no heat engine can be 100% efficient.",
+"w":"It sets the upper limit on how much heat can be turned into useful mechanical work.",
+"s":0,
+"r":0
+},
+{
+"id":"c5aa5a2da",
+"t":1,
+"q":"How much heat is needed to raise 2 kg of water by 10 C if its specific heat capacity is 4200 J/(kg C)?",
+"a":"Q = m x c x dT = 2 x 4200 x 10 = 84000 J (84 kJ).",
+"w":"This sensible heat formula sizes heaters and coolers whenever there is no phase change.",
+"s":1,
+"r":0
+},
+{
+"id":"cbb9771b2",
+"t":1,
+"q":"What is the difference between sensible heat and latent heat?",
+"a":"Sensible heat changes a substance's temperature without changing its phase. Latent heat changes the phase, such as boiling or melting, while the temperature stays constant.",
+"w":"Boilers and condensers need far more energy for latent heat than for small temperature rises.",
+"s":0,
+"r":0
+},
+{
+"id":"c510e955c",
+"t":1,
+"q":"Why is a counter-current heat exchanger preferred over a co-current one?",
+"a":"In counter-current flow, the hot and cold fluids move in opposite directions, keeping a more uniform temperature difference along the exchanger. This transfers more heat for the same surface area and lets the cold fluid exit hotter than the hot fluid's outlet.",
+"w":"Better heat recovery cuts fuel costs and reduces the size of the equipment.",
+"s":0,
+"r":0
+},
+{
+"id":"c9bfc9eb6",
+"t":1,
+"q":"A heat engine takes in 600 kJ of heat from a boiler and rejects 360 kJ to the cooler. What is its thermal efficiency?",
+"a":"Work output = 600 - 360 = 240 kJ. Efficiency = (240 / 600) x 100 = 40%.",
+"w":"Net work from a cyclic heat engine is always heat absorbed minus heat rejected.",
+"s":1,
+"r":0
+},
+{
+"id":"c00baff73",
+"t":1,
+"q":"Heat conducts across a 0.5 m thick wall of area 4 m^2 with thermal conductivity 2 W/(m K) and a 50 K temperature drop. What is the heat transfer rate?",
+"a":"By Fourier's law, Q = k x A x dT / L = (2 x 4 x 50) / 0.5 = 400 / 0.5 = 800 W.",
+"w":"Heat loss drops when you make insulation thicker or choose a material with lower thermal conductivity.",
+"s":1,
+"r":0
+},
+{
+"id":"c7d39bb4a",
+"t":3,
+"q":"What is distillation and what property does it rely on?",
+"a":"Distillation separates a liquid mixture into components by boiling and condensing them. It relies on differences in boiling points (relative volatility) between the components.",
+"w":"The more volatile component concentrates in the vapour and leaves at the top of the column.",
+"s":0,
+"r":0
+},
+{
+"id":"c37488c77",
+"t":3,
+"q":"What is the purpose of reflux in a distillation column?",
+"a":"Reflux returns part of the condensed overhead liquid back down the column to contact the rising vapour. This improves separation purity, though higher reflux increases reboiler energy use.",
+"w":"Reflux creates the liquid-vapour contact on every tray that sharpens the split.",
+"s":0,
+"r":0
+},
+{
+"id":"cd6f62ce8",
+"t":3,
+"q":"What does the Reynolds number tell you about fluid flow in a pipe?",
+"a":"The Reynolds number is the ratio of inertial forces to viscous forces (Re = rho v D / mu). In pipes, flow is laminar below about 2100 and turbulent above 4000.",
+"w":"Flow regime determines friction pressure drop and heat transfer rate inside pipes.",
+"s":0,
+"r":0
+},
+{
+"id":"c584ccd9c",
+"t":3,
+"q":"What does Bernoulli's equation state for a flowing fluid?",
+"a":"For steady, frictionless, incompressible flow along a streamline, the sum of pressure energy, kinetic energy, and potential energy per unit volume stays constant. At constant height, where fluid speed rises, pressure drops.",
+"w":"Bernoulli's equation explains how venturi meters, orifices, and piping elevations affect pressure.",
+"s":0,
+"r":0
+},
+{
+"id":"cc24bdf57",
+"t":3,
+"q":"Water flows at 3 m/s through a pipe with a cross-sectional area of 0.2 m^2. What is the volumetric flow rate?",
+"a":"Volumetric flow rate Q = area x velocity = 0.2 x 3 = 0.6 m^3/s.",
+"w":"Multiplying flow area by average velocity gives the volume passing per second.",
+"s":1,
+"r":0
+},
+{
+"id":"cdd231388",
+"t":3,
+"q":"Oil of density 800 kg/m^3 flows at a volumetric rate of 0.5 m^3/s. What is the mass flow rate?",
+"a":"Mass flow rate = density x volumetric flow rate = 800 x 0.5 = 400 kg/s.",
+"w":"Engineers convert between volume and mass flow using density, especially when density changes with temperature.",
+"s":1,
+"r":0
+},
+{
+"id":"c2e357800",
+"t":3,
+"q":"A pipe narrows from area 4 m^2 to 1 m^2. If water flows at 2 m/s in the wide section, what is its speed in the narrow section?",
+"a":"By continuity, A1 v1 = A2 v2, so 4 x 2 = 1 x v2. Therefore v2 = 8 m/s.",
+"w":"An incompressible fluid must speed up when forced through a smaller cross-section.",
+"s":1,
+"r":0
+},
+{
+"id":"c21d60d2a",
+"t":3,
+"q":"What is cavitation in a centrifugal pump and why is it harmful?",
+"a":"Cavitation happens when fluid pressure at the pump suction drops below its vapour pressure, forming vapour bubbles that collapse violently inside the pump. It causes noise, vibration, loss of flow, and pitting damage to the impeller.",
+"w":"Keeping Net Positive Suction Head available (NPSHa) above NPSHr prevents cavitation.",
+"s":0,
+"r":0
+},
+{
+"id":"cbc38c592",
+"t":4,
+"q":"What is the main difference between a CSTR and a PFR?",
+"a":"A CSTR (continuous stirred-tank reactor) is well mixed, so concentration and temperature are uniform throughout and equal to the outlet. A PFR (plug flow reactor) has no axial mixing, so concentration drops smoothly along the pipe length.",
+"w":"For most positive-order reactions, a PFR needs less volume than a CSTR to reach the same conversion.",
+"s":0,
+"r":0
+},
+{
+"id":"c2cdf4a8d",
+"t":4,
+"q":"How does a catalyst speed up a chemical reaction?",
+"a":"A catalyst provides an alternative reaction pathway with a lower activation energy, making the reaction faster without being consumed. It does not change the final equilibrium position.",
+"w":"Catalysts let industrial reactors run at lower temperatures and pressures, saving energy.",
+"s":0,
+"r":0
+},
+{
+"id":"ce55f668e",
+"t":4,
+"q":"A continuous reactor has a volume of 60 m^3 and a feed flow rate of 15 m^3/h. What is the mean residence time?",
+"a":"Residence time tau = volume / volumetric flow rate = 60 / 15 = 4 hours.",
+"w":"Residence time tells you how long the fluid stays inside the reactor to react.",
+"s":1,
+"r":0
+},
+{
+"id":"cf1e4dde8",
+"t":4,
+"q":"What is the flash point of a flammable liquid?",
+"a":"The flash point is the lowest temperature at which a liquid gives off enough vapour to form an ignitable mixture with air near its surface. A lower flash point means a higher fire hazard.",
+"w":"Petrol has a much lower flash point than diesel, so it ignites far more easily at room temperature.",
+"s":0,
+"r":0
+},
+{
+"id":"ca830cbb8",
+"t":4,
+"q":"What is a HAZOP study in process safety?",
+"a":"HAZOP (Hazard and Operability study) is a structured team review of a plant design using guide words like MORE, LESS, or NO flow on each line or vessel. Its goal is to spot hazards and operability problems before the plant is built or modified.",
+"w":"Catching design flaws on paper prevents leaks, explosions, and costly shutdowns.",
+"s":0,
+"r":0
+},
+{
+"id":"c95037062",
+"t":4,
+"q":"What is the role of a pressure relief valve (PRV) on a process vessel?",
+"a":"A pressure relief valve automatically opens when internal pressure exceeds a safe set limit, venting fluid to a flare or safe area. It protects the vessel from overpressure and rupture.",
+"w":"A PRV is the last line of mechanical protection if controls or cooling fail.",
+"s":0,
+"r":0
+},
+{
+"id":"c64e5d5c9",
+"t":5,
+"q":"How does fractional distillation refine crude oil?",
+"a":"Crude oil is heated in a furnace and fed into a tall fractionating column that is hot at the bottom and cooler at the top. Refinery gas leaves as a gas at the top and petrol condenses near the top, while heavier fractions like diesel condense lower down and bitumen leaves at the bottom.",
+"w":"Separating crude oil by boiling range turns one raw feed into useful fuels and feedstocks.",
+"s":0,
+"r":0
+},
+{
+"id":"c92cdf07d",
+"t":5,
+"q":"What is catalytic cracking in an oil refinery?",
+"a":"Catalytic cracking breaks large, heavy hydrocarbon molecules into smaller, higher-value molecules like petrol and LPG using heat and a catalyst. It increases the amount of motor fuel made from each barrel of crude.",
+"w":"Simple distillation does not produce enough petrol to meet market demand.",
+"s":0,
+"r":0
+},
+{
+"id":"c8d41ab7e",
+"t":5,
+"q":"What are the main functions of drilling mud when drilling an oil well?",
+"a":"Drilling mud cools and lubricates the drill bit, carries rock cuttings up to the surface, and keeps hydrostatic pressure high enough to prevent oil or gas blowouts. It also coats the wellbore wall to stop it from collapsing.",
+"w":"Controlling downhole pressure with mud weight is vital for safe drilling.",
+"s":0,
+"r":0
+},
+{
+"id":"c9bcb3243",
+"t":5,
+"q":"What is the difference between porosity and permeability in a reservoir rock?",
+"a":"Porosity is the fraction of rock volume made up of empty pores that can store oil, gas, or water. Permeability is a measure of how well those pores are connected so fluid can flow through the rock.",
+"w":"A rock with high porosity but zero permeability holds oil that cannot easily be produced.",
+"s":0,
+"r":0
+},
+{
+"id":"c0ab1c6a8",
+"t":5,
+"q":"What is API gravity and what does a high API value mean?",
+"a":"API gravity is a scale used to compare the density of crude oil to water. A higher API gravity means a lighter, less dense oil that usually yields more petrol and sells at a higher price.",
+"w":"Water has an API gravity of 10, so oils above 10 float on water.",
+"s":0,
+"r":0
+},
+{
+"id":"cd93f8e7c",
+"t":5,
+"q":"What is the difference between primary, secondary, and tertiary (enhanced) oil recovery?",
+"a":"Primary recovery uses natural reservoir pressure to push oil up the well. Secondary recovery injects water or gas to maintain pressure, and tertiary recovery uses heat, chemicals, or CO2 to mobilize remaining oil.",
+"w":"Natural pressure usually recovers less than a third of the oil in place.",
+"s":0,
+"r":0
+},
+{
+"id":"c3132d085",
+"t":0,
+"q":"What is corrosion and how does cathodic protection prevent it?",
+"a":"Corrosion is the electrochemical oxidation of a metal, such as iron rusting in the presence of water and oxygen. Cathodic protection stops it by making the steel pipe or tank the cathode, using either a more reactive sacrificial anode like zinc or an impressed electric current.",
+"w":"Protecting pipelines and storage tanks prevents leaks and structural failure.",
+"s":0,
+"r":0
+},
+{
+"id":"c92461087",
+"t":0,
+"q":"What is the difference between stress and strain in materials engineering?",
+"a":"Stress is the internal force per unit cross-sectional area acting on a material (sigma = F / A). Strain is the fractional change in length caused by that load (epsilon = dL / L).",
+"w":"The stress-strain curve tells engineers how stiff, strong, and ductile a metal or polymer is.",
+"s":0,
+"r":0
+},
+{
+"id":"ce58ea768",
+"t":0,
+"q":"What is the difference between a thermoplastic and a thermosetting polymer?",
+"a":"Thermoplastics soften when heated and harden when cooled, so they can be reshaped and recycled. Thermosets form permanent cross-links when cured and char rather than melt if reheated.",
+"w":"Cross-linking makes thermosets rigid and heat-resistant, like epoxy resins.",
+"s":0,
+"r":0
+},
+{
+"id":"cc3c07056",
+"t":0,
+"q":"What is an alloy and why is steel preferred over pure iron?",
+"a":"An alloy is a mixture of a metal with one or more other elements to improve its properties. Adding small amounts of carbon to iron makes steel much stronger and harder than pure iron.",
+"w":"Foreign atoms disrupt the crystal lattice, making it harder for metal layers to slip.",
+"s":0,
+"r":0
+}
+]
+}

@@ -1,0 +1,417 @@
+{
+"label":"Electrical, electronics and computer engineering",
+"topics":[
+"Circuits and Ohm's Law",
+"Power and Protection",
+"AC, Motors and Transformers",
+"Electronics and Semiconductors",
+"Digital Logic and Signals"
+],
+"cards":[
+{
+"id":"cdbc72d4e",
+"t":1,
+"q":"What is the purpose of a fuse versus a circuit breaker?",
+"a":"Both protect circuits by stopping excess current before wires overheat or catch fire. A fuse has a thin wire that melts once and must be replaced, while a circuit breaker trips open and can be reset.",
+"w":"Protection devices sacrifice themselves or open the path so expensive equipment and buildings stay safe.",
+"s":0,
+"r":1
+},
+{
+"id":"cb1782e80",
+"t":0,
+"q":"What is resistance?",
+"a":"Resistance is the opposition a material offers to the flow of electric current. It is measured in ohms and converts electrical energy into heat.",
+"w":"Higher resistance makes it harder for charge to move through a conductor.",
+"s":0,
+"r":1
+},
+{
+"id":"cfd732bd6",
+"t":1,
+"q":"What is the unit of power and what does it represent?",
+"a":"The unit of electrical power is the watt (W). It represents the rate at which electrical energy is used or transferred, equal to one joule per second.",
+"w":"Power tells you how fast an appliance consumes energy, not the total energy used over time.",
+"s":0,
+"r":1
+},
+{
+"id":"cba372025",
+"t":0,
+"q":"What is voltage?",
+"a":"Voltage is the electrical potential difference between two points in a circuit. It is measured in volts (V) and provides the push that drives electric charge to flow.",
+"w":"Without a voltage difference between two points, no current will flow.",
+"s":0,
+"r":1
+},
+{
+"id":"cafe5d615",
+"t":0,
+"q":"What is the difference between current and voltage?",
+"a":"Voltage is the electrical pressure that pushes charge between two points, measured in volts. Current is the rate of flow of electric charge through a conductor, measured in amperes.",
+"w":"Think of voltage as water pressure in a pipe and current as the flow rate of the water.",
+"s":0,
+"r":1
+},
+{
+"id":"c06e364ce",
+"t":0,
+"q":"Explain Ohm's law.",
+"a":"Ohm's law states that the current through a conductor is directly proportional to the voltage across it at constant temperature. It is written as V = I * R.",
+"w":"Knowing any two of voltage, current and resistance lets you find the third.",
+"s":0,
+"r":1
+},
+{
+"id":"caf81478c",
+"t":1,
+"q":"What is a short circuit?",
+"a":"A short circuit happens when current takes an unintended low-resistance path, bypassing the normal load. This causes a very large current surge that can overheat wires and trip protection devices.",
+"w":"Because resistance drops near zero, I = V / R makes the current spike sharply.",
+"s":0,
+"r":1
+},
+{
+"id":"ce6ef5607",
+"t":1,
+"q":"A heater runs on 200 V and draws 5 A. Calculate its power in watts.",
+"a":"Use P = V * I. P = 200 * 5 = 1000 W.",
+"w":"Electrical power is the product of voltage and current.",
+"s":1,
+"r":1
+},
+{
+"id":"c8f58c0cd",
+"t":1,
+"q":"A 240 V kettle draws 10 A. Calculate its power in kilowatts (kW).",
+"a":"First find power in watts: P = V * I = 240 * 10 = 2400 W. Divide by 1000 to convert to kilowatts: 2400 / 1000 = 2.4 kW.",
+"w":"One kilowatt equals 1000 watts, so always divide watts by 1000 to get kW.",
+"s":1,
+"r":1
+},
+{
+"id":"ce8179fd4",
+"t":0,
+"q":"A 24 V battery is connected across a 6 ohm resistor. Calculate the current.",
+"a":"Use Ohm's law: I = V / R = 24 / 6 = 4 A.",
+"w":"Dividing voltage by resistance gives the current flowing through the resistor.",
+"s":1,
+"r":1
+},
+{
+"id":"c20afd7da",
+"t":0,
+"q":"A lamp draws 3 A when connected to a 12 V supply. Calculate its resistance.",
+"a":"Use Ohm's law: R = V / I = 12 / 3 = 4 ohms.",
+"w":"Resistance is the ratio of voltage across a component to the current through it.",
+"s":1,
+"r":1
+},
+{
+"id":"c96dc5fdf",
+"t":0,
+"q":"A current of 5 A flows through an 8 ohm resistor. Calculate the voltage across it.",
+"a":"Use Ohm's law: V = I * R = 5 * 8 = 40 V.",
+"w":"Multiplying current by resistance gives the voltage drop across the load.",
+"s":1,
+"r":1
+},
+{
+"id":"c7b83435b",
+"t":1,
+"q":"A 2 kW air conditioner runs for 5 hours. How much electrical energy is used in kWh?",
+"a":"Energy = Power * Time = 2 kW * 5 h = 10 kWh.",
+"w":"One kilowatt-hour is the energy used by a 1 kW appliance running for 1 hour.",
+"s":1,
+"r":1
+},
+{
+"id":"c6463b36a",
+"t":0,
+"q":"Three resistors of 4 ohms, 6 ohms and 10 ohms are connected in series. Find the total resistance.",
+"a":"In series, resistances add directly: R_total = 4 + 6 + 10 = 20 ohms.",
+"w":"Current must pass through each resistor one after another, so their oppositions add up.",
+"s":1,
+"r":0
+},
+{
+"id":"c392577ac",
+"t":0,
+"q":"Two resistors of 6 ohms and 3 ohms are connected in parallel. Find the total resistance.",
+"a":"Use R_total = (R1 * R2) / (R1 + R2) = (6 * 3) / (6 + 3) = 18 / 9 = 2 ohms.",
+"w":"Parallel branches give current extra paths, so total resistance is always smaller than the smallest resistor.",
+"s":1,
+"r":0
+},
+{
+"id":"ce14a1dad",
+"t":0,
+"q":"Two 10 ohm resistors are connected in parallel across a 20 V supply. Find the total current.",
+"a":"Two equal resistors in parallel halve the resistance: R_total = 10 / 2 = 5 ohms. Total current is I = V / R = 20 / 5 = 4 A.",
+"w":"Each 10 ohm branch draws 2 A, so the supply delivers 4 A in total.",
+"s":1,
+"r":0
+},
+{
+"id":"c225fa3c7",
+"t":1,
+"q":"A current of 3 A flows through a 10 ohm resistor. Calculate the power dissipated in watts.",
+"a":"Use P = I^2 * R. P = 3 * 3 * 10 = 9 * 10 = 90 W.",
+"w":"Heating loss in a wire grows with the square of the current.",
+"s":1,
+"r":0
+},
+{
+"id":"c7e8cc380",
+"t":1,
+"q":"A 500 W fridge runs for 8 hours at a tariff of 60 naira per kWh. Calculate the energy cost.",
+"a":"Convert power to kW: 500 / 1000 = 0.5 kW. Energy = 0.5 * 8 = 4 kWh. Cost = 4 * 60 = 240 naira.",
+"w":"Electricity bills charge for energy in kWh, so always convert watts to kilowatts first.",
+"s":1,
+"r":0
+},
+{
+"id":"c171d5912",
+"t":2,
+"q":"An ideal transformer has 400 primary turns and 100 secondary turns. If the input is 240 V, find the output voltage.",
+"a":"Use V2 = V1 * (N2 / N1). V2 = 240 * (100 / 400) = 240 / 4 = 60 V.",
+"w":"Output voltage scales directly with the ratio of secondary turns to primary turns.",
+"s":1,
+"r":0
+},
+{
+"id":"c6731997f",
+"t":2,
+"q":"An AC supply has a frequency of 50 Hz. Calculate its time period in milliseconds.",
+"a":"Period T = 1 / f = 1 / 50 = 0.02 seconds. Multiply by 1000 to convert to milliseconds: 0.02 * 1000 = 20 ms.",
+"w":"Frequency is cycles per second, and period is the time taken for one full cycle.",
+"s":1,
+"r":0
+},
+{
+"id":"c261a80d6",
+"t":1,
+"q":"A 1200 W microwave operates on a 240 V supply. Calculate the current it draws.",
+"a":"Rearrange P = V * I to get I = P / V. I = 1200 / 240 = 5 A.",
+"w":"Finding the load current helps you choose the right fuse and cable size.",
+"s":1,
+"r":0
+},
+{
+"id":"cba855a22",
+"t":0,
+"q":"What is the difference between a series circuit and a parallel circuit?",
+"a":"In a series circuit, components share a single path, so the same current flows through all of them. In a parallel circuit, components sit on separate branches, so they share the same voltage.",
+"w":"Household sockets are wired in parallel so switching off one appliance does not turn off the others.",
+"s":0,
+"r":0
+},
+{
+"id":"cbc437b1e",
+"t":0,
+"q":"State Kirchhoff's Current Law (KCL).",
+"a":"KCL states that the sum of currents entering a junction equals the sum of currents leaving it. In other words, the algebraic sum of currents at any node is zero.",
+"w":"Electric charge cannot pile up or vanish at a wire junction.",
+"s":0,
+"r":0
+},
+{
+"id":"c48975b0b",
+"t":0,
+"q":"State Kirchhoff's Voltage Law (KVL).",
+"a":"KVL states that the algebraic sum of all voltages around any closed loop in a circuit equals zero. The total voltage supplied equals the sum of all voltage drops in the loop.",
+"w":"Energy gained by charge from sources must equal the energy spent across components in a loop.",
+"s":0,
+"r":0
+},
+{
+"id":"c3866cf57",
+"t":0,
+"q":"What is the role of a capacitor in a circuit?",
+"a":"A capacitor stores electrical energy in an electric field between two plates. It blocks steady DC while allowing AC signals to pass, and it smooths voltage ripples.",
+"w":"Capacitors oppose sudden changes in voltage, making them useful for filtering and timing.",
+"s":0,
+"r":0
+},
+{
+"id":"c49634ec5",
+"t":1,
+"q":"Why is earthing (grounding) used in electrical installations?",
+"a":"Earthing connects the metal casing of appliances to the ground through a low-resistance path. If a live wire touches the casing, fault current flows safely to earth and trips the breaker.",
+"w":"It protects people from electric shock by keeping exposed metal at zero volts.",
+"s":0,
+"r":0
+},
+{
+"id":"c205a041d",
+"t":1,
+"q":"What is power factor in an AC power system?",
+"a":"Power factor is the ratio of real power (watts) to apparent power (volt-amperes), equal to cos(phi). A value close to 1 means electrical power is being used efficiently.",
+"w":"A low power factor forces lines to carry extra current for the same useful work, raising losses.",
+"s":0,
+"r":0
+},
+{
+"id":"c2f7510ab",
+"t":1,
+"q":"Why is electricity transmitted at high voltage over long distances?",
+"a":"For a given power, raising the voltage reduces the current in the transmission lines. Lower current sharply cuts heat loss because line loss equals I^2 * R.",
+"w":"Transformers step voltage up for transmission and step it back down for safe home use.",
+"s":0,
+"r":0
+},
+{
+"id":"cfeb45169",
+"t":1,
+"q":"What is the function of a protective relay in a power system?",
+"a":"A protective relay monitors electrical quantities like current or voltage for faults. When it detects an abnormal condition, it sends a trip signal to open a circuit breaker.",
+"w":"The relay is the brain that senses a fault, while the circuit breaker is the switch that breaks the heavy current.",
+"s":0,
+"r":0
+},
+{
+"id":"cb89d7ae0",
+"t":2,
+"q":"What is the difference between AC and DC?",
+"a":"Direct current (DC) flows in one constant direction, like power from a battery. Alternating current (AC) reverses direction periodically, like mains electricity at 50 Hz.",
+"w":"AC is easy to step up or down with transformers, while DC is needed by electronic circuits.",
+"s":0,
+"r":0
+},
+{
+"id":"c28738de3",
+"t":2,
+"q":"How does a transformer work?",
+"a":"A transformer uses electromagnetic induction to transfer AC energy between two coils wound on a magnetic core. Changing current in the primary coil creates a changing magnetic flux that induces voltage in the secondary coil.",
+"w":"There is no direct electrical wire connecting the two coils; energy moves through the magnetic field.",
+"s":0,
+"r":0
+},
+{
+"id":"c17792bdd",
+"t":2,
+"q":"Why does a transformer not work on steady DC?",
+"a":"Steady DC produces a constant magnetic field that does not change with time. Because electromagnetic induction requires a changing magnetic flux, no voltage is induced in the secondary coil.",
+"w":"Connecting DC to a transformer primary can also overheat and damage the winding due to low resistance.",
+"s":0,
+"r":0
+},
+{
+"id":"c76c25d56",
+"t":2,
+"q":"What is the difference between a step-up and a step-down transformer?",
+"a":"A step-up transformer has more secondary turns than primary turns, so it increases voltage and decreases current. A step-down transformer has fewer secondary turns, so it lowers voltage and increases current.",
+"w":"In an ideal transformer, input power equals output power, so voltage and current change in opposite ways.",
+"s":0,
+"r":0
+},
+{
+"id":"c26eeb41f",
+"t":2,
+"q":"What is the difference between an electric motor and a generator?",
+"a":"An electric motor converts electrical energy into mechanical rotation. A generator does the reverse, converting mechanical rotation into electrical energy.",
+"w":"Both rely on the interaction between magnetic fields and current-carrying conductors.",
+"s":0,
+"r":0
+},
+{
+"id":"cd3e75717",
+"t":2,
+"q":"How does an AC induction motor work?",
+"a":"AC supplied to the stator creates a rotating magnetic field. This field induces current in the rotor, which interacts with the field to produce torque and spin the shaft.",
+"w":"Induction motors need no brushes on the rotor, making them rugged and widely used in industry.",
+"s":0,
+"r":0
+},
+{
+"id":"c9b852482",
+"t":3,
+"q":"What is a diode and what is its main function?",
+"a":"A diode is a two-terminal semiconductor device made from a p-n junction. Its main function is to allow current to flow easily in one direction while blocking it in the reverse direction.",
+"w":"Diodes act like one-way valves for electric current.",
+"s":0,
+"r":0
+},
+{
+"id":"c858cc20e",
+"t":3,
+"q":"What is the difference between a rectifier and an inverter?",
+"a":"A rectifier converts alternating current (AC) into direct current (DC), usually using diodes. An inverter converts direct current (DC) into alternating current (AC).",
+"w":"Phone chargers use rectifiers, while solar battery systems use inverters to run home appliances.",
+"s":0,
+"r":0
+},
+{
+"id":"c6bee5ceb",
+"t":3,
+"q":"What is a transistor and what are its two main uses?",
+"a":"A transistor is a three-terminal semiconductor device that controls a large current using a small input signal. Its two main uses are switching in digital circuits and amplification in analog circuits.",
+"w":"Billions of tiny transistor switches form the building blocks of modern computer processors.",
+"s":0,
+"r":0
+},
+{
+"id":"ca72c14e8",
+"t":3,
+"q":"What is the difference between a BJT and a MOSFET?",
+"a":"A BJT (bipolar junction transistor) is current-controlled, using a small base current to control collector current. A MOSFET is voltage-controlled, using gate voltage with almost no gate current.",
+"w":"MOSFETs draw very little control power and switch fast, so they dominate digital chips and power supplies.",
+"s":0,
+"r":0
+},
+{
+"id":"c544e9c58",
+"t":3,
+"q":"What is an operational amplifier (op-amp) used for?",
+"a":"An op-amp is a high-gain differential voltage amplifier with two inputs and one output. With external resistors or capacitors, it is used for amplifying signals, filtering, adding voltages and comparing levels.",
+"w":"Adding negative feedback lets you set the exact gain using simple resistor ratios.",
+"s":0,
+"r":0
+},
+{
+"id":"cbeb35224",
+"t":4,
+"q":"What is the difference between an analog signal and a digital signal?",
+"a":"An analog signal varies smoothly and continuously over time and can take any value in a range. A digital signal uses discrete levels, usually binary 0 and 1.",
+"w":"Digital signals resist noise much better during storage and transmission.",
+"s":0,
+"r":0
+},
+{
+"id":"c136d879a",
+"t":4,
+"q":"How do AND, OR and NOT logic gates work?",
+"a":"An AND gate outputs 1 only when all inputs are 1. An OR gate outputs 1 if at least one input is 1. A NOT gate inverts its single input, turning 1 into 0 and 0 into 1.",
+"w":"These three basic gates form the foundation of Boolean logic in digital systems.",
+"s":0,
+"r":0
+},
+{
+"id":"c858bc6ad",
+"t":4,
+"q":"Why are NAND and NOR called universal logic gates?",
+"a":"NAND and NOR are called universal gates because any other logic gate (AND, OR, NOT, XOR) can be built using only NAND gates or only NOR gates.",
+"w":"Chip designers can build entire digital circuits from a single repeating gate type.",
+"s":0,
+"r":0
+},
+{
+"id":"c1399b2e9",
+"t":4,
+"q":"What is the difference between combinational and sequential logic circuits?",
+"a":"In combinational logic, the output depends only on the current inputs, with no memory. In sequential logic, the output depends on both current inputs and past states stored in memory elements like flip-flops.",
+"w":"Adders and multiplexers are combinational, while counters and registers are sequential.",
+"s":0,
+"r":0
+},
+{
+"id":"c91be2420",
+"t":4,
+"q":"What does the Nyquist sampling theorem state?",
+"a":"To accurately reconstruct a signal from its samples, the sampling frequency must be at least twice the highest frequency present in the signal. Sampling slower than this causes aliasing distortion.",
+"w":"If you take too few snapshots of a fast wave, it looks like a false slower wave.",
+"s":0,
+"r":0
+}
+]
+}

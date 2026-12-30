@@ -1,0 +1,59 @@
+{
+ "checked": "2026-12-19",
+ "sources": [
+  {"name": "Lagos consulate: University studies", "url": "https://nigeria.diplo.de/ng-en/2750690-2750690"},
+  {"name": "Sorting list, Student visa (Status: June 2026)", "url": "https://nigeria.diplo.de/resource/blob/2778170/b9c65a0c3b847053472a20c4311c6464/student-data.pdf"},
+  {"name": "Financial means", "url": "https://nigeria.diplo.de/ng-en/2776104-2776104"},
+  {"name": "Language skills", "url": "https://nigeria.diplo.de/ng-en/2744568-2744568"},
+  {"name": "Consular Services Portal", "url": "https://nigeria.diplo.de/ng-en/2775148-2775148"},
+  {"name": "Responsible mission (Lagos or Abuja)", "url": "https://nigeria.diplo.de/ng-en/2742564-2742564"},
+  {"name": "VIDEX form help", "url": "https://nigeria.diplo.de/ng-en/2756498-2756498"}
+ ],
+ "process": [
+  "Apply online on the Consular Services Portal (digital.diplo.de): fill in the form and upload your documents.",
+  "Your details and documents are checked for completeness. You get feedback on whether they are complete and submitted.",
+  "You then get a link to book an appointment at the visa section.",
+  "At the appointment: identity and original documents are checked, a short interview is held, fingerprints and photo are taken, and the fee is paid."
+ ],
+ "rules": [
+  {"rule": "Lagos handles student visas for residents of Abia, Akwa-Ibom, Anambra, Bayelsa, Cross River, Delta, Ebonyi, Edo, Ekiti, Enugu, Imo, Lagos, Ogun, Ondo, Osun, Oyo and Rivers. As a rule, Lagos is responsible for all visa applications; Abuja only takes narrow exceptions.", "source": 5},
+  {"rule": "Category 'Study - Specific qualifications' is for PhD admissions, a first-class bachelor's issued no more than 2 years ago with a master's admission, PhD study, or a German/EU public-funds scholarship. Everyone else applies under 'Study - Regular'.", "source": 0},
+  {"rule": "Bring every document as a copy and an original. Copies in A4, black and white (colour copies are not accepted), not stapled, sorted in the order of the sorting list. Incomplete or unsorted applications are not accepted.", "source": 1},
+  {"rule": "Documents sent in advance are not considered. Everything must be presented in full at the appointment.", "source": 0},
+  {"rule": "Forged documents or false information mean immediate rejection, an entry in a warning database and a Schengen-wide entry ban.", "source": 0},
+  {"rule": "Funds for university studies: EUR 992 per month, for at most one year, so EUR 11,904 for a two-year programme.", "source": 2},
+  {"rule": "Blocked account: open it in good time before applying. Only the official account-opening confirmation that shows the amount paid in and the monthly amount is accepted. A transfer receipt alone is not enough.", "source": 2},
+  {"rule": "Alternatives to a blocked account: a formal obligation (Verpflichtungserklaerung) under sec. 66-68 Residence Act, not older than six months, marked 'nachgewiesen'; or in some cases a part-time job contract in Germany (up to 20 hours a week, net EUR 1,091 a month).", "source": 2},
+  {"rule": "Tuition: proof of payment for the first year of study, plus the university's confirmation of receipt. If your university does not accept a full payment, add the funds to your blocked account.", "source": 0},
+  {"rule": "Language certificates must follow ALTE standards and may not be older than one year.", "source": 0},
+  {"rule": "Passport: issued in the last 10 years, valid for at least 6 more months, at least two free pages.", "source": 0},
+  {"rule": "Birth certificate, born on or after 15 December 1992: NPC birth certificate from the NPC of your place of birth. Without one: certified copy of the first local birth registration, plus a parent's (or head of family's) declaration of age, plus a copy of that person's ID showing their signature.", "source": 0},
+  {"rule": "Birth certificate, born before 15 December 1992: certified copy of the first local birth registration, plus a declaration of age by a parent or head of family, plus a copy of their ID with signature.", "source": 0},
+  {"rule": "The consulate may ask for further documents.", "source": 1}
+ ],
+ "checklist": [
+  {"n": "1", "item": "Application form (VIDEX), completely filled out, signed with place and date", "note": "In English or German."},
+  {"n": "2", "item": "Declaration pursuant to section 54 AufenthG, signed with place and date", "note": ""},
+  {"n": "3", "item": "General Data Protection Regulation form, signed with place and date", "note": ""},
+  {"n": "4", "item": "Copy of your passport data page", "note": "Issued in the last 10 years, valid at least 6 more months, 2 free pages."},
+  {"n": "5", "item": "If applicable: residence permit for Nigeria", "note": "Only for non-Nigerians."},
+  {"n": "6", "item": "Admission letter (current)", "note": "Must state the course, the start date and the language of instruction."},
+  {"n": "7", "item": "If applicable: Studienkolleg admission", "note": ""},
+  {"n": "8", "item": "If applicable: proof of tuition payment and the university's confirmation of receipt", "note": "First year of study."},
+  {"n": "9", "item": "Blocked account confirmation OR declaration of commitment", "note": "Must show amount paid in and monthly amount."},
+  {"n": "10", "item": "CV", "note": "Certificates and qualifications, professional training, work experience."},
+  {"n": "11", "item": "Letter of motivation, signed", "note": "Expectations for the stay, career and personal benefits, future plans."},
+  {"n": "12", "item": "If applicable: proof of work experience", "note": "Work contracts, employer statements, salary slips."},
+  {"n": "13", "item": "If applicable: language certificate", "note": "Not older than one year."},
+  {"n": "14a", "item": "Birth certificate", "note": "NPC certificate if born on or after 15 Dec 1992."},
+  {"n": "14b", "item": "If applicable: marriage certificate", "note": ""},
+  {"n": "14c", "item": "Affidavits (change of name, reconciliation of names, ...)", "note": ""},
+  {"n": "14d", "item": "Other biographical documents (baptism certificate, immunisation record, ...)", "note": ""},
+  {"n": "15", "item": "School results in chronological order: primary, secondary, WAEC, national diploma, bachelor, master's", "note": ""},
+  {"n": "16", "item": "Transcript of records of previous and current studies", "note": ""},
+  {"n": "17", "item": "If you are a minor: both parents' passport data pages and letter of consent", "note": ""},
+  {"n": "18", "item": "All originals for the copies above, in chronological order", "note": ""},
+  {"n": "19", "item": "Biometric photograph", "note": "The sorting list says 1."},
+  {"n": "20", "item": "Prepaid courier envelope", "note": ""}
+ ]
+}

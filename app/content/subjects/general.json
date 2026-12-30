@@ -1,0 +1,418 @@
+{
+"label":"Another subject",
+"topics":[
+"Quick sums and algebra",
+"Geometry and units",
+"Basic science",
+"Basic economics",
+"Computers and the internet",
+"Germany and world basics"
+],
+"cards":[
+{
+"id":"cdcc4351f",
+"t":0,
+"q":"What is 25 + 37?",
+"a":"62. Split 37 into 30 and 7: 25 + 30 = 55, then 55 + 7 = 62.",
+"w":"Adding tens first and ones second makes mental addition fast and accurate.",
+"s":1,
+"r":1
+},
+{
+"id":"c46f234c5",
+"t":0,
+"q":"What is 800 - 233?",
+"a":"567. Subtract step by step: 800 - 200 = 600, 600 - 30 = 570, and 570 - 3 = 567.",
+"w":"Breaking a number into hundreds, tens, and ones avoids borrowing mistakes.",
+"s":1,
+"r":1
+},
+{
+"id":"cf8c35fcf",
+"t":0,
+"q":"What is 15 multiplied by 6?",
+"a":"90. Split 15 into 10 and 5: 10 * 6 = 60 and 5 * 6 = 30, then 60 + 30 = 90.",
+"w":"Splitting a two-digit number into tens and ones simplifies mental multiplication.",
+"s":1,
+"r":1
+},
+{
+"id":"c2e4e02c1",
+"t":0,
+"q":"A program needs 3GB to run and you have 12GB free. How many programs can run?",
+"a":"4 programs. Divide total space by space per program: 12 / 3 = 4.",
+"w":"Division tells you how many equal parts fit into a total amount.",
+"s":1,
+"r":1
+},
+{
+"id":"c8d4b6b36",
+"t":0,
+"q":"Solve -5x - 7 = 18 for x.",
+"a":"x = -5. Add 7 to both sides to get -5x = 25, then divide both sides by -5 to get x = -5.",
+"w":"Undo addition or subtraction first, then undo multiplication or division to isolate x.",
+"s":1,
+"r":1
+},
+{
+"id":"c965cca3d",
+"t":0,
+"q":"What is 8% of 250?",
+"a":"20. Write 8% as 8/100 and multiply: (8 / 100) * 250 = 2000 / 100 = 20.",
+"w":"Percent means out of 100, so divide by 100 and multiply by the base number.",
+"s":1,
+"r":1
+},
+{
+"id":"c57221234",
+"t":0,
+"q":"Rainfall drops from 1000 to 800. What is the percentage reduction?",
+"a":"20%. The drop is 1000 - 800 = 200, so (200 / 1000) * 100 = 20%.",
+"w":"Always divide the change by the original starting value, not the new value.",
+"s":1,
+"r":1
+},
+{
+"id":"c3495e7d8",
+"t":0,
+"q":"If x rises from 20 to 25, what is the percentage increase?",
+"a":"25%. The rise is 25 - 20 = 5, so (5 / 20) * 100 = 25%.",
+"w":"Percentage increase is the amount of rise divided by the starting value times 100.",
+"s":1,
+"r":1
+},
+{
+"id":"ca0fdec92",
+"t":0,
+"q":"An item costs $50 with a 10% discount. How much do you pay?",
+"a":"$45. Find 10% of $50, which is $5, then subtract: $50 - $5 = $45.",
+"w":"A 10% discount means you subtract one tenth of the original price.",
+"s":1,
+"r":1
+},
+{
+"id":"cd2c9ee4a",
+"t":0,
+"q":"If x drops from 10% to 8%, what is the percentage point change?",
+"a":"-2 percentage points (a drop of 2 percentage points). Subtract the old rate from the new rate: 8 - 10 = -2.",
+"w":"Percentage points measure the simple difference between two percentages, not a relative ratio.",
+"s":1,
+"r":1
+},
+{
+"id":"ccbd5659a",
+"t":0,
+"q":"What does BODMAS stand for?",
+"a":"Brackets, Orders (powers and roots), Division, Multiplication, Addition, and Subtraction. It gives the correct order for solving math expressions.",
+"w":"Following BODMAS ensures everyone gets the same answer from the same expression.",
+"s":0,
+"r":1
+},
+{
+"id":"c4ab2c660",
+"t":0,
+"q":"Simplify 5x + 3x - 4.",
+"a":"8x - 4. Add the like terms 5x and 3x to get 8x, and keep -4 separate.",
+"w":"Only terms with the same variable and power can be combined.",
+"s":0,
+"r":1
+},
+{
+"id":"cb6429a28",
+"t":0,
+"q":"Solve 2x^2 + 4x + 7 = 0 for x.",
+"a":"No real solution. The discriminant b^2 - 4ac = 16 - 56 = -40 is negative, so the roots are complex: x = -1 +/- (i * sqrt(10)) / 2.",
+"w":"Check b^2 - 4ac first; if it is below zero, a quadratic has no real roots.",
+"s":0,
+"r":1
+},
+{
+"id":"c076ee3c8",
+"t":0,
+"q":"What is the derivative of a function?",
+"a":"It is the rate at which a function's output changes as its input changes. On a graph, it is the slope of the tangent line at a point.",
+"w":"Derivatives measure instant speed or steepness at any single point on a curve.",
+"s":0,
+"r":1
+},
+{
+"id":"ca943bab3",
+"t":0,
+"q":"Differentiate 3x^2 + 5x + 6 with respect to x.",
+"a":"6x + 5. Apply the power rule to each term: 3*2x = 6x, 5*1 = 5, and the derivative of the constant 6 is 0.",
+"w":"For ax^n, multiply by the power n and reduce the power by 1; constants become 0.",
+"s":0,
+"r":1
+},
+{
+"id":"ce3ca99f3",
+"t":0,
+"q":"Estimate the square root of 89 without a calculator.",
+"a":"About 9.43. Since 9^2 = 81 and 10^2 = 100, sqrt(89) sits just below halfway between 9 and 10.",
+"w":"Bracketing a number between two nearest perfect squares gives a fast close estimate.",
+"s":0,
+"r":1
+},
+{
+"id":"c301dc659",
+"t":1,
+"q":"Find the area of a rectangle with length 8 m and width 3 m.",
+"a":"24 square metres. Multiply length by width: 8 * 3 = 24.",
+"w":"Rectangle area counts how many unit squares fit across the length and width.",
+"s":1,
+"r":1
+},
+{
+"id":"cf0bccc47",
+"t":1,
+"q":"Find the area of a circle with radius 7 units.",
+"a":"154 square units. Using pi = 22/7, Area = pi * r^2 = (22 / 7) * 7 * 7 = 22 * 7 = 154.",
+"w":"When the radius is a multiple of 7, using pi = 22/7 cancels cleanly by hand.",
+"s":1,
+"r":1
+},
+{
+"id":"cfbf87cac",
+"t":1,
+"q":"Convert 2 hours to seconds.",
+"a":"7,200 seconds. Multiply 2 hours by 60 to get 120 minutes, then multiply 120 by 60 to get 7,200 seconds.",
+"w":"Each hour has 60 minutes and each minute has 60 seconds, so 1 hour equals 3,600 seconds.",
+"s":1,
+"r":1
+},
+{
+"id":"cbf90b9f9",
+"t":1,
+"q":"Convert 75 km to metres.",
+"a":"75,000 metres. Since 1 km equals 1,000 m, multiply 75 by 1,000 to get 75,000 m.",
+"w":"The prefix kilo always means one thousand.",
+"s":1,
+"r":1
+},
+{
+"id":"c27c8f751",
+"t":1,
+"q":"A car travels 60 km in 1 hour. How far does it travel in 2.5 hours?",
+"a":"150 km. Distance = speed * time = 60 * 2.5 = 120 + 30 = 150 km.",
+"w":"Multiply by 2 for the two full hours (120) and add half an hour (30).",
+"s":1,
+"r":1
+},
+{
+"id":"c51ecd444",
+"t":1,
+"q":"What is the sum of the interior angles of a triangle?",
+"a":"180 degrees. Every flat triangle has three inside angles that add up to 180 degrees.",
+"w":"This rule lets you find a missing angle whenever you know the other two.",
+"s":0,
+"r":1
+},
+{
+"id":"ce63bb90c",
+"t":1,
+"q":"What is the formula for the area of a triangle?",
+"a":"Area = (1/2) * base * height. The height must be measured straight up at a right angle to the base.",
+"w":"A triangle is half of a rectangle or parallelogram with the same base and height.",
+"s":0,
+"r":1
+},
+{
+"id":"c5f6044be",
+"t":1,
+"q":"What is the radius of a circle?",
+"a":"It is the straight-line distance from the center of a circle to any point on its edge. It is always half the diameter.",
+"w":"Every point on a circle sits at the exact same radius from the center.",
+"s":0,
+"r":1
+},
+{
+"id":"c4c843a89",
+"t":1,
+"q":"What is the formula for the volume of a rectangular box?",
+"a":"Volume = length * width * height. Multiply all three edge lengths in the same unit.",
+"w":"Volume measures the 3D space inside the box in cubic units.",
+"s":0,
+"r":1
+},
+{
+"id":"cce80e297",
+"t":2,
+"q":"What is photosynthesis?",
+"a":"It is the process by which green plants use sunlight, water, and carbon dioxide to make glucose (food) and release oxygen. It happens mainly in leaves using chlorophyll.",
+"w":"Photosynthesis is how plants store solar energy and supply oxygen to the air.",
+"s":0,
+"r":1
+},
+{
+"id":"c91ba3200",
+"t":2,
+"q":"What is Newton's first law of motion?",
+"a":"An object stays at rest or keeps moving at a constant speed in a straight line unless an unbalanced external force acts on it. This property is called inertia.",
+"w":"Motion does not need a force to continue; it only needs a force to change.",
+"s":0,
+"r":1
+},
+{
+"id":"ce0cd332c",
+"t":4,
+"q":"What is 15 in binary?",
+"a":"1111. In base 2, 15 equals 8 + 4 + 2 + 1, which is 1*2^3 + 1*2^2 + 1*2^1 + 1*2^0.",
+"w":"Each binary place value doubles from right to left: 1, 2, 4, 8.",
+"s":0,
+"r":1
+},
+{
+"id":"cfc9331ef",
+"t":4,
+"q":"What is the difference between RAM and ROM?",
+"a":"RAM is temporary working memory that loses its data when power is turned off. ROM is permanent memory that keeps essential startup instructions even without power.",
+"w":"RAM gives fast space for running apps, while ROM stores fixed firmware.",
+"s":0,
+"r":1
+},
+{
+"id":"c21ff1a95",
+"t":4,
+"q":"What does HTTP stand for and what is its role on the web?",
+"a":"HTTP stands for Hypertext Transfer Protocol. It is the set of rules browsers and web servers use to request and send web pages and data over the internet.",
+"w":"HTTPS adds encryption on top of HTTP so data stays private in transit.",
+"s":0,
+"r":1
+},
+{
+"id":"cb5349c5d",
+"t":4,
+"q":"What is the difference between procedural and functional programming?",
+"a":"Procedural programming solves tasks with step-by-step commands that change program state. Functional programming builds programs from pure functions that avoid changing shared state.",
+"w":"Procedural code focuses on how to change data; functional code focuses on transforming inputs into outputs.",
+"s":0,
+"r":1
+},
+{
+"id":"c39927365",
+"t":5,
+"q":"Name some German federal states (Bundeslaender).",
+"a":"Examples include Bavaria (Bayern), Berlin, Hamburg, Hesse (Hessen), North Rhine-Westphalia, Baden-Wuerttemberg, and Saxony (Sachsen). Germany has 16 federal states in total.",
+"w":"Knowing 4 or 5 states, including the state of your target university, is useful at the interview.",
+"s":0,
+"r":1
+},
+{
+"id":"cd3123bc5",
+"t":5,
+"q":"Which countries border Germany, and what are their capitals?",
+"a":"Germany has 9 neighbours: Denmark (Copenhagen), Poland (Warsaw), Czechia (Prague), Austria (Vienna), Switzerland (Bern), France (Paris), Luxembourg (Luxembourg City), Belgium (Brussels), and the Netherlands (Amsterdam).",
+"w":"Germany sits in central Europe and borders more countries than almost any other European state.",
+"s":0,
+"r":1
+},
+{
+"id":"c77c8ff90",
+"t":5,
+"q":"List the seven continents of the world.",
+"a":"Africa, Antarctica, Asia, Europe, North America, South America, and Australia (also called Oceania).",
+"w":"Asia is the largest by both area and population, while Africa is the second largest.",
+"s":0,
+"r":1
+},
+{
+"id":"c592fef81",
+"t":2,
+"q":"What are the three common states of matter?",
+"a":"Solid, liquid, and gas. Solids have fixed shape and volume, liquids have fixed volume but flow to fit a container, and gases fill the whole container.",
+"w":"How tightly particles are packed and how fast they move determines the state.",
+"s":0,
+"r":0
+},
+{
+"id":"c1b514171",
+"t":2,
+"q":"What is the difference between mass and weight?",
+"a":"Mass is the amount of matter in an object (measured in kg) and stays the same everywhere. Weight is the pull of gravity on that mass (measured in newtons) and changes with gravity.",
+"w":"Your mass is the same on the Moon, but your weight is much lower there.",
+"s":0,
+"r":0
+},
+{
+"id":"c4b3901f8",
+"t":2,
+"q":"What are the three main particles in an atom?",
+"a":"Protons (positive charge) and neutrons (no charge) sit in the central nucleus, while electrons (negative charge) move around the nucleus.",
+"w":"The number of protons decides which chemical element an atom is.",
+"s":0,
+"r":0
+},
+{
+"id":"c5e111b72",
+"t":3,
+"q":"What is the law of demand and supply?",
+"a":"When price rises, buyers usually demand less while sellers supply more. When price falls, buyers demand more and sellers supply less, until the market reaches an equilibrium price.",
+"w":"Prices act as signals that balance what buyers want and what sellers produce.",
+"s":0,
+"r":0
+},
+{
+"id":"c53d9bee6",
+"t":3,
+"q":"What is inflation?",
+"a":"Inflation is a sustained rise in the general price level of goods and services over time. It means each unit of money buys less than before.",
+"w":"Inflation measures the loss of purchasing power across the whole economy, not one item.",
+"s":0,
+"r":0
+},
+{
+"id":"c6515a679",
+"t":3,
+"q":"What is GDP (Gross Domestic Product)?",
+"a":"GDP is the total market value of all final goods and services produced inside a country's borders in a given period, usually one year.",
+"w":"It is the standard measure of the size and growth of a country's economy.",
+"s":0,
+"r":0
+},
+{
+"id":"c058aaebe",
+"t":3,
+"q":"What is opportunity cost?",
+"a":"Opportunity cost is the value of the next best alternative you give up when you make a choice.",
+"w":"Because time and money are limited, every decision has a hidden trade-off.",
+"s":0,
+"r":0
+},
+{
+"id":"ca75d45f9",
+"t":4,
+"q":"What is an operating system (OS)?",
+"a":"An operating system is the core software that manages a computer's hardware, memory, files, and running apps. Examples include Windows, Linux, and macOS.",
+"w":"Without an OS, applications would have to control hardware directly.",
+"s":0,
+"r":0
+},
+{
+"id":"c22dba353",
+"t":4,
+"q":"What is DNS and what does it do?",
+"a":"DNS stands for Domain Name System. It translates human-readable website names like example.com into numeric IP addresses that computers use to connect.",
+"w":"DNS works like the phonebook of the internet.",
+"s":0,
+"r":0
+},
+{
+"id":"c3e15bf1d",
+"t":5,
+"q":"What is the capital of Germany and what currency does it use?",
+"a":"The capital of Germany is Berlin, and its official currency is the euro (EUR). Germany is a founding member of the European Union and the Eurozone.",
+"w":"Basic country facts are common warm-up questions for visa applicants.",
+"s":0,
+"r":0
+},
+{
+"id":"c64b075db",
+"t":5,
+"q":"How is Germany governed?",
+"a":"Germany is a federal parliamentary republic made up of 16 states. The Federal Chancellor leads the government, while the Federal President is the head of state.",
+"w":"Power is shared between the federal government in Berlin and the 16 state governments.",
+"s":0,
+"r":0
+}
+]
+}

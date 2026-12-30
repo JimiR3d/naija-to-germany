@@ -1,0 +1,418 @@
+{
+"label":"Mechanical and industrial engineering",
+"topics":[
+"Mechanics & Forces",
+"Materials & Stress",
+"Thermodynamics & Engines",
+"Fluids & Gears",
+"Manufacturing & Maintenance",
+"Power & Electricity"
+],
+"cards":[
+{
+"id":"c8e0a2390",
+"t":0,
+"q":"What is mechanics?",
+"a":"Mechanics is the branch of physics and engineering that studies how forces act on bodies and how those bodies move or stay at rest. It is divided into statics (bodies at rest) and dynamics (bodies in motion).",
+"w":"Every machine and structure must handle forces safely, so mechanics is the base of mechanical engineering.",
+"s":0,
+"r":1
+},
+{
+"id":"ca683a196",
+"t":0,
+"q":"What is force, and what is its formula?",
+"a":"Force is a push or pull that changes or tries to change the motion or shape of an object. By Newton's second law, F = m * a, where m is mass in kg and a is acceleration in m/s^2. Its SI unit is the newton (N).",
+"w":"Force links mass to motion and is the starting point for almost all mechanical calculations.",
+"s":0,
+"r":1
+},
+{
+"id":"cfdb33901",
+"t":0,
+"q":"What is centrifugal force?",
+"a":"Centrifugal force is the outward apparent force felt by an object moving in a circular path. It acts away from the centre of rotation and equals m * v^2 / r.",
+"w":"Engineers use this concept when designing spinning parts like flywheels, turbines, and centrifuges.",
+"s":0,
+"r":1
+},
+{
+"id":"c2be12bdf",
+"t":1,
+"q":"Define stress and strain, and state the difference between them.",
+"a":"Stress is the internal force per unit cross-sectional area (stress = F / A, in Pa). Strain is the change in length divided by the original length (strain = change in L / L, no unit). Stress is the cause (loading), while strain is the effect (deformation).",
+"w":"Separating load from deformation lets engineers compare materials of any size fairly.",
+"s":0,
+"r":1
+},
+{
+"id":"c81747a80",
+"t":3,
+"q":"What is a gear system?",
+"a":"A gear system is a set of two or more toothed wheels meshed together to transmit rotational motion and torque from one shaft to another without slipping.",
+"w":"Meshed teeth give a positive drive, so the speed ratio stays exact under heavy load.",
+"s":0,
+"r":1
+},
+{
+"id":"c541fbb2d",
+"t":3,
+"q":"What is the use of a gear system?",
+"a":"A gear system is used to change rotational speed, increase or decrease torque, and change the direction of rotation between shafts.",
+"w":"Motors often spin fast with low torque, and gears match that output to what the machine actually needs.",
+"s":0,
+"r":1
+},
+{
+"id":"c4ab7fd07",
+"t":2,
+"q":"State the first law of thermodynamics.",
+"a":"Energy cannot be created or destroyed; it can only change from one form to another. For a closed system, heat added equals the change in internal energy plus work done (Q = dU + W).",
+"w":"It is the energy balance rule used to analyse every engine, boiler, and turbine.",
+"s":0,
+"r":1
+},
+{
+"id":"cc94d7c5b",
+"t":0,
+"q":"A 10 kg object accelerates at 4 m/s^2. Calculate the force acting on it.",
+"a":"Use F = m * a. F = 10 kg * 4 m/s^2 = 40 N.",
+"w":"Multiplying mass in kg by acceleration in m/s^2 gives force directly in newtons.",
+"s":1,
+"r":1
+},
+{
+"id":"c9d1799bf",
+"t":0,
+"q":"A pressure of 200 Pa acts on an area of 5 m^2. Find the force.",
+"a":"Use F = P * A. F = 200 Pa * 5 m^2 = 1000 N.",
+"w":"Since pressure is force divided by area, multiplying pressure by area gives total force.",
+"s":1,
+"r":1
+},
+{
+"id":"cf3a6be43",
+"t":0,
+"q":"A force of 50 N moves a box 6 m in the direction of the force. Find the work done.",
+"a":"Use W = F * d. W = 50 N * 6 m = 300 J.",
+"w":"Work is done only when a force moves an object through a distance.",
+"s":1,
+"r":1
+},
+{
+"id":"cb627a842",
+"t":5,
+"q":"A machine does 600 J of work in 12 s. Calculate its power.",
+"a":"Use P = W / t. P = 600 J / 12 s = 50 W.",
+"w":"Power measures how fast work is done, and 1 watt equals 1 joule per second.",
+"s":1,
+"r":1
+},
+{
+"id":"c6f88ffc9",
+"t":5,
+"q":"A machine has a work input of 500 J and a work output of 400 J. Find its efficiency.",
+"a":"Efficiency = (work output / work input) * 100%. Efficiency = (400 / 500) * 100% = 80%.",
+"w":"Real machines lose some energy to friction and heat, so efficiency is always below 100%.",
+"s":1,
+"r":1
+},
+{
+"id":"c23b068a1",
+"t":1,
+"q":"A steel rod of original length 2 m stretches by 0.01 m under load. Find the strain.",
+"a":"Use strain = increase in length / original length. Strain = 0.01 m / 2 m = 0.005 (no unit).",
+"w":"Because both lengths have the same unit, they cancel out and strain is a pure number.",
+"s":1,
+"r":1
+},
+{
+"id":"ca60dafc2",
+"t":0,
+"q":"A force of 40 N is applied at right angles to a spanner 0.5 m long. Find the torque.",
+"a":"Use T = F * r. T = 40 N * 0.5 m = 20 Nm.",
+"w":"Torque is the turning effect of a force, so a longer lever gives more turning force.",
+"s":1,
+"r":1
+},
+{
+"id":"cc920c4a0",
+"t":5,
+"q":"A 200 V supply is connected across a 20 ohm resistor. Find the current and the power in kW.",
+"a":"By Ohm's law, I = V / R = 200 / 20 = 10 A. Power P = V * I = 200 * 10 = 2000 W. Divide by 1000 to convert to kW: 2000 / 1000 = 2 kW.",
+"w":"Combining V = I * R with P = V * I and dividing watts by 1000 solves most basic electrical sums.",
+"s":1,
+"r":1
+},
+{
+"id":"c1a7fb2d1",
+"t":5,
+"q":"A 2000 W heater runs for 5 hours. How much electrical energy is used in kWh?",
+"a":"Convert power to kW: 2000 W / 1000 = 2 kW. Energy = power * time = 2 kW * 5 h = 10 kWh.",
+"w":"Electricity bills measure energy in kilowatt-hours, not power in watts.",
+"s":1,
+"r":1
+},
+{
+"id":"c556579c7",
+"t":1,
+"q":"A force of 400 N acts on a bar with a cross-sectional area of 2 m^2. Find the stress.",
+"a":"Use stress = F / A. Stress = 400 N / 2 m^2 = 200 Pa.",
+"w":"Stress tells you how concentrated the force is inside the material.",
+"s":1,
+"r":0
+},
+{
+"id":"c37b5f8ff",
+"t":3,
+"q":"A driver gear with 20 teeth turns at 600 rpm and meshes with a 40-tooth driven gear. Find the driven gear speed.",
+"a":"Use N2 = N1 * (T1 / T2). N2 = 600 * (20 / 40) = 300 rpm.",
+"w":"A larger driven gear turns slower than the driver gear, while multiplying the torque.",
+"s":1,
+"r":0
+},
+{
+"id":"c946e9188",
+"t":0,
+"q":"A hoist lifts a 200 N load by 5 m in 10 s. Calculate the power used.",
+"a":"First find work: W = F * d = 200 * 5 = 1000 J. Then find power: P = W / t = 1000 / 10 = 100 W.",
+"w":"Breaking the sum into work first and then dividing by time avoids formula mistakes.",
+"s":1,
+"r":0
+},
+{
+"id":"c9f891b7b",
+"t":5,
+"q":"An electric motor takes 250 W of input power and delivers 200 W of output power. Find its efficiency.",
+"a":"Efficiency = (output power / input power) * 100%. Efficiency = (200 / 250) * 100% = 80%.",
+"w":"Efficiency works the same way whether you use power or work, as long as both have the same unit.",
+"s":1,
+"r":0
+},
+{
+"id":"c773b70f6",
+"t":2,
+"q":"A heat engine absorbs 800 J of heat and rejects 600 J. Find its thermal efficiency.",
+"a":"Net work = 800 - 600 = 200 J. Thermal efficiency = (200 / 800) * 100% = 25%.",
+"w":"Only the heat converted into work counts as useful output in a heat engine.",
+"s":1,
+"r":0
+},
+{
+"id":"cc8a0bee9",
+"t":2,
+"q":"State the second law of thermodynamics.",
+"a":"Heat flows naturally from a hotter body to a colder body, never the other way without work input. Also, no heat engine can convert 100% of heat into work in a cycle.",
+"w":"It explains why every engine needs a cooling system and why total entropy increases.",
+"s":0,
+"r":0
+},
+{
+"id":"cc0457d4f",
+"t":2,
+"q":"What is the difference between heat and temperature?",
+"a":"Heat is energy in transit due to a temperature difference, measured in joules. Temperature is a measure of how hot or cold a body is (average kinetic energy of its particles), measured in kelvin or Celsius.",
+"w":"Two objects at the same temperature can have very different amounts of internal energy.",
+"s":0,
+"r":0
+},
+{
+"id":"c5b1a2d69",
+"t":2,
+"q":"Name and explain the three modes of heat transfer.",
+"a":"Conduction is heat flow through a solid by particle vibration. Convection is heat transfer by moving fluids like air or water. Radiation is heat transfer by electromagnetic waves, which needs no medium.",
+"w":"Knowing which mode dominates lets engineers choose the right insulation or cooling fins.",
+"s":0,
+"r":0
+},
+{
+"id":"c51724fbf",
+"t":2,
+"q":"List the four strokes of a four-stroke petrol engine in order.",
+"a":"The four strokes are intake (air-fuel mixture enters), compression (mixture is squeezed), power (spark ignites mixture and pushes piston down), and exhaust (burnt gases leave).",
+"w":"Only one of the four strokes produces power, so a flywheel keeps the engine spinning smoothly.",
+"s":0,
+"r":0
+},
+{
+"id":"c2c850f89",
+"t":2,
+"q":"What is the main difference between a petrol engine and a diesel engine?",
+"a":"A petrol engine uses a spark plug to ignite a compressed air-fuel mixture. A diesel engine compresses only air to a very high temperature, then injects fuel which ignites on its own.",
+"w":"Higher compression makes diesel engines more fuel-efficient and able to produce higher torque.",
+"s":0,
+"r":0
+},
+{
+"id":"c594ffa6e",
+"t":2,
+"q":"What is a heat exchanger?",
+"a":"A heat exchanger is a device that transfers heat between two fluids at different temperatures without mixing them. A car radiator is a common example.",
+"w":"It allows engines, boilers, and factories to cool hot streams or recover waste heat.",
+"s":0,
+"r":0
+},
+{
+"id":"ca777620a",
+"t":3,
+"q":"What is gear ratio?",
+"a":"Gear ratio is the ratio of the number of teeth on the driven gear to the number of teeth on the driver gear. It also equals the input speed divided by the output speed.",
+"w":"A gear ratio greater than 1 reduces speed and increases torque.",
+"s":0,
+"r":0
+},
+{
+"id":"cf582db7c",
+"t":3,
+"q":"What is the difference between laminar flow and turbulent flow?",
+"a":"In laminar flow, fluid moves in smooth, parallel layers with little mixing, usually at low speeds. In turbulent flow, fluid moves in irregular eddies and swirls, usually at high speeds.",
+"w":"The Reynolds number predicts which flow will occur, which affects pipe friction and pump size.",
+"s":0,
+"r":0
+},
+{
+"id":"c76e4a36b",
+"t":3,
+"q":"State Pascal's law.",
+"a":"Pressure applied to a confined, incompressible fluid is transmitted equally in all directions throughout the fluid.",
+"w":"This is how hydraulic jacks and car brakes multiply a small hand or foot force into a large lifting force.",
+"s":0,
+"r":0
+},
+{
+"id":"cd5de2099",
+"t":3,
+"q":"State Bernoulli's principle.",
+"a":"In a steady, flowing, incompressible fluid with no friction, an increase in fluid speed happens at the same time as a decrease in static pressure or potential energy.",
+"w":"It explains lift on aircraft wings and how venturi meters measure flow rate in pipes.",
+"s":0,
+"r":0
+},
+{
+"id":"c0a6ee8de",
+"t":3,
+"q":"What is viscosity?",
+"a":"Viscosity is a fluid's internal resistance to flow. Honey has high viscosity, while water has low viscosity.",
+"w":"Engine oil must have the right viscosity to lubricate moving parts without causing too much drag.",
+"s":0,
+"r":0
+},
+{
+"id":"cb16945ff",
+"t":3,
+"q":"What is the difference between a pump and a compressor?",
+"a":"A pump moves incompressible fluids (liquids like water or oil) and raises their pressure. A compressor squeezes compressible fluids (gases like air) to raise their pressure and reduce volume.",
+"w":"Liquids barely change volume under pressure, so pumps and compressors need different designs.",
+"s":0,
+"r":0
+},
+{
+"id":"ca477db28",
+"t":1,
+"q":"State Hooke's law and define Young's modulus.",
+"a":"Hooke's law states that within the elastic limit, stress is directly proportional to strain. Young's modulus (E) is the ratio of stress to strain in this elastic region, measuring stiffness.",
+"w":"A material with a higher Young's modulus, like steel, bends less under the same load than aluminium.",
+"s":0,
+"r":0
+},
+{
+"id":"c02d4e3ab",
+"t":1,
+"q":"What is the difference between elastic deformation and plastic deformation?",
+"a":"Elastic deformation is temporary: the material returns to its original shape when the load is removed. Plastic deformation is permanent: the material stays bent or stretched after unloading.",
+"w":"Structures must stay in the elastic range during service, while metal forming uses plastic deformation.",
+"s":0,
+"r":0
+},
+{
+"id":"cd51ea90c",
+"t":1,
+"q":"What is the difference between ductile and brittle materials?",
+"a":"A ductile material, like mild steel, stretches a lot before breaking. A brittle material, like cast iron or glass, breaks suddenly with very little stretching.",
+"w":"Ductile materials give visible warning before failure, making them safer for beams and shafts.",
+"s":0,
+"r":0
+},
+{
+"id":"c5dd29b32",
+"t":1,
+"q":"What is the difference between hardness and toughness?",
+"a":"Hardness is a material's resistance to scratching, wear, or surface indentation. Toughness is its ability to absorb energy and resist sudden impact without fracturing.",
+"w":"A very hard tool can still be brittle, so engineers balance both properties for each job.",
+"s":0,
+"r":0
+},
+{
+"id":"cbcac4f85",
+"t":1,
+"q":"What is fatigue in engineering materials?",
+"a":"Fatigue is the gradual weakening and cracking of a material under repeated cyclic loading, even when each load is well below its static strength.",
+"w":"Most failures in rotating shafts, bridges, and aircraft parts happen from fatigue, not one big overload.",
+"s":0,
+"r":0
+},
+{
+"id":"cffa6f556",
+"t":1,
+"q":"What is heat treatment of metals?",
+"a":"Heat treatment is the controlled heating and cooling of a metal to change its internal structure and mechanical properties. For example, quenching makes steel harder, while annealing makes it softer and easier to machine.",
+"w":"It lets engineers tune the same alloy to be hard on the outside or tough on the inside.",
+"s":0,
+"r":0
+},
+{
+"id":"c0c8a3ef7",
+"t":4,
+"q":"What is the difference between casting and forging?",
+"a":"Casting pours molten metal into a mould where it solidifies into shape. Forging shapes solid heated metal by hammering or pressing it under high force.",
+"w":"Casting handles complex shapes easily, while forging aligns the metal grain to make stronger parts.",
+"s":0,
+"r":0
+},
+{
+"id":"c7f4482b6",
+"t":4,
+"q":"What is CNC machining?",
+"a":"CNC (Computer Numerical Control) machining uses pre-programmed computer software to control cutting tools like lathes and milling machines automatically.",
+"w":"It produces accurate, repeatable parts much faster than manual machining.",
+"s":0,
+"r":0
+},
+{
+"id":"c04d94ea7",
+"t":4,
+"q":"What is the difference between welding, brazing, and soldering?",
+"a":"Welding melts the base metals themselves to fuse them together. Brazing and soldering melt only a filler metal without melting the base metals; brazing uses higher temperatures (above 450 C) than soldering.",
+"w":"Welding gives the strongest structural joint, while soldering and brazing suit thin parts or electronics.",
+"s":0,
+"r":0
+},
+{
+"id":"c52780ba5",
+"t":4,
+"q":"What is the difference between preventive maintenance and corrective maintenance?",
+"a":"Preventive maintenance is scheduled servicing done before a machine fails, like regular oil changes. Corrective maintenance is repair work done after a breakdown has already happened.",
+"w":"Preventive maintenance cuts costly unplanned downtime and extends equipment life.",
+"s":0,
+"r":0
+},
+{
+"id":"c6168b7a1",
+"t":4,
+"q":"What is predictive maintenance?",
+"a":"Predictive maintenance uses sensors and data, such as vibration or temperature checks, to monitor machine health and schedule repairs just before a fault turns into a failure.",
+"w":"It avoids both sudden breakdowns and unnecessary part replacements.",
+"s":0,
+"r":0
+},
+{
+"id":"c5eeead1a",
+"t":4,
+"q":"What is lean manufacturing?",
+"a":"Lean manufacturing is a production approach focused on creating maximum value for the customer while eliminating waste, such as excess inventory, waiting time, and defects.",
+"w":"Industrial engineers use lean methods to cut costs, shorten lead times, and improve quality.",
+"s":0,
+"r":0
+}
+]
+}

@@ -1,0 +1,9 @@
+name: Something is wrong or out of date
+description: A wrong answer, an old rule or a page that doesn't work
+labels: [mistake]
+body:
+  - type: textarea
+    attributes: { label: What is wrong, and on which page? }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Where can I check it?, description: An official link, if you have one. }

@@ -1,0 +1,56 @@
+{
+"checked": "2026-12-29",
+"messages": 55000, "from": "2022-03", "to": "2026-12",
+"queue": [["2026-11-17","2025-11-19"],["2026-11-26","2025-12-19"],["2026-12-03","2026-01-08"],["2026-12-08","2026-01-26"],["2026-12-12","2026-02-02"],["2026-12-16","2026-02-11"],["2026-12-18","2026-03-10"]],
+"waits": [["2026-01","Feb 2024",23],["2026-03","Apr to June 2024",22],["2026-05","Aug 2024",21],["2026-06","Sep to Nov 2024",20],["2026-07","Nov 2024 to Jan 2025",18],["2026-09","Apr to July 2025",16],["2026-11","Nov to Dec 2025",12],["2026-12","Jan to Mar 2026",10]],
+"topics": [
+{"id":"wait","icon":"clock","title":"The waiting list","short":"The day you register is your place in the queue.","points":[
+["m","In December 2026 the email was reaching people who had registered about 9 to 11 months earlier. In June 2026 people had waited around 20 months, so don’t plan around one number."],
+["m","The portal asks for your admission letter and your blocked account confirmation, or the paper that says the account was opened, before you can join."],
+["m","It writes to you every month to ask if you are still interested. People lost their place by not answering."],
+["o","PhD admissions, German or EU public scholarships, and a first class from the last two years with a master’s admission go in a separate category.",0],
+["m","Don’t count on moving your appointment. People were told different things about how often it’s allowed."]]},
+{"id":"papers","icon":"file-text","title":"Your papers","short":"Your name and birth date should match on every page.","points":[
+["m","Names or birth dates that don’t match are one of the most reported reasons for a refusal. An affidavit can explain a name difference."],
+["m","Bring the original WAEC or NECO certificate. People reported refusals after bringing a printed online one."],
+["o","One black and white A4 copy of everything, plus the original. Not stapled, and in the order of the sorting list.",1],
+["o","Born on or after 15 December 1992, you need the NPC birth certificate. Born before that, or if you have no NPC certificate, you need three papers: a certified copy of your first local registration, a declaration of age sworn by one of your parents, and a copy of that parent’s ID with the signature. If both parents have died, the head of the family swears it.",0],
+["m","Scan the QR code on your affidavit yourself before you hand it in."]]},
+{"id":"money","icon":"wallet","title":"Blocked account","short":"€992 a month for up to a year, so €11,904.","points":[
+["o","The confirmation must show the amount paid in and the monthly amount. A transfer receipt is not enough.",2],
+["m","Most people in the groups used Expatrio and said it was quick. Several said Fintiba asked Nigerians for more papers. That’s their experience, not a recommendation."],
+["m","Providers ask for a tax number. People used their Nigerian one."],
+["o","A formal obligation letter from someone in Germany can replace the account. It must cover your whole stay, carry the remark “nachgewiesen”, and be no older than six months. Bring the original and one copy.",2],
+["m","Nobody can sell you that letter, and a “loan” that fills your blocked account is a scam."]]},
+{"id":"test","icon":"clipboard-check","title":"The written test","short":"About 9 short questions on your bachelor’s subject.","link":["test.html","Practise the test"],"points":[
+["m","You get 5 to 10 minutes. About five questions are theory and three or four are small sums."],
+["m","Nearly everyone is asked for one course from their degree and the lecturer who taught it."],
+["m","It’s about what you studied before, not the course you are going to."],
+["m","Some people, mostly with a first class or a scholarship, still get a spoken interview: why Germany, why this course, who pays, and what you’ll do after."],
+["m","The date can come with only a week’s notice, so practise before you get it."]]},
+{"id":"after","icon":"mail","title":"The decision","short":"From the same day to several months.","points":[
+["m","If they write to ask for your health insurance after the appointment, people took that as a good sign. It isn’t a promise."],
+["m","The free appeal, called a remonstration, ended in July 2025. After a refusal you apply again or go to court in Berlin within one month."],
+["m","Court is slow and expensive. People reported €2,700 to €5,000 for a lawyer and 8 to 15 months of waiting."],
+["m","If you apply again, deal with the exact reason in the letter before you send anything."]]},
+{"id":"insurance","icon":"heart-pulse","title":"Health insurance","short":"Your age decides which kind you can get.","points":[
+["m","Under 30, most people took public student insurance such as TK, Barmer, AOK or DAK. Ask for this year’s price, because it goes up."],
+["m","Travel insurance covers the first days, until the student insurance starts. Its start date should match the day you arrive."],
+["m","From 30, the student price usually no longer applies. Ask your university what proof of insurance it needs before you buy a private one."]]},
+{"id":"admission","icon":"graduation-cap","title":"Getting admission","short":"Start with the DAAD course search.","points":[
+["m","Filter by English and by start date on daad.de, then read the entry rules on the university’s own page."],
+["m","If the course uses uni-assist, send everything 4 to 6 weeks before the deadline. Checking takes that long."],
+["m","Some universities accept a letter saying your degree was taught in English. Others want IELTS. Get the answer in writing."],
+["m","Admissions run out while people wait. Before you accept, ask if you can move the start date. Every university has its own rule."],
+["m","Most public universities charge a semester fee and no tuition. The fees people reported went from about €70 to €500."]]},
+{"id":"home","icon":"house","title":"Housing and moving","short":"Apply for a student room the day you’re admitted.","points":[
+["m","Waiting lists for student rooms run from six months to two years. Apply early and have a second plan."],
+["m","Never pay before you, or someone you trust, has seen the room and you have a contract."],
+["m","Ask for the landlord’s form, the Wohnungsgeberbestätigung. Without it you can’t register your address."],
+["m","Course and city WhatsApp groups are where many people found their first room."],
+["m","Book the flight after you have the visa. You can’t enter Germany before its start date."]]},
+{"id":"scams","icon":"triangle-alert","title":"Scams","short":"Nobody can sell you an earlier date.","points":[
+["m","Scammers copy the name and picture of group admins and write to you first. Check in the group before you answer."],
+["m","Sponsorship letters, cheap blocked accounts and guaranteed admissions for a fee were all reported as scams."],
+["o","A forged paper means an immediate refusal, an entry in a warning database and a ban from the whole Schengen area.",0]]}
+]}

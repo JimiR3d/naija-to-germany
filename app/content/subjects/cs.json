@@ -1,0 +1,2197 @@
+{
+"label":"Computer science and IT",
+"topics":[
+"Asked at the visa test",
+"Binary and bytes",
+"Big-O and logs",
+"Quick sums",
+"Data structures",
+"Hashing, search, sort",
+"Programming basics",
+"Programming styles",
+"Operating systems",
+"Databases",
+"Networks and web",
+"Software engineering"
+],
+"cards":[
+{
+"id":"c9fe90b93",
+"t":0,
+"q":"What is the difference between procedural and functional programming?",
+"a":"Procedural programming writes a program as a list of steps that change shared variables and state, like in C. Functional programming builds programs from pure functions that return values without changing outside state, like in Haskell or parts of Python and JavaScript.",
+"w":"Procedural code focuses on how to change data step by step, while functional code focuses on transforming inputs into outputs.",
+"s":0,
+"r":1
+},
+{
+"id":"c6a13a069",
+"t":0,
+"q":"What is a hash function, and what is it used for?",
+"a":"A hash function takes input of any size and turns it into a fixed-size output called a hash, where the same input always gives the same hash. It is used for fast lookup in hash tables, checking file integrity, storing passwords safely, and digital signatures.",
+"w":"It acts like a digital fingerprint that makes searching and verifying data fast.",
+"s":0,
+"r":1
+},
+{
+"id":"cc25272bf",
+"t":0,
+"q":"What is concurrency in programming?",
+"a":"Concurrency means a program handles multiple tasks in overlapping time periods, such as switching between threads to make progress on each. It is different from parallelism, where tasks run at the exact same instant on multiple CPU cores.",
+"w":"Concurrency is about structuring a program to deal with many things at once, even on a single core.",
+"s":0,
+"r":1
+},
+{
+"id":"c7a248c1e",
+"t":0,
+"q":"What is version control, and what is it used for?",
+"a":"Version control is a system that tracks changes to files over time, such as Git with GitHub or GitLab. Teams use it to view history, roll back mistakes, work on separate branches, and merge code safely.",
+"w":"It keeps a full safety net of your code history so multiple developers can work together without overwriting each other.",
+"s":0,
+"r":1
+},
+{
+"id":"c089c0492",
+"t":0,
+"q":"A hash table has 100 slots and 75 elements. What is the load factor?",
+"a":"The load factor is 0.75. You divide the number of stored elements (75) by the total number of slots (100).",
+"w":"Load factor measures how full a hash table is, and high values mean more collisions and slower lookups.",
+"s":1,
+"r":1
+},
+{
+"id":"c63b40ec5",
+"t":0,
+"q":"If 8 bits equal 1 byte, how many bits are in 64 bytes?",
+"a":"There are 512 bits in 64 bytes. Multiply 64 bytes by 8 bits per byte to get 512.",
+"w":"Every byte holds 8 binary digits, so converting bytes to bits is always multiplying by 8.",
+"s":1,
+"r":1
+},
+{
+"id":"cb405530f",
+"t":0,
+"q":"If a function runs in O(log n), about how many steps does it take for n = 32?",
+"a":"It takes about 5 steps. In computer science, log means base 2, and 2 to the power of 5 is 32.",
+"w":"O(log n) algorithms cut the problem in half each step, like binary search.",
+"s":0,
+"r":1
+},
+{
+"id":"c07074c01",
+"t":0,
+"q":"What is 50% of 1024?",
+"a":"50% of 1024 is 512. Taking 50% is the same as dividing by 2.",
+"w":"1024 is 2 to the power of 10, so half of it is 2 to the power of 9, which is 512.",
+"s":1,
+"r":1
+},
+{
+"id":"c34e2bca3",
+"t":0,
+"q":"What is 15 in binary?",
+"a":"15 in binary is 1111. Each bit stands for a power of 2, so 8 + 4 + 2 + 1 equals 15.",
+"w":"Four binary ones represent the largest value you can store in 4 bits.",
+"s":0,
+"r":1
+},
+{
+"id":"c8dd739c3",
+"t":0,
+"q":"What is recursion?",
+"a":"Recursion is when a function calls itself on a smaller version of the same problem until it hits a base case that stops the calls. Common examples are factorial calculation and tree traversal.",
+"w":"Without a base case, a recursive function would call itself forever and crash the stack.",
+"s":0,
+"r":1
+},
+{
+"id":"ca07aeaa8",
+"t":0,
+"q":"What is OOP (object-oriented programming)?",
+"a":"Object-oriented programming organizes code into objects that bundle data (attributes) and behavior (methods) together. Its four main pillars are encapsulation, abstraction, inheritance, and polymorphism.",
+"w":"Grouping data with the functions that use it makes large software easier to model and maintain.",
+"s":0,
+"r":1
+},
+{
+"id":"c3a9dff42",
+"t":0,
+"q":"What is the difference between stack and heap memory?",
+"a":"Stack memory is fast, fixed in size, and managed automatically for function calls and local variables. Heap memory is larger, slower, and used for dynamic objects created at runtime, freed manually or by a garbage collector.",
+"w":"Stack follows a strict last-in first-out order, while heap lets objects live beyond a single function call.",
+"s":0,
+"r":1
+},
+{
+"id":"c7d2840fa",
+"t":0,
+"q":"What is a database index used for?",
+"a":"A database index is a data structure, usually a B-tree, that speeds up searching and filtering rows on a column. The tradeoff is extra disk space and slightly slower inserts and updates.",
+"w":"It works like the index at the back of a book so the database does not have to scan every single row.",
+"s":0,
+"r":1
+},
+{
+"id":"cbe7f1c47",
+"t":0,
+"q":"A program uses 245 MB of memory and needs 378 MB extra. What is the total?",
+"a":"The total memory needed is 623 MB. Add 245 and 378 together.",
+"w":"Break it down quickly by adding 200 + 300 = 500, 40 + 70 = 110, and 5 + 8 = 13.",
+"s":1,
+"r":1
+},
+{
+"id":"c33954275",
+"t":0,
+"q":"If an algorithm runs in O(n^2), about how many operations does it take for n = 16?",
+"a":"It takes about 256 operations. Square n by computing 16 times 16.",
+"w":"Quadratic time grows fast because nested loops compare every item against every other item.",
+"s":1,
+"r":1
+},
+{
+"id":"cbfb76169",
+"t":0,
+"q":"What is an algorithm? Give an everyday example.",
+"a":"An algorithm is a finite, ordered set of clear steps that solves a problem. An everyday example is following a cooking recipe or the steps to withdraw cash from an ATM.",
+"w":"Every program is built on algorithms, and they must always finish in a finite number of steps.",
+"s":0,
+"r":1
+},
+{
+"id":"c1c24e914",
+"t":0,
+"q":"What is an operating system, and what is its role?",
+"a":"An operating system is core system software like Linux, Windows, or Android that sits between hardware and applications. Its role is to manage system resources such as CPU, memory, files, and devices, and provide a standard interface for users and programs.",
+"w":"Without an OS, every app would have to control the processor, memory, and disk hardware directly.",
+"s":0,
+"r":1
+},
+{
+"id":"c923bbc4a",
+"t":0,
+"q":"What is the difference between RAM and ROM?",
+"a":"RAM is volatile working memory that the CPU can read and write to, and it loses all data when power is turned off. ROM is non-volatile, mostly read-only memory that keeps permanent firmware like the boot program.",
+"w":"RAM holds what your computer is working on right now, while ROM holds what it needs just to start up.",
+"s":0,
+"r":1
+},
+{
+"id":"cc4d858a5",
+"t":0,
+"q":"Name and briefly explain two computer networks.",
+"a":"A LAN (Local Area Network) connects devices in a small area like a home, school, or office. A WAN (Wide Area Network) connects networks across a large geographic area, such as the internet.",
+"w":"Networks are grouped mainly by the physical distance they cover.",
+"s":0,
+"r":1
+},
+{
+"id":"cf9007fb3",
+"t":0,
+"q":"What does HTTP mean, and what is its role?",
+"a":"HTTP stands for HyperText Transfer Protocol. It is the request and response protocol that web browsers and servers use to exchange web pages and data, with HTTPS adding encryption.",
+"w":"It defines the rules for how your browser asks a server for a page and how the server replies.",
+"s":0,
+"r":1
+},
+{
+"id":"c4baa6118",
+"t":0,
+"q":"What is 15 times 6?",
+"a":"15 times 6 is 90. You can compute 10 times 6 (60) plus 5 times 6 (30).",
+"w":"Splitting a number into tens and ones makes quick mental multiplication reliable under test pressure.",
+"s":1,
+"r":1
+},
+{
+"id":"ced520a53",
+"t":0,
+"q":"What is 64 plus 8?",
+"a":"64 plus 8 is 72.",
+"w":"Adding 6 brings 64 to 70, and adding the remaining 2 gives 72.",
+"s":1,
+"r":1
+},
+{
+"id":"c9929caea",
+"t":0,
+"q":"Software costs $120 with a 10% discount. What do you pay?",
+"a":"You pay $108. Ten percent of $120 is $12, and $120 minus $12 equals $108.",
+"w":"A 10% discount means you pay 90% of the original price.",
+"s":1,
+"r":1
+},
+{
+"id":"cb2301282",
+"t":0,
+"q":"A program needs 3 GB of RAM and 12 GB is free. How many copies can run?",
+"a":"4 copies can run. Divide the 12 GB available by 3 GB per copy.",
+"w":"Simple division checks how many full units fit inside a fixed resource limit.",
+"s":1,
+"r":1
+},
+{
+"id":"c8dcaf8bd",
+"t":0,
+"q":"2 MB downloads in 5 seconds. How much downloads in 10 seconds?",
+"a":"4 MB downloads in 10 seconds. Since 10 seconds is double 5 seconds, the data downloaded also doubles.",
+"w":"At a steady download speed, doubling the time doubles the amount of data transferred.",
+"s":1,
+"r":1
+},
+{
+"id":"c7ac2fe8a",
+"t":0,
+"q":"What are the advantages and disadvantages of digitalization?",
+"a":"Advantages include faster communication, easier access to information, automation of routine tasks, and lower costs. Disadvantages include cybersecurity and privacy risks, job displacement, and heavy dependence on digital systems.",
+"w":"Digitalization boosts efficiency and reach, but introduces security, social, and reliability tradeoffs.",
+"s":0,
+"r":1
+},
+{
+"id":"c0fe0fe34",
+"t":0,
+"q":"What are the main types of computer networks?",
+"a":"The four main types by size are PAN (Personal Area Network, like Bluetooth), LAN (Local Area Network, like an office), MAN (Metropolitan Area Network, across a city), and WAN (Wide Area Network, like the internet).",
+"w":"Remembering PAN, LAN, MAN, WAN in order from smallest to largest makes them easy to recall.",
+"s":0,
+"r":1
+},
+{
+"id":"cfb8b4c42",
+"t":0,
+"q":"What are the main types of operating systems?",
+"a":"Common types include batch, time-sharing (multitasking), distributed, network, real-time (RTOS), and mobile operating systems. Examples range from Linux and Windows for general multitasking to Android and iOS for mobile devices.",
+"w":"Different devices need different OS designs depending on whether they prioritize speed, multitasking, or strict deadlines.",
+"s":0,
+"r":1
+},
+{
+"id":"ce80d1fd9",
+"t":0,
+"q":"What is HTML?",
+"a":"HTML stands for HyperText Markup Language. It is the standard markup language used to structure content on web pages, such as headings, paragraphs, links, and images.",
+"w":"HTML provides the structure of a webpage, while CSS handles styling and JavaScript adds interactivity.",
+"s":0,
+"r":1
+},
+{
+"id":"c8941d2e1",
+"t":1,
+"q":"If 8 bits = 1 byte, how many bits are in 64 bytes?",
+"a":"512 bits. Multiply 64 bytes by 8 bits per byte (64 x 8 = 512).",
+"w":"Every byte always holds 8 bits, so bytes to bits is always multiply by 8.",
+"s":1,
+"r":0
+},
+{
+"id":"cd065a83b",
+"t":2,
+"q":"What does Big-O notation measure?",
+"a":"Big-O notation gives an upper bound on how an algorithm's time or memory grows as the input size n gets large. It keeps the fastest-growing term and drops constant factors.",
+"w":"It lets you compare algorithms fairly without depending on the speed of a specific computer.",
+"s":0,
+"r":0
+},
+{
+"id":"c49931c68",
+"t":3,
+"q":"What is 15 x 6?",
+"a":"90. Split 15 into 10 and 5: (10 x 6) + (5 x 6) = 60 + 30 = 90.",
+"w":"Breaking a number into tens and ones makes mental multiplication fast and reliable.",
+"s":1,
+"r":0
+},
+{
+"id":"c56592715",
+"t":4,
+"q":"What is an array?",
+"a":"A fixed-size collection of items of the same data type stored next to each other in memory. Each item is accessed directly by its index number, starting at 0.",
+"w":"Contiguous memory lets the computer jump straight to any index in O(1) time.",
+"s":0,
+"r":0
+},
+{
+"id":"cc08ce501",
+"t":5,
+"q":"What is a hash table, and how fast is a lookup on average?",
+"a":"A hash table stores key-value pairs in an array using a hash function to pick each key's index. Lookup, insert and delete take O(1) time on average, and O(n) in the worst case.",
+"w":"Jumping straight to an index avoids scanning the whole list.",
+"s":0,
+"r":0
+},
+{
+"id":"c90c2ce69",
+"t":6,
+"q":"What is OOP?",
+"a":"Object-oriented programming organizes code into objects that bundle data and methods together. Its four pillars are encapsulation, abstraction, inheritance, and polymorphism.",
+"w":"Grouping related data and behavior makes large programs easier to model, reuse, and maintain.",
+"s":0,
+"r":0
+},
+{
+"id":"cc5fdd0a7",
+"t":7,
+"q":"What is procedural programming?",
+"a":"Procedural programming structures a program as a list of instructions grouped into reusable procedures or functions. Data and functions are kept separate, and procedures modify shared variables in order.",
+"w":"It mirrors how a CPU executes instructions one after another, which makes it simple and fast for small scripts and system code.",
+"s":0,
+"r":0
+},
+{
+"id":"ca87eae30",
+"t":8,
+"q":"What is the role of an operating system?",
+"a":"An operating system manages hardware and software resources such as CPU time, memory, files, and devices. It also provides a common interface for users and programs to run safely. Examples include Windows, Linux, and Android.",
+"w":"Without an OS, every program would have to talk directly to hardware and fight over resources.",
+"s":0,
+"r":0
+},
+{
+"id":"c1af7cf44",
+"t":9,
+"q":"What is a relational database?",
+"a":"A relational database stores data in tables made of rows and columns. Tables link to each other using primary and foreign keys. Examples include PostgreSQL, MySQL, and Oracle.",
+"w":"Tables and keys keep structured data organised without repeating it everywhere.",
+"s":0,
+"r":0
+},
+{
+"id":"c0ad050a5",
+"t":10,
+"q":"Name and explain two computer networks.",
+"a":"A LAN (Local Area Network) connects devices in a small area like a home, office, or school. A WAN (Wide Area Network) connects networks across a large geographical area, such as the internet.",
+"w":"Networks are grouped by size: PAN (personal), LAN (local), MAN (city), and WAN (wide area).",
+"s":0,
+"r":0
+},
+{
+"id":"cc445c41d",
+"t":11,
+"q":"What is the Software Development Life Cycle (SDLC)?",
+"a":"The SDLC is the structured process for planning, designing, building, testing, deploying, and maintaining software. It helps teams deliver reliable software on time and within budget.",
+"w":"Following clear phases catches problems early, when they are cheaper to fix.",
+"s":0,
+"r":0
+},
+{
+"id":"cd12ad842",
+"t":1,
+"q":"A program uses 245 MB and needs 378 MB extra. What is the total?",
+"a":"623 MB. Add 245 MB and 378 MB to get 623 MB.",
+"w":"Both amounts use the same unit (MB), so you can add the numbers directly.",
+"s":1,
+"r":0
+},
+{
+"id":"cfce83cc0",
+"t":2,
+"q":"What is the Big-O complexity of 3n^2 + 5n + 100?",
+"a":"O(n^2). You drop smaller terms (5n and 100) and constant multipliers (3) because n^2 dominates when n is very large.",
+"w":"When n is 10,000, n^2 is 100 million while 5n is only 50,000, so lower terms barely matter.",
+"s":0,
+"r":0
+},
+{
+"id":"cdcb5f6b8",
+"t":3,
+"q":"What is 64 + 8?",
+"a":"72. Add 6 to 64 to make 70, then add the remaining 2 to get 72.",
+"w":"Rounding up to the next ten helps prevent simple carry mistakes in a timed test.",
+"s":1,
+"r":0
+},
+{
+"id":"c551bbec7",
+"t":4,
+"q":"What is the main difference between an array and a linked list?",
+"a":"An array stores items side by side in memory, giving O(1) index access but slow middle insertions. A linked list stores nodes anywhere in memory connected by pointers, giving fast insertions but O(n) access.",
+"w":"Arrays favor fast reading by index; linked lists favor fast adding and removing.",
+"s":0,
+"r":0
+},
+{
+"id":"c519d49a7",
+"t":5,
+"q":"What is a hash collision?",
+"a":"A hash collision happens when two different keys produce the same hash index in a hash table. Because there are more possible keys than slots, collisions cannot be fully avoided.",
+"w":"Every hash table needs a rule for where to put the second key.",
+"s":0,
+"r":0
+},
+{
+"id":"c7a721ca3",
+"t":6,
+"q":"What is the difference between heap and stack memory?",
+"a":"Stack memory is fast, fixed in size, and automatically stores function calls and local variables until the function returns. Heap memory is larger and slower, holds objects created at runtime, and is freed manually or by a garbage collector.",
+"w":"The stack follows a strict last-in first-out order, while the heap lets data live longer than a single function call.",
+"s":0,
+"r":0
+},
+{
+"id":"ceaf101b8",
+"t":7,
+"q":"What is functional programming?",
+"a":"Functional programming treats computation as evaluating mathematical functions. It avoids changing shared state, uses immutable data, and treats functions as values that can be passed around.",
+"w":"Avoiding hidden state changes makes code more predictable and safer to run in parallel.",
+"s":0,
+"r":0
+},
+{
+"id":"c0b76986d",
+"t":8,
+"q":"What are the types of operating systems?",
+"a":"Common types include batch, time-sharing (multitasking), real-time, distributed, network, and mobile operating systems. Each type is built for a different workload, such as strict deadlines in real-time systems or multi-user access in time-sharing systems.",
+"w":"Different devices need different rules for speed, sharing, and timing.",
+"s":0,
+"r":0
+},
+{
+"id":"cfef0f849",
+"t":9,
+"q":"What is the difference between SQL and NoSQL databases?",
+"a":"SQL databases store structured data in fixed-schema tables and use SQL for queries (PostgreSQL, MySQL). NoSQL databases store flexible formats like documents, key-value pairs, or graphs and scale horizontally more easily (MongoDB, Redis).",
+"w":"SQL favours strict structure and consistency, while NoSQL favours flexible schemas and easy scaling.",
+"s":0,
+"r":0
+},
+{
+"id":"cb9c8cd41",
+"t":10,
+"q":"What is the difference between HTTP and HTTPS?",
+"a":"HTTP sends data in plain text, so anyone on the network can read or change it. HTTPS adds TLS encryption to protect the data in transit and confirm the server's identity with a digital certificate.",
+"w":"Always use HTTPS for logins, payments, and personal data so traffic cannot be intercepted.",
+"s":0,
+"r":0
+},
+{
+"id":"c06a73875",
+"t":11,
+"q":"What is CI/CD in software engineering?",
+"a":"Continuous Integration (CI) automatically builds and tests code whenever developers merge changes. Continuous Delivery or Deployment (CD) automates releasing that tested code to staging or production.",
+"w":"Automating tests and releases reduces human error and speeds up updates.",
+"s":0,
+"r":0
+},
+{
+"id":"c05b9720d",
+"t":1,
+"q":"A program needs 3 GB of memory and 12 GB is free. How many copies can run?",
+"a":"4 copies. Divide 12 GB by 3 GB per copy to get 4.",
+"w":"Dividing total free memory by the memory per copy gives the maximum number of copies.",
+"s":1,
+"r":0
+},
+{
+"id":"c88ce6131",
+"t":2,
+"q":"Order these Big-O classes from fastest to slowest: O(n^2), O(1), O(n log n), O(log n), O(n), O(2^n).",
+"a":"O(1), O(log n), O(n), O(n log n), O(n^2), O(2^n).",
+"w":"Constant time never grows with n, while exponential time O(2^n) doubles for every single extra item.",
+"s":0,
+"r":0
+},
+{
+"id":"cfa898adb",
+"t":3,
+"q":"2 MB downloads in 5 seconds. How much downloads in 10 seconds at the same speed?",
+"a":"4 MB. Ten seconds is twice 5 seconds, so you download twice as much: 2 x 2 = 4 MB.",
+"w":"At a constant speed, the amount of data downloaded scales directly with time.",
+"s":1,
+"r":0
+},
+{
+"id":"ca13b9fb5",
+"t":4,
+"q":"Why is inserting an item at the start of an array slow?",
+"a":"Every existing item must shift one position to the right to make room at index 0. This takes O(n) time for an array of n items.",
+"w":"Arrays have no gaps between elements, so inserting early forces a chain of copies.",
+"s":0,
+"r":0
+},
+{
+"id":"ca896f899",
+"t":5,
+"q":"What is the difference between chaining and open addressing for hash collisions?",
+"a":"Chaining stores colliding items in a linked list or bucket at the same slot. Open addressing keeps all items inside the array and probes for the next empty slot.",
+"w":"Chaining grows outward from a slot, while open addressing searches inside the table.",
+"s":0,
+"r":0
+},
+{
+"id":"cdb90bbd7",
+"t":6,
+"q":"What is concurrency?",
+"a":"Concurrency is handling multiple tasks in overlapping time periods, such as switching between threads so several tasks make progress. It differs from parallelism, which runs tasks at the exact same instant on multiple CPU cores.",
+"w":"Concurrency is about structuring work to deal with many things at once, even on a single core.",
+"s":0,
+"r":0
+},
+{
+"id":"c0182600b",
+"t":7,
+"q":"What is the difference between a class and an object?",
+"a":"A class is a blueprint that defines the attributes and methods a type should have. An object is a specific instance created from that class with its own actual values in memory.",
+"w":"You can create many independent objects from a single class definition, like building many houses from one plan.",
+"s":0,
+"r":0
+},
+{
+"id":"cb223b352",
+"t":8,
+"q":"What is the difference between kernel mode and user mode?",
+"a":"Kernel mode has full access to all hardware and memory and is used by the core operating system. User mode has limited access and is where normal applications run. User programs must make a system call to ask the kernel to perform privileged tasks.",
+"w":"This split stops a buggy application from crashing the whole computer.",
+"s":0,
+"r":0
+},
+{
+"id":"c7389911f",
+"t":9,
+"q":"What is a DBMS?",
+"a":"A Database Management System (DBMS) is software that creates, stores, queries, and manages databases. It handles security, backups, and access from many users at the same time. Examples are PostgreSQL, MySQL, and SQLite.",
+"w":"The DBMS sits between apps and raw files so developers do not manage storage manually.",
+"s":0,
+"r":0
+},
+{
+"id":"c3b090585",
+"t":10,
+"q":"What is the difference between TCP and UDP?",
+"a":"TCP is connection-oriented and reliable: it checks that packets arrive in order and resends lost ones (used for web pages and email). UDP is connectionless and faster with no delivery guarantee (used for video calls, streaming, and online games).",
+"w":"Choose TCP when accuracy matters most, and UDP when low delay matters more than losing a few packets.",
+"s":0,
+"r":0
+},
+{
+"id":"c1c3e5053",
+"t":11,
+"q":"What is the difference between a Git branch and a merge?",
+"a":"A branch is a separate line of development where you can build a feature or fix a bug without affecting the main code. A merge combines the changes from one branch back into another.",
+"w":"Branching keeps the main codebase stable while multiple people work in parallel.",
+"s":0,
+"r":0
+},
+{
+"id":"c91c54798",
+"t":1,
+"q":"What is a bit and what is a byte?",
+"a":"A bit is the smallest unit of data in a computer and holds either 0 or 1. A byte is a group of 8 bits, large enough to store one standard ASCII character.",
+"w":"Computers use electronic switches that are off (0) or on (1), and group 8 switches into one byte.",
+"s":0,
+"r":0
+},
+{
+"id":"cb7bf76a7",
+"t":2,
+"q":"What does O(1) mean, and what is a common example?",
+"a":"O(1) means constant time: the number of steps stays the same no matter how large the input is. Common examples are reading an array element by index or a hash table lookup on average.",
+"w":"Even if an array grows from 10 to 10 million items, reading index 5 still takes one step.",
+"s":0,
+"r":0
+},
+{
+"id":"c5fb1bf61",
+"t":3,
+"q":"A 500 GB hard drive is 20% full. How many GB are used?",
+"a":"100 GB. Ten percent of 500 is 50, so 20% is 2 x 50 = 100 GB.",
+"w":"Finding 10% first and doubling it is the quickest way to calculate 20%.",
+"s":1,
+"r":0
+},
+{
+"id":"c4514249b",
+"t":4,
+"q":"An integer takes 4 bytes. How many bytes does an array of 25 integers use?",
+"a":"100 bytes (25 x 4 = 100).",
+"w":"Array memory size is the number of elements multiplied by the size of one element.",
+"s":1,
+"r":0
+},
+{
+"id":"c2ca5c807",
+"t":5,
+"q":"Why does a hash table need rehashing when the load factor gets too high?",
+"a":"When a hash table gets too full, collisions increase and lookups slow down toward O(n). Rehashing creates a larger array and reinserts every key using the new table size.",
+"w":"Giving keys more room keeps average lookup time close to O(1).",
+"s":0,
+"r":0
+},
+{
+"id":"c4bec9416",
+"t":6,
+"q":"What are the two essential parts of a recursive function?",
+"a":"A recursive function needs a base case that stops the recursion and a recursive case that calls the function on a smaller input. Each recursive step must move closer to the base case.",
+"w":"Without a reachable base case, the function repeats forever until memory runs out.",
+"s":0,
+"r":0
+},
+{
+"id":"cb7eb6e85",
+"t":7,
+"q":"What is encapsulation in OOP?",
+"a":"Encapsulation bundles an object's data and methods together and restricts direct access to internal fields using modifiers like private. Other code interacts with the object only through its public methods.",
+"w":"Hiding internal details protects data from invalid changes and lets you update the inside without breaking callers.",
+"s":0,
+"r":0
+},
+{
+"id":"c454b4107",
+"t":8,
+"q":"What is the difference between a process and a thread?",
+"a":"A process is an independent running program with its own private memory space. A thread is a smaller unit of execution inside a process that shares memory and resources with other threads in the same process.",
+"w":"Threads are faster to create and switch between than processes, but sharing memory requires care.",
+"s":0,
+"r":0
+},
+{
+"id":"c0e736b86",
+"t":9,
+"q":"What is a primary key?",
+"a":"A primary key is a column, or group of columns, that uniquely identifies each row in a table. Its values must be unique and cannot be NULL. Each table normally has one primary key.",
+"w":"A primary key lets you reliably find, link, or update one exact row.",
+"s":0,
+"r":0
+},
+{
+"id":"ccacca1f8",
+"t":10,
+"q":"What is the TCP three-way handshake?",
+"a":"It is the three-step process TCP uses to open a reliable connection before sending data. The client sends SYN, the server replies with SYN-ACK, and the client confirms with ACK.",
+"w":"Both sides agree on starting sequence numbers so they can track every packet sent.",
+"s":0,
+"r":0
+},
+{
+"id":"cefdd28d4",
+"t":11,
+"q":"What is the difference between git commit and git push?",
+"a":"git commit saves your staged changes to your local repository with a message. git push uploads those local commits to a remote server such as GitHub or GitLab.",
+"w":"Committing records a local snapshot; pushing shares it with the rest of your team.",
+"s":0,
+"r":0
+},
+{
+"id":"ca0b81e28",
+"t":1,
+"q":"What is a nibble?",
+"a":"A nibble is a group of 4 bits, which is half of a byte. It can represent 16 values, from 0 to 15.",
+"w":"One nibble maps cleanly to a single hexadecimal digit (0 to F).",
+"s":0,
+"r":0
+},
+{
+"id":"c7ed4be45",
+"t":2,
+"q":"An O(1) operation takes 3 steps for n = 100. About how many steps does it take for n = 1,000,000?",
+"a":"Still 3 steps. In O(1) constant time, the step count does not change when n grows.",
+"w":"Do not scale O(1) by n, as that is a common trick question.",
+"s":1,
+"r":0
+},
+{
+"id":"c1b43478b",
+"t":3,
+"q":"A 200 GB SSD has 150 GB used. What percentage of the drive is used?",
+"a":"75%. Divide used space by total space and multiply by 100: (150 / 200) x 100 = 75%.",
+"w":"150 out of 200 simplifies to 3 out of 4, which is 75%.",
+"s":1,
+"r":0
+},
+{
+"id":"c390a807f",
+"t":4,
+"q":"What is a linked list?",
+"a":"A linear data structure made of nodes, where each node holds data and a pointer to the next node. Its size can grow or shrink easily at run time.",
+"w":"Because nodes are linked by pointers, memory does not need to be one continuous block.",
+"s":0,
+"r":0
+},
+{
+"id":"c1ab53ddb",
+"t":5,
+"q":"What is the difference between hashing and encryption?",
+"a":"Hashing is one-way, so you cannot reverse a hash back into the original input. Encryption is two-way, so anyone with the right key can decrypt the data back to the original.",
+"w":"Use hashing to verify passwords and encryption to send secret messages.",
+"s":0,
+"r":0
+},
+{
+"id":"c2f160386",
+"t":6,
+"q":"What causes a stack overflow in recursion?",
+"a":"A stack overflow happens when a recursive function makes too many nested calls and fills up the call stack. It is usually caused by a missing or unreachable base case, or by very deep recursion.",
+"w":"Every active function call takes a frame on the call stack, which has a fixed size limit.",
+"s":0,
+"r":0
+},
+{
+"id":"cd8a3c208",
+"t":7,
+"q":"What is abstraction in OOP?",
+"a":"Abstraction hides complex implementation details and exposes only the essential features a user of a class needs. For example, a Car class exposes a start() method without showing how the engine works inside.",
+"w":"It lowers mental load so developers can use components without knowing how every line inside them works.",
+"s":0,
+"r":0
+},
+{
+"id":"cc53fdb8c",
+"t":8,
+"q":"What are the main states of a process?",
+"a":"A process moves through five main states: New (being created), Ready (waiting for the CPU), Running (executing instructions), Waiting or Blocked (waiting for an event like disk I/O), and Terminated (finished).",
+"w":"Tracking states lets the OS know which process can use the CPU next.",
+"s":0,
+"r":0
+},
+{
+"id":"cbb1527c2",
+"t":9,
+"q":"What is a foreign key?",
+"a":"A foreign key is a column in one table that references the primary key of another table. It links related records across tables and keeps those links valid. For example, orders.customer_id points to customers.id.",
+"w":"Foreign keys connect tables and prevent records from pointing to missing rows.",
+"s":0,
+"r":0
+},
+{
+"id":"c685060e5",
+"t":10,
+"q":"What is DNS and what does it do?",
+"a":"DNS stands for Domain Name System. It translates human-readable domain names like example.com into the numeric IP addresses that computers use to find each other on a network.",
+"w":"DNS works like the phonebook of the internet so people do not have to memorise IP addresses.",
+"s":0,
+"r":0
+},
+{
+"id":"cfab82731",
+"t":11,
+"q":"What is the difference between unit testing and integration testing?",
+"a":"Unit testing checks a single small part of the code, like one function, in isolation. Integration testing checks that multiple modules or services work properly together.",
+"w":"Two parts can work alone and still fail when connected, so both test levels matter.",
+"s":0,
+"r":0
+},
+{
+"id":"c8c07d0d5",
+"t":1,
+"q":"How many distinct values can 8 bits (1 byte) represent?",
+"a":"256 values. With 8 bits, there are 2^8 = 256 combinations, covering unsigned integers from 0 to 255.",
+"w":"Each extra bit doubles the number of possible bit patterns.",
+"s":1,
+"r":0
+},
+{
+"id":"cfdd9aa5b",
+"t":2,
+"q":"In computer science, what does log2(n) mean?",
+"a":"It is the power you raise 2 to in order to get n. It is also how many times you can divide n by 2 until you reach 1.",
+"w":"Binary search and balanced trees split the problem in half each step, which is why base-2 logarithms appear so often.",
+"s":0,
+"r":0
+},
+{
+"id":"c17a32324",
+"t":3,
+"q":"If 1 GB equals 1024 MB, how many MB are in 4 GB?",
+"a":"4096 MB. Multiply 4 by 1024: (4 x 1000) + (4 x 24) = 4000 + 96 = 4096 MB.",
+"w":"Splitting 1024 into 1000 and 24 makes binary storage math easy to do in your head.",
+"s":1,
+"r":0
+},
+{
+"id":"c4d8864c9",
+"t":4,
+"q":"What is the difference between a singly linked list and a doubly linked list?",
+"a":"In a singly linked list, each node points only to the next node. In a doubly linked list, each node points to both the next and the previous node.",
+"w":"Doubly linked lists let you move forward and backward, at the cost of extra pointer memory.",
+"s":0,
+"r":0
+},
+{
+"id":"ca6f49fbb",
+"t":5,
+"q":"A hash table has 11 slots and uses key mod 11. Which slot does key 38 go into?",
+"a":"38 mod 11 = 5, because 11 x 3 = 33 and 38 - 33 = 5. Key 38 goes into slot 5.",
+"w":"Modulo division maps any integer key into a valid array index from 0 to size - 1.",
+"s":1,
+"r":0
+},
+{
+"id":"c39995d3e",
+"t":6,
+"q":"What is the result of recursive factorial(5)?",
+"a":"120. Factorial(5) multiplies 5 * 4 * 3 * 2 * 1 and stops at the base case factorial(1) = 1.",
+"w":"Each recursive call waits for the smaller call to return before multiplying by its own number.",
+"s":1,
+"r":0
+},
+{
+"id":"cc7ae8db1",
+"t":7,
+"q":"What is inheritance in OOP?",
+"a":"Inheritance lets a child class (subclass) reuse attributes and methods from a parent class (superclass). The child class can also add new features or change inherited ones.",
+"w":"It models an 'is-a' relationship, such as Dog inheriting from Animal, and reduces repeated code.",
+"s":0,
+"r":0
+},
+{
+"id":"c6ab14492",
+"t":8,
+"q":"What is a context switch?",
+"a":"A context switch happens when the CPU stops running one process or thread, saves its state, and loads the saved state of another to run next. It allows many tasks to share one CPU.",
+"w":"Switching too often wastes time because the CPU does no useful user work during the switch.",
+"s":0,
+"r":0
+},
+{
+"id":"c793bdd83",
+"t":9,
+"q":"What is a composite key?",
+"a":"A composite key is a key made of two or more columns combined together to uniquely identify a row. Neither column is unique alone, but the combination is unique. Example: (student_id, course_id) in an enrolment table.",
+"w":"Join tables often combine two foreign keys into one composite primary key.",
+"s":0,
+"r":0
+},
+{
+"id":"cea52506c",
+"t":10,
+"q":"What happens when you type a URL into a browser?",
+"a":"The browser uses DNS to find the server's IP address, opens a TCP (and TLS for HTTPS) connection, and sends an HTTP request. The server replies with HTML, CSS, and JavaScript, which the browser renders into the web page.",
+"w":"This single flow connects DNS, TCP, HTTP, and HTML into one end-to-end picture.",
+"s":0,
+"r":0
+},
+{
+"id":"c26a7c467",
+"t":11,
+"q":"What is the difference between black-box and white-box testing?",
+"a":"Black-box testing checks outputs against requirements without looking at the internal code. White-box testing inspects the internal code structure, branches, and paths directly.",
+"w":"Black-box tests verify expected system behavior, while white-box tests find hidden logic flaws.",
+"s":0,
+"r":0
+},
+{
+"id":"c09d73e43",
+"t":1,
+"q":"Convert the decimal number 255 to binary and hexadecimal.",
+"a":"Binary: 11111111. Hexadecimal: FF. Both represent the maximum unsigned value of a single byte.",
+"w":"Each group of four 1-bits (1111) equals 15 in decimal and F in hexadecimal.",
+"s":0,
+"r":0
+},
+{
+"id":"ca5d4236d",
+"t":2,
+"q":"If a function runs in O(log n), about how many steps does it take for n = 64?",
+"a":"About 6 steps, because 2^6 = 64, so log2(64) = 6.",
+"w":"Doubling n from 32 to 64 adds only 1 extra step in O(log n) time.",
+"s":0,
+"r":0
+},
+{
+"id":"cfc0a5250",
+"t":3,
+"q":"How many 250 MB videos fit completely on a 2000 MB USB drive?",
+"a":"8 videos. Four videos use 1000 MB, so eight videos use 2000 MB.",
+"w":"Dividing 2000 by 250 is the same as dividing 200 by 25, which equals 8.",
+"s":1,
+"r":0
+},
+{
+"id":"c2e36e0bd",
+"t":4,
+"q":"What is the time complexity to find a value in a linked list of n items?",
+"a":"O(n) in the worst case. You must start at the head node and follow pointers one by one until you find the value or reach the end.",
+"w":"Linked lists do not support direct index jumps like arrays do.",
+"s":0,
+"r":0
+},
+{
+"id":"c2798fe0e",
+"t":5,
+"q":"How does linear search work, and what is its worst-case time complexity?",
+"a":"Linear search checks each item in a list one by one from start to end until it finds the target or finishes. Its worst-case time complexity is O(n).",
+"w":"It works on any list, even if the items are in random order.",
+"s":0,
+"r":0
+},
+{
+"id":"c9346f735",
+"t":6,
+"q":"When is iteration preferred over recursion?",
+"a":"Iteration using loops is preferred when memory is tight or when the problem is a simple linear repetition. Loops use constant stack space and avoid the overhead of repeated function calls.",
+"w":"Any recursive algorithm can be rewritten with a loop, and loops do not risk a stack overflow.",
+"s":0,
+"r":0
+},
+{
+"id":"c37bf119b",
+"t":7,
+"q":"What is polymorphism in OOP?",
+"a":"Polymorphism allows objects of different classes to be treated through a common parent type or interface, with each class responding in its own way. For example, calling draw() on Circle and Square runs each shape's own version.",
+"w":"It lets you write flexible code that works with new subclasses without changing existing logic.",
+"s":0,
+"r":0
+},
+{
+"id":"c8211069e",
+"t":8,
+"q":"What is CPU scheduling? Give two examples.",
+"a":"CPU scheduling is how the OS decides which ready process gets to use the CPU next. Common algorithms include First-Come First-Served (runs in arrival order) and Round Robin (gives each process a fixed time slice in turn).",
+"w":"Good scheduling keeps the system responsive and uses the CPU efficiently.",
+"s":0,
+"r":0
+},
+{
+"id":"c99846a27",
+"t":9,
+"q":"What is the difference between a primary key and a unique key?",
+"a":"Both stop duplicate values in a column. A table can have only one primary key and it cannot be NULL, while a table can have multiple unique keys and they usually allow NULL.",
+"w":"Primary keys identify rows for links, while unique keys enforce rules like unique email addresses.",
+"s":0,
+"r":0
+},
+{
+"id":"cca34230f",
+"t":10,
+"q":"What is an IP address, and how do IPv4 and IPv6 differ?",
+"a":"An IP address is a unique numeric label that identifies a device on a network so data can be routed to it. IPv4 uses 32-bit addresses (like 192.168.1.1), while IPv6 uses 128-bit hexadecimal addresses to support far more devices.",
+"w":"IPv6 was created because the internet ran out of the roughly 4.3 billion IPv4 addresses.",
+"s":0,
+"r":0
+},
+{
+"id":"ce1965030",
+"t":11,
+"q":"What is regression testing?",
+"a":"Re-running existing tests after a code change to confirm that previously working features still work. It is usually automated in modern teams.",
+"w":"Fixing one bug or adding a feature can accidentally break an older part of the system.",
+"s":0,
+"r":0
+},
+{
+"id":"c9bc18b40",
+"t":1,
+"q":"Convert the binary number 10110 to decimal.",
+"a":"22. Add the place values where a 1 appears: 16 + 4 + 2 = 22.",
+"w":"Binary place values double from right to left: 1, 2, 4, 8, 16.",
+"s":1,
+"r":0
+},
+{
+"id":"c1cb183e9",
+"t":2,
+"q":"What is log2(1024), and about how many steps does binary search take on 1024 sorted items?",
+"a":"log2(1024) = 10, because 2^10 = 1024. Binary search takes at most about 10 steps on 1024 sorted items.",
+"w":"Remember 2^10 = 1024, because it is the most useful power of 2 in computer science tests.",
+"s":0,
+"r":0
+},
+{
+"id":"ce41c1022",
+"t":3,
+"q":"A network packet is 256 bits long. How many bytes is that?",
+"a":"32 bytes. Divide the number of bits by 8: 256 / 8 = 32 bytes.",
+"w":"Because 1 byte equals 8 bits, divide by 8 to convert bits into bytes.",
+"s":1,
+"r":0
+},
+{
+"id":"c35156f33",
+"t":4,
+"q":"What is a stack, and what does LIFO mean?",
+"a":"A stack is a linear data structure where items are added and removed only from the top. LIFO means Last In, First Out: the most recently added item is removed first.",
+"w":"Think of a stack of plates: you place a new plate on top and take from the top.",
+"s":0,
+"r":0
+},
+{
+"id":"cce02b294",
+"t":5,
+"q":"How does binary search work, and what must be true about the list first?",
+"a":"Binary search compares the target with the middle item and cuts the search range in half each step. The list must already be sorted before you run it.",
+"w":"Cutting the list in half each step removes half the work every time.",
+"s":0,
+"r":0
+},
+{
+"id":"cf4b6cdc1",
+"t":6,
+"q":"What is the difference between a compiler and an interpreter?",
+"a":"A compiler translates the entire source code into machine code before the program runs, producing an executable file. An interpreter reads and executes the source code line by line at runtime.",
+"w":"Compiled programs usually run faster, while interpreted programs are faster to test and easier to run across platforms.",
+"s":0,
+"r":0
+},
+{
+"id":"cf1f41bac",
+"t":7,
+"q":"What is the difference between method overloading and method overriding?",
+"a":"Overloading defines multiple methods with the same name but different parameter lists inside the same class. Overriding replaces a parent class's method with a new implementation in a child class using the same signature.",
+"w":"Overloading is resolved at compile time, while overriding is resolved at run time to support polymorphism.",
+"s":0,
+"r":0
+},
+{
+"id":"cf1d44dd4",
+"t":8,
+"q":"What is the difference between concurrency and parallelism?",
+"a":"Concurrency is managing multiple tasks over overlapping time periods, even on a single CPU core by switching between them. Parallelism is executing multiple tasks at the exact same moment using multiple CPU cores.",
+"w":"One cook switching between two pots is concurrent; two cooks working at the same time is parallel.",
+"s":0,
+"r":0
+},
+{
+"id":"c92f03e4a",
+"t":9,
+"q":"What is referential integrity?",
+"a":"Referential integrity is a rule that every foreign key value must match an existing primary key in the parent table, or be NULL. The database blocks changes that would leave broken links.",
+"w":"It guarantees you cannot have an order linked to a deleted or non-existent customer.",
+"s":0,
+"r":0
+},
+{
+"id":"c7d23df58",
+"t":10,
+"q":"What is the difference between an IP address and a MAC address?",
+"a":"A MAC address is a permanent hardware identifier burned into a network card for communication inside a local network. An IP address is a logical address assigned by a network to route packets across different networks.",
+"w":"Think of a MAC address as your fingerprint and an IP address as your current street address.",
+"s":0,
+"r":0
+},
+{
+"id":"c04df86fe",
+"t":11,
+"q":"What is the difference between Agile and Waterfall development?",
+"a":"Waterfall follows fixed sequential phases where each stage finishes before the next starts. Agile delivers working software in short, repeated cycles and adapts to changing requirements.",
+"w":"Waterfall fits projects with stable, clear requirements; Agile fits projects where needs evolve.",
+"s":0,
+"r":0
+},
+{
+"id":"c52c4da78",
+"t":1,
+"q":"Convert the decimal number 42 to binary.",
+"a":"101010. Break 42 into powers of two: 32 + 8 + 2 = 42, which puts 1s in the 32, 8, and 2 places.",
+"w":"Any positive whole number can be written as a unique sum of distinct powers of two.",
+"s":0,
+"r":0
+},
+{
+"id":"cbd8bf289",
+"t":2,
+"q":"For n = 16, what are the step counts for O(log n) and O(sqrt n)?",
+"a":"Both give 4 steps: log2(16) = 4 (since 2^4 = 16) and sqrt(16) = 4 (since 4 x 4 = 16).",
+"w":"They match at n = 16, but for larger inputs like n = 1024, log2(1024) is 10 while sqrt(1024) is 32.",
+"s":0,
+"r":0
+},
+{
+"id":"cc4d6f105",
+"t":3,
+"q":"A 600 MB file downloads at 20 MB per second. How many seconds does it take?",
+"a":"30 seconds. Divide file size by download speed: 600 / 20 = 30 seconds.",
+"w":"Download time equals file size divided by speed when both use the same unit.",
+"s":1,
+"r":0
+},
+{
+"id":"cef45df1d",
+"t":4,
+"q":"What are the main operations on a stack and their time complexity?",
+"a":"Push adds an item to the top, pop removes the top item, and peek views the top item without removing it. All three run in O(1) time.",
+"w":"You only ever touch one end of the stack, so no shifting is needed.",
+"s":0,
+"r":0
+},
+{
+"id":"c1df3f784",
+"t":5,
+"q":"If a function runs in O(log n), about how many steps for n = 32?",
+"a":"About 5 steps (ignoring constant factors), because log2(32) = 5 (since 2^5 = 32). Binary search on 32 sorted items needs at most 6 comparisons (5 halvings to reach 1 item, plus 1 final check).",
+"w":"Log base 2 counts how many times you can halve n before reaching 1.",
+"s":0,
+"r":0
+},
+{
+"id":"c240cdc19",
+"t":6,
+"q":"What is the difference between source code, bytecode, and machine code?",
+"a":"Source code is human-readable code written by a programmer. Machine code is binary instructions the CPU runs directly. Bytecode is an intermediate code run by a virtual machine such as the JVM.",
+"w":"Bytecode lets you compile a program once and run it on any device that has the matching virtual machine.",
+"s":0,
+"r":0
+},
+{
+"id":"c0db58a14",
+"t":7,
+"q":"What is an interface in OOP?",
+"a":"An interface is a contract that lists method signatures a class must implement, without holding instance state. Any class that implements the interface promises to provide those methods.",
+"w":"Interfaces let unrelated classes share common behavior and keep code loosely coupled.",
+"s":0,
+"r":0
+},
+{
+"id":"c090eae2a",
+"t":8,
+"q":"What is a race condition?",
+"a":"A race condition happens when two or more threads access and modify shared data at the same time, and the final result depends on the unpredictable timing of their execution.",
+"w":"Two threads adding 1 to the same counter at once can overwrite each other and lose an update.",
+"s":0,
+"r":0
+},
+{
+"id":"c0288e15b",
+"t":9,
+"q":"Write a simple SQL query to get the names of students older than 20.",
+"a":"SELECT name FROM students WHERE age > 20; SELECT picks the columns, FROM names the table, and WHERE filters the rows.",
+"w":"SELECT, FROM, and WHERE form the core of almost every SQL read query.",
+"s":0,
+"r":0
+},
+{
+"id":"c3f06a3b8",
+"t":10,
+"q":"What is a network port? Give two examples.",
+"a":"A port is a number that identifies a specific application or service running on a device so incoming traffic reaches the right program. Common examples are port 80 for HTTP and port 443 for HTTPS.",
+"w":"An IP address gets data to the right computer, and the port number delivers it to the right app on that computer.",
+"s":0,
+"r":0
+},
+{
+"id":"c14e1f6a6",
+"t":11,
+"q":"What is Scrum, and what is a sprint?",
+"a":"Scrum is an Agile framework with clear roles, regular meetings, and prioritized task lists. A sprint is a short, fixed time period, usually 1 to 4 weeks, in which the team builds a usable piece of the product.",
+"w":"Short sprints give teams fast feedback so they can adjust direction early.",
+"s":0,
+"r":0
+},
+{
+"id":"ccc6cf85a",
+"t":1,
+"q":"What is hexadecimal and why do programmers use it?",
+"a":"Hexadecimal is a base-16 number system using digits 0 to 9 and letters A to F. Programmers use it because it writes long binary values in a short, readable form.",
+"w":"One hex digit stands for exactly 4 bits, so a 32-bit address takes only 8 hex characters.",
+"s":0,
+"r":0
+},
+{
+"id":"c59388854",
+"t":2,
+"q":"What is log2(256)?",
+"a":"8, because 2^8 = 256.",
+"w":"256 is also the number of values in 1 byte (8 bits), which makes 2^8 = 256 easy to recall.",
+"s":0,
+"r":0
+},
+{
+"id":"cc27403ee",
+"t":3,
+"q":"An internet connection runs at 80 Mbps (megabits per second). How many MB (megabytes) per second is that?",
+"a":"10 MB per second. Divide megabits by 8 because 1 byte equals 8 bits: 80 / 8 = 10 MB/s.",
+"w":"Network speeds are usually measured in bits (b), while file sizes are measured in bytes (B).",
+"s":1,
+"r":0
+},
+{
+"id":"c8f305039",
+"t":4,
+"q":"Give two common uses of a stack in computer science.",
+"a":"Tracking function calls in the call stack and implementing undo or redo in editors. Stacks are also used to check matching brackets and reverse text.",
+"w":"Any task that needs to reverse the most recent step naturally fits LIFO.",
+"s":0,
+"r":0
+},
+{
+"id":"c100b08be",
+"t":5,
+"q":"What is the worst-case time complexity of binary search, and why is it faster than linear search?",
+"a":"Binary search runs in O(log n) worst-case time, compared to O(n) for linear search. As n grows large, halving the list takes far fewer steps than checking every element.",
+"w":"For 1,000 items, linear search can take 1,000 steps while binary search takes about 10.",
+"s":0,
+"r":0
+},
+{
+"id":"c1c1a3abb",
+"t":6,
+"q":"What are the main stages of a compiler?",
+"a":"A compiler runs lexical analysis to turn text into tokens, syntax analysis to build a syntax tree, semantic analysis to check types and rules, optimization, and code generation.",
+"w":"Splitting compilation into stages keeps error checking clear and lets one front end target different CPUs.",
+"s":0,
+"r":0
+},
+{
+"id":"c45e0dac7",
+"t":7,
+"q":"How is an abstract class different from an interface?",
+"a":"An abstract class can include both abstract methods and full method implementations along with fields, and a class usually inherits from only one. An interface defines a contract of methods, and a class can implement many interfaces.",
+"w":"Use an abstract class to share base code among closely related classes, and an interface to define a role any class can play.",
+"s":0,
+"r":0
+},
+{
+"id":"cb988a599",
+"t":8,
+"q":"What is a critical section?",
+"a":"A critical section is a part of a program that accesses shared resources, such as a shared variable or file. Only one thread or process should execute inside the critical section at a time to prevent data corruption.",
+"w":"Protecting critical sections with locks prevents race conditions.",
+"s":0,
+"r":0
+},
+{
+"id":"c0f9b742c",
+"t":9,
+"q":"What is the difference between INNER JOIN and LEFT JOIN in SQL?",
+"a":"INNER JOIN returns only rows that match in both tables. LEFT JOIN returns all rows from the left table plus matching rows from the right table, using NULL when there is no match.",
+"w":"Use LEFT JOIN when you want to keep main records even if no related record exists.",
+"s":0,
+"r":0
+},
+{
+"id":"c5e01e691",
+"t":10,
+"q":"What is the difference between a router and a switch?",
+"a":"A switch connects devices inside the same local network (LAN) and forwards frames using MAC addresses. A router connects different networks together, such as your home LAN and the internet, using IP addresses.",
+"w":"Switches work within one local network; routers direct traffic between separate networks.",
+"s":0,
+"r":0
+},
+{
+"id":"c58efc08c",
+"t":11,
+"q":"What is the difference between encryption and hashing?",
+"a":"Encryption is two-way: data is scrambled with a key and can be decrypted back to the original form. Hashing is one-way: data is turned into a fixed digest that cannot be reversed.",
+"w":"Use encryption when you need to read the data later, and hashing when you only need to verify it.",
+"s":0,
+"r":0
+},
+{
+"id":"c83be14ea",
+"t":1,
+"q":"What decimal values do the hexadecimal letters A to F represent?",
+"a":"A = 10, B = 11, C = 12, D = 13, E = 14, and F = 15.",
+"w":"Base 16 needs 16 single symbols, so letters A through F continue right after 9.",
+"s":0,
+"r":0
+},
+{
+"id":"cb818ede9",
+"t":2,
+"q":"What are the Big-O time complexities of linear search and binary search?",
+"a":"Linear search is O(n) in the worst case because it may check every item. Binary search is O(log n), but the data must already be sorted.",
+"w":"Checking items one by one scales directly with n, while halving the search space scales with log2(n).",
+"s":0,
+"r":0
+},
+{
+"id":"c47e18f8c",
+"t":3,
+"q":"A 120 MB file takes 1 minute to download. What is the download speed in MB per second?",
+"a":"2 MB per second. One minute is 60 seconds, so 120 MB divided by 60 seconds equals 2 MB/s.",
+"w":"Always convert minutes to seconds before dividing to get a per-second speed.",
+"s":1,
+"r":0
+},
+{
+"id":"c68711910",
+"t":4,
+"q":"Starting with an empty stack, you push 5, push 8, push 3, then pop once. What is now on top?",
+"a":"8. Pushing puts 3 on top of 8, and popping removes 3, leaving 8 at the top.",
+"w":"Tracing push and pop step by step confirms LIFO behavior.",
+"s":0,
+"r":0
+},
+{
+"id":"c6da99848",
+"t":5,
+"q":"When is linear search a better choice than binary search?",
+"a":"Linear search is better when the list is unsorted and you only search once, or when the list is very small. Sorting first costs O(n log n), which is slower than one O(n) scan.",
+"w":"Only pay the cost of sorting if you will search the data many times.",
+"s":0,
+"r":0
+},
+{
+"id":"c50db35f2",
+"t":6,
+"q":"What is Just-In-Time (JIT) compilation?",
+"a":"JIT compilation translates bytecode or source code into native machine code while the program is running, rather than before launch. It is used in runtimes like the Java JVM and JavaScript V8.",
+"w":"JIT combines the portability of bytecode with the speed of compiled machine code for code that runs often.",
+"s":0,
+"r":0
+},
+{
+"id":"c436b91a4",
+"t":7,
+"q":"What is a constructor in OOP?",
+"a":"A constructor is a special method that runs automatically when a new object is created from a class. Its job is to set initial values for the object's fields and prepare it for use.",
+"w":"Constructors guarantee that an object starts in a valid state before any other method is called on it.",
+"s":0,
+"r":0
+},
+{
+"id":"c50b6816f",
+"t":8,
+"q":"What is the difference between a mutex and a semaphore?",
+"a":"A mutex is a lock owned by one thread at a time to give exclusive access to a resource. A semaphore is a counter that lets a set number of threads access a resource pool or signals between threads.",
+"w":"Use a mutex for one-at-a-time access; use a semaphore to limit access to N slots or coordinate signals.",
+"s":0,
+"r":0
+},
+{
+"id":"c4e06678d",
+"t":9,
+"q":"What is the difference between WHERE and HAVING in SQL?",
+"a":"WHERE filters individual rows before grouping happens. HAVING filters grouped results after GROUP BY, usually with aggregate functions like COUNT or SUM.",
+"w":"WHERE checks raw rows, while HAVING checks summary groups.",
+"s":0,
+"r":0
+},
+{
+"id":"c0cd7f0e8",
+"t":10,
+"q":"What is the client-server model on the web?",
+"a":"The client (such as a web browser or mobile app) sends requests for data or services. The server is a remote computer that processes those requests and sends back responses.",
+"w":"Separating clients and servers lets many users share the same central data and logic.",
+"s":0,
+"r":0
+},
+{
+"id":"c160aa3d0",
+"t":11,
+"q":"What is the difference between symmetric and asymmetric encryption?",
+"a":"Symmetric encryption uses the same secret key to encrypt and decrypt data, which makes it fast. Asymmetric encryption uses a public key to encrypt and a separate private key to decrypt.",
+"w":"Systems often use asymmetric encryption to share a key safely, then symmetric encryption for speed.",
+"s":0,
+"r":0
+},
+{
+"id":"c8601bd06",
+"t":1,
+"q":"Convert the hexadecimal number 2F to decimal.",
+"a":"47. Multiply the left digit by 16 and add the right digit: (2 x 16) + 15 = 32 + 15 = 47.",
+"w":"In base 16, the second column from the right counts groups of 16 instead of 10.",
+"s":1,
+"r":0
+},
+{
+"id":"ccf5a68c0",
+"t":2,
+"q":"An O(n) algorithm takes 20 steps for n = 20. About how many steps does it take if n grows 5 times to 100?",
+"a":"About 100 steps. In O(n) linear time, multiplying the input by 5 multiplies the steps by 5.",
+"w":"Linear time grows in direct proportion to the input size.",
+"s":1,
+"r":0
+},
+{
+"id":"c997e950e",
+"t":3,
+"q":"A laptop has 16 GB of RAM. The OS uses 4 GB and a browser uses 3.5 GB. How much RAM is free?",
+"a":"8.5 GB. Used RAM is 4 + 3.5 = 7.5 GB, and 16 minus 7.5 leaves 8.5 GB free.",
+"w":"Add up all used memory first, then subtract that total from installed RAM.",
+"s":1,
+"r":0
+},
+{
+"id":"ca4bdb7d4",
+"t":4,
+"q":"What is a queue, and what does FIFO mean?",
+"a":"A queue is a linear data structure where items join at the back and leave from the front. FIFO means First In, First Out: the oldest item is served first.",
+"w":"It works just like people waiting in line at a bank or ticket counter.",
+"s":0,
+"r":0
+},
+{
+"id":"cbbf083c9",
+"t":5,
+"q":"A sorted list has 1,024 items. After 3 halving steps of binary search, how many items remain?",
+"a":"1,024 / 8 = 128 items remain, because 3 halving steps divide the size by 2^3 = 8.",
+"w":"Each comparison in binary search shrinks the remaining data by a factor of 2.",
+"s":1,
+"r":0
+},
+{
+"id":"cc95a7922",
+"t":6,
+"q":"What is the difference between a syntax error, a runtime error, and a logic error?",
+"a":"A syntax error breaks language grammar rules and stops compilation or parsing. A runtime error happens while the program runs, such as dividing by zero. A logic error lets the program finish but produces the wrong answer.",
+"w":"Logic errors are the hardest to find because the computer gives no error message.",
+"s":0,
+"r":0
+},
+{
+"id":"c97d1a948",
+"t":7,
+"q":"What is the difference between composition and inheritance?",
+"a":"Inheritance builds an 'is-a' relationship by extending a parent class. Composition builds a 'has-a' relationship by placing instances of other classes inside a class, such as a Car having an Engine.",
+"w":"Composition is often preferred over deep inheritance trees because parts can be swapped more easily.",
+"s":0,
+"r":0
+},
+{
+"id":"cf09dba50",
+"t":8,
+"q":"What is a deadlock?",
+"a":"A deadlock is a state where two or more processes are stuck forever because each one holds a resource and is waiting for a resource held by another process in the group.",
+"w":"Neither process can move forward until the other releases what it is holding, so both freeze.",
+"s":0,
+"r":0
+},
+{
+"id":"c7929e027",
+"t":9,
+"q":"What is the difference between DDL and DML in SQL?",
+"a":"DDL (Data Definition Language) defines or changes table structure, using CREATE, ALTER, and DROP. DML (Data Manipulation Language) reads or changes row data, using SELECT, INSERT, UPDATE, and DELETE.",
+"w":"DDL shapes the tables, while DML works with the data inside them.",
+"s":0,
+"r":0
+},
+{
+"id":"c2fcb54da",
+"t":10,
+"q":"What are the main HTTP request methods?",
+"a":"GET reads data from a server, POST sends new data to create a resource, PUT updates or replaces a resource, and DELETE removes a resource.",
+"w":"These four methods map directly to the basic CRUD operations: create, read, update, and delete.",
+"s":0,
+"r":0
+},
+{
+"id":"ce2ee60b4",
+"t":11,
+"q":"What is the difference between authentication and authorization?",
+"a":"Authentication verifies who you are, for example with a password or token. Authorization decides what actions or resources you are allowed to access once verified.",
+"w":"Logging in proves your identity, while permissions control what you can do.",
+"s":0,
+"r":0
+},
+{
+"id":"c5832a3fc",
+"t":1,
+"q":"Convert the binary number 11011010 to hexadecimal.",
+"a":"DA. Split the 8 bits into two 4-bit groups: 1101 is 13 (D) and 1010 is 10 (A).",
+"w":"Because 16 is 2^4, you can convert binary to hex in 4-bit chunks without going through decimal.",
+"s":0,
+"r":0
+},
+{
+"id":"c638b7ba6",
+"t":2,
+"q":"If an algorithm runs in O(n log n), about how many steps does it take for n = 8?",
+"a":"About 24 steps. Since log2(8) = 3, n x log2(n) = 8 x 3 = 24.",
+"w":"O(n log n) is the standard time complexity for fast sorting algorithms like merge sort.",
+"s":0,
+"r":0
+},
+{
+"id":"cf4d1bf82",
+"t":3,
+"q":"An array stores 500 integers and each integer takes 4 bytes. How many bytes does the array use?",
+"a":"2000 bytes. Multiply the number of integers by the size of each one: 500 x 4 = 2000 bytes.",
+"w":"Array memory size is the element count multiplied by the byte size of one element.",
+"s":1,
+"r":0
+},
+{
+"id":"c45cef697",
+"t":4,
+"q":"What are the main operations on a queue, and where are queues used?",
+"a":"Enqueue adds an item to the back and dequeue removes an item from the front, both in O(1) time. Queues are used in print jobs, CPU task scheduling, and breadth-first search.",
+"w":"Queues keep tasks fair by processing them in the exact order they arrive.",
+"s":0,
+"r":0
+},
+{
+"id":"cd31088dc",
+"t":5,
+"q":"How does bubble sort work, and what is its worst-case time complexity?",
+"a":"Bubble sort repeatedly compares adjacent items and swaps them if they are in the wrong order, moving larger items to the end. Its worst-case and average time complexity is O(n^2).",
+"w":"It is easy to understand and code, but too slow for large datasets.",
+"s":0,
+"r":0
+},
+{
+"id":"cedf9b916",
+"t":6,
+"q":"What is the difference between static typing and dynamic typing?",
+"a":"In static typing, variable types are checked at compile time before the program runs, as in Java or C. In dynamic typing, variable types are checked at runtime as values are used, as in Python or JavaScript.",
+"w":"Static typing catches type mistakes early, while dynamic typing lets you write shorter code faster.",
+"s":0,
+"r":0
+},
+{
+"id":"ca60eb308",
+"t":7,
+"q":"What is a side effect in programming?",
+"a":"A side effect happens when a function changes state outside its own local scope, such as modifying a global variable, writing to a file, or printing to the screen.",
+"w":"Hidden side effects are a common source of bugs because calling a function can unexpectedly change another part of the program.",
+"s":0,
+"r":0
+},
+{
+"id":"cbbff6b4d",
+"t":8,
+"q":"What are the four conditions needed for a deadlock?",
+"a":"Deadlock requires all four Coffman conditions at once: mutual exclusion (resources cannot be shared), hold and wait, no preemption (resources cannot be forcibly taken), and circular wait (a closed chain of processes waiting on each other).",
+"w":"Breaking even one of these four conditions makes deadlock impossible.",
+"s":0,
+"r":0
+},
+{
+"id":"c658978a7",
+"t":9,
+"q":"What is the difference between DELETE, TRUNCATE, and DROP?",
+"a":"DELETE removes matching rows with WHERE and can be rolled back. TRUNCATE quickly removes all rows but keeps the table structure. DROP deletes the entire table and its structure.",
+"w":"DELETE removes chosen rows, TRUNCATE empties the table, and DROP removes the table itself.",
+"s":0,
+"r":0
+},
+{
+"id":"c56977729",
+"t":10,
+"q":"What do HTTP status codes 200, 404, and 500 mean?",
+"a":"200 (OK) means the request succeeded. 404 (Not Found) means the server could not find the requested resource. 500 (Internal Server Error) means something failed on the server side.",
+"w":"2xx codes mean success, 4xx mean client errors, and 5xx mean server errors.",
+"s":0,
+"r":0
+},
+{
+"id":"c323c1d0c",
+"t":11,
+"q":"What is the CIA triad in cybersecurity?",
+"a":"It stands for Confidentiality, Integrity, and Availability. Confidentiality keeps data private, Integrity keeps data accurate and unaltered, and Availability keeps systems accessible when needed.",
+"w":"Almost every security control aims to protect at least one of these three properties.",
+"s":0,
+"r":0
+},
+{
+"id":"c84055c73",
+"t":1,
+"q":"List the main data storage units from byte to terabyte in order.",
+"a":"Byte (B), kilobyte (KB), megabyte (MB), gigabyte (GB), and terabyte (TB).",
+"w":"Each step up multiplies storage capacity by 1000 (decimal) or 1024 (binary).",
+"s":0,
+"r":0
+},
+{
+"id":"c388672b5",
+"t":2,
+"q":"If an algorithm runs in O(n log n), about how many steps does it take for n = 16?",
+"a":"About 64 steps. Since log2(16) = 4, n x log2(n) = 16 x 4 = 64.",
+"w":"Compare 64 steps with O(n^2) at n = 16, which takes 256 steps (four times as many).",
+"s":0,
+"r":0
+},
+{
+"id":"c24ad690c",
+"t":3,
+"q":"A laptop costs 800 euros with a 25% student discount. What is the final price?",
+"a":"600 euros. Twenty-five percent is one quarter, so the discount is 800 / 4 = 200 euros, leaving 600 euros.",
+"w":"25% is always one quarter, so divide by 4 to find the discount fast.",
+"s":1,
+"r":0
+},
+{
+"id":"c233d4773",
+"t":4,
+"q":"What is a priority queue?",
+"a":"A queue where each item has a priority value, and the item with the highest priority leaves first rather than the oldest one. It is usually built with a binary heap.",
+"w":"Urgent tasks can jump ahead of normal ones, like emergency patients in a hospital.",
+"s":0,
+"r":0
+},
+{
+"id":"c969fe2c8",
+"t":5,
+"q":"If an algorithm takes roughly n^2 operations (O(n^2)), about how many operations is that for n = 16?",
+"a":"About 16^2 = 256 operations (Big-O ignores constant factors, so exact counts vary). Simple sorting algorithms like bubble sort, selection sort and insertion sort scale like this in the worst case.",
+"w":"Doubling the input size multiplies quadratic work by four.",
+"s":1,
+"r":0
+},
+{
+"id":"c69b3ed7d",
+"t":6,
+"q":"What is the difference between pass by value and pass by reference?",
+"a":"Pass by value gives a function a copy of the argument, so changes inside the function do not affect the original variable. Pass by reference passes the memory address, so changes inside the function modify the original variable.",
+"w":"Knowing how arguments are passed prevents unexpected side effects when functions edit data.",
+"s":0,
+"r":0
+},
+{
+"id":"c48d67666",
+"t":7,
+"q":"What is immutability in functional programming?",
+"a":"Immutability means that once a data structure is created, it cannot be changed in place. Instead of editing it, you create and return a new copy with the updated value.",
+"w":"Immutable data prevents accidental changes across functions and removes many concurrency bugs.",
+"s":0,
+"r":0
+},
+{
+"id":"c36100184",
+"t":8,
+"q":"Name two ways an operating system deals with deadlock.",
+"a":"An OS can prevent deadlock by breaking one of the four conditions, such as requiring all resources to be requested in a fixed order. It can also use detection and recovery, letting deadlocks happen and then terminating or rolling back a process.",
+"w":"Preventing deadlocks is safer, while detecting them later gives more flexibility.",
+"s":0,
+"r":0
+},
+{
+"id":"cd2bd1338",
+"t":9,
+"q":"What is database normalisation and why is it used?",
+"a":"Normalisation is the process of organising tables to reduce duplicate data and prevent update errors. It splits large tables into smaller related tables connected by keys.",
+"w":"Storing each fact in one place keeps data consistent when values change.",
+"s":0,
+"r":0
+},
+{
+"id":"c10bf7f94",
+"t":10,
+"q":"HTTP is stateless. What does that mean, and how do websites keep you logged in?",
+"a":"Stateless means the server treats each HTTP request as independent and does not remember previous requests on its own. Websites keep you logged in by sending a cookie or token with each request so the server knows who you are.",
+"w":"Statelessness keeps web servers simple and easy to scale across many machines.",
+"s":0,
+"r":0
+},
+{
+"id":"c5f93bc84",
+"t":11,
+"q":"What is cloud computing, and what are IaaS, PaaS, and SaaS?",
+"a":"Cloud computing delivers servers, storage, and software over the internet on demand. IaaS provides virtual hardware, PaaS provides a platform to build and run apps, and SaaS provides ready-to-use software.",
+"w":"Moving from IaaS to SaaS gives you less control over infrastructure but less maintenance work.",
+"s":0,
+"r":0
+},
+{
+"id":"c4b3bba7a",
+"t":1,
+"q":"What is the difference between KB (1000 bytes) and KiB (1024 bytes)?",
+"a":"A kilobyte (KB) is 1000 bytes (10^3) in the decimal SI system, often used by drive makers. A kibibyte (KiB) is 1024 bytes (2^10) in the binary system, often used by operating systems for RAM.",
+"w":"This gap is why a 1 TB drive shows slightly less space in an operating system.",
+"s":0,
+"r":0
+},
+{
+"id":"cef2949dc",
+"t":2,
+"q":"What are the worst-case Big-O time complexities of bubble sort and merge sort?",
+"a":"Bubble sort is O(n^2) in the worst case. Merge sort is O(n log n) in the worst case.",
+"w":"Bubble sort uses nested loops over the array, while merge sort splits the array log2(n) times and merges n items per level.",
+"s":0,
+"r":0
+},
+{
+"id":"c804049fb",
+"t":3,
+"q":"A cloud server costs 40 euros per month. With a 15% discount, how much do you pay?",
+"a":"34 euros. Ten percent of 40 is 4 and 5% is 2, so the discount is 6 euros. 40 minus 6 equals 34 euros.",
+"w":"Split 15% into 10% plus half of 10% to calculate it quickly without a calculator.",
+"s":1,
+"r":0
+},
+{
+"id":"cda8e66d3",
+"t":4,
+"q":"What is a tree data structure?",
+"a":"A hierarchical structure of nodes connected by edges, starting from a single root node with no cycles. Each node can have child nodes, and nodes with no children are called leaves.",
+"w":"Trees model nested hierarchies like folder systems and company org charts.",
+"s":0,
+"r":0
+},
+{
+"id":"c11538fd0",
+"t":5,
+"q":"How does selection sort work, and what is its time complexity?",
+"a":"Selection sort repeatedly finds the smallest unsorted item and swaps it into the next position at the front. It always runs in O(n^2) time, even if the list is already sorted.",
+"w":"It makes fewer swaps than bubble sort, but still scans the remaining list every pass.",
+"s":0,
+"r":0
+},
+{
+"id":"c2aa0a756",
+"t":6,
+"q":"What is variable scope?",
+"a":"Scope is the part of a program where a variable can be accessed. Local variables exist only inside the function or block where they are declared, while global variables are visible across the whole program.",
+"w":"Limiting scope prevents name clashes and stops unrelated parts of code from changing each other's data.",
+"s":0,
+"r":0
+},
+{
+"id":"c700ddddb",
+"t":7,
+"q":"What is a higher-order function?",
+"a":"A higher-order function is a function that takes another function as an argument, returns a function as its result, or both. Examples include map, filter, and sorting with a custom comparator.",
+"w":"Treating functions as values lets you reuse general patterns like looping or filtering without rewriting them.",
+"s":0,
+"r":0
+},
+{
+"id":"c411c4bd7",
+"t":8,
+"q":"Difference between RAM and ROM",
+"a":"RAM is volatile working memory that can be read and written to, and its data is lost when power is turned off. ROM is non-volatile, mostly read-only memory that keeps permanent firmware such as the boot program.",
+"w":"RAM holds active programs while you work; ROM remembers how to start the computer.",
+"s":0,
+"r":0
+},
+{
+"id":"c92be6600",
+"t":9,
+"q":"What is First Normal Form (1NF)?",
+"a":"A table is in 1NF when every cell holds a single atomic value and every row is unique. Repeating groups or comma-separated lists inside one cell are not allowed.",
+"w":"Single values per cell let SQL search, sort, and join data cleanly.",
+"s":0,
+"r":0
+},
+{
+"id":"cd1db2a05",
+"t":10,
+"q":"What are the main parts of a URL?",
+"a":"A URL has a protocol (like https), a domain name (like example.com), and a path to the resource (like /courses). It can also include a port number and a query string after a question mark (like ?page=2).",
+"w":"A URL gives the browser both where a resource lives and how to fetch it.",
+"s":0,
+"r":0
+},
+{
+"id":"c98cb3bb4",
+"t":11,
+"q":"What is the difference between vertical and horizontal scaling?",
+"a":"Vertical scaling adds more power, such as CPU or RAM, to a single server. Horizontal scaling adds more servers to share the workload.",
+"w":"Vertical scaling hits a hardware limit eventually, while horizontal scaling handles much larger growth.",
+"s":0,
+"r":0
+},
+{
+"id":"cf436858c",
+"t":1,
+"q":"How many megabytes are in 4 gigabytes (using 1 GB = 1024 MB)?",
+"a":"4096 MB. Multiply 4 by 1024 to get 4096 MB.",
+"w":"In binary memory sizing, each gigabyte contains 1024 megabytes.",
+"s":1,
+"r":0
+},
+{
+"id":"c2bd358c6",
+"t":2,
+"q":"An O(n^2) algorithm takes 100 steps for n = 10. About how many steps does it take when n doubles to 20?",
+"a":"About 400 steps, because 20^2 = 400. Doubling n in an O(n^2) algorithm multiplies the work by 4.",
+"w":"Because (2n)^2 = 4n^2, doubling the input size always quadruples quadratic work.",
+"s":1,
+"r":0
+},
+{
+"id":"c1aaa32b5",
+"t":3,
+"q":"A 120 MB file is compressed down to 30 MB. What is the compression ratio?",
+"a":"4 to 1 (or 4). Divide the original size by the compressed size: 120 / 30 = 4.",
+"w":"Compression ratio compares original size to compressed size to show how much space was saved.",
+"s":1,
+"r":0
+},
+{
+"id":"c3780f133",
+"t":4,
+"q":"What is a binary search tree (BST)?",
+"a":"A binary tree where every node has at most two children: all values in the left subtree are smaller than the node, and all values in the right subtree are larger.",
+"w":"This ordering lets search skip half the remaining tree at each step when balanced, giving O(log n) time.",
+"s":0,
+"r":0
+},
+{
+"id":"ce0aad17b",
+"t":5,
+"q":"How does insertion sort work, and when is it fast?",
+"a":"Insertion sort builds a sorted section one item at a time by inserting each new item into its right place. It is O(n^2) in the worst case, but O(n) when the list is already nearly sorted.",
+"w":"It works the same way people sort playing cards in their hands.",
+"s":0,
+"r":0
+},
+{
+"id":"cf0794378",
+"t":6,
+"q":"What is garbage collection?",
+"a":"Garbage collection is automatic memory management that finds objects on the heap that are no longer referenced and frees their memory. Languages like Java and Python use it, whereas C requires manual freeing.",
+"w":"It prevents memory leaks and dangling pointers, at the cost of small runtime pauses.",
+"s":0,
+"r":0
+},
+{
+"id":"c53def213",
+"t":7,
+"q":"What do map, filter, and reduce do in functional programming?",
+"a":"Map applies a function to every item in a list and returns a new list of results. Filter keeps only items that match a condition, and reduce combines all items into a single value like a sum.",
+"w":"They replace manual for-loops with clear, declarative steps that do not mutate the original list.",
+"s":0,
+"r":0
+},
+{
+"id":"c7100308b",
+"t":8,
+"q":"Difference between heap and stack memory",
+"a":"Stack memory is fast, automatic, and fixed in size; it stores function calls and local variables and is freed when a function returns. Heap memory is larger, dynamic, and slower; it stores objects created at runtime and is freed manually or by a garbage collector.",
+"w":"The stack follows strict LIFO order, while the heap lets data live as long as the program needs it.",
+"s":0,
+"r":0
+},
+{
+"id":"cdef9eb2d",
+"t":9,
+"q":"What is Second Normal Form (2NF)?",
+"a":"A table is in 2NF when it is in 1NF and every non-key column depends on the whole primary key, not just part of a composite key. Partial dependencies are moved to separate tables.",
+"w":"2NF prevents repeating facts that belong to only one part of a composite key.",
+"s":0,
+"r":0
+},
+{
+"id":"c3def7009",
+"t":10,
+"q":"What is the difference between HTML, CSS, and JavaScript?",
+"a":"HTML defines the structure and content of a web page. CSS controls the visual presentation such as colours, fonts, and layout. JavaScript adds interactivity and dynamic behaviour in the browser.",
+"w":"Keeping structure, style, and logic separate makes web pages easier to build and maintain.",
+"s":0,
+"r":0
+},
+{
+"id":"c43610d85",
+"t":11,
+"q":"What are the advantages and disadvantages of digitalisation?",
+"a":"Advantages include faster processes, lower paper and operational costs, better data analysis, and remote access. Disadvantages include cybersecurity risks, high setup costs, privacy concerns, and job displacement.",
+"w":"Digitalisation improves efficiency, but it also creates new technical and social risks to manage.",
+"s":0,
+"r":0
+},
+{
+"id":"ccb6c6b45",
+"t":1,
+"q":"What is the difference between Mbps and MBps?",
+"a":"Mbps means megabits per second (lowercase b), used to advertise internet speeds. MBps means megabytes per second (uppercase B), used for file download speeds, and 1 MBps equals 8 Mbps.",
+"w":"Divide an internet speed in Mbps by 8 to estimate your maximum download speed in MBps.",
+"s":0,
+"r":0
+},
+{
+"id":"c328e0c91",
+"t":2,
+"q":"A loop runs n times, and inside it another loop also runs n times. For n = 12, how many times does the inner statement run, and what is the Big-O?",
+"a":"It runs 12 x 12 = 144 times. The time complexity is O(n^2).",
+"w":"Nested loops multiply their iteration counts together.",
+"s":1,
+"r":0
+},
+{
+"id":"cb9210e67",
+"t":4,
+"q":"Name the three main depth-first traversals of a binary tree.",
+"a":"In-order (left, root, right), pre-order (root, left, right), and post-order (left, right, root). In-order traversal of a binary search tree visits values in sorted order.",
+"w":"The prefix tells you when the root is visited: before, between, or after its children.",
+"s":0,
+"r":0
+},
+{
+"id":"c52ad2a22",
+"t":5,
+"q":"How does merge sort work, and what is its time complexity?",
+"a":"Merge sort splits the list in half recursively until each part has one item, then merges the sorted halves back together. It runs in O(n log n) time in the best, average and worst cases.",
+"w":"Divide and conquer guarantees steady O(n log n) speed, at the cost of O(n) extra memory.",
+"s":0,
+"r":0
+},
+{
+"id":"c96708486",
+"t":6,
+"q":"What is the difference between mutable and immutable data?",
+"a":"Mutable data can be changed after it is created, such as a Python list. Immutable data cannot be changed in place, such as a string in Java or Python; any change creates a new value.",
+"w":"Immutable data is safer in concurrent programs because two threads cannot corrupt it at the same time.",
+"s":0,
+"r":0
+},
+{
+"id":"c435eafdf",
+"t":7,
+"q":"What is the difference between OOP and procedural programming?",
+"a":"Procedural programming centers on functions that operate on separate shared data in a top-down sequence. OOP centers on objects that combine data and methods, using encapsulation and polymorphism to manage complexity.",
+"w":"Procedural code works well for linear tasks, while OOP scales better when modeling many interacting entities.",
+"s":0,
+"r":0
+},
+{
+"id":"c333dc135",
+"t":8,
+"q":"What is virtual memory?",
+"a":"Virtual memory gives each process the illusion of having its own large, continuous block of memory. The OS maps virtual addresses to physical RAM and uses disk space when RAM is full.",
+"w":"It lets programs run even when total memory demand is larger than physical RAM, and isolates processes from each other.",
+"s":0,
+"r":0
+},
+{
+"id":"c4587a61d",
+"t":9,
+"q":"What is Third Normal Form (3NF)?",
+"a":"A table is in 3NF when it is in 2NF and no non-key column depends on another non-key column. Every non-key column must depend only on the primary key.",
+"w":"Remember: every non-key column depends on the key, the whole key, and nothing but the key.",
+"s":0,
+"r":0
+},
+{
+"id":"ccc170721",
+"t":10,
+"q":"What is the DOM in web development?",
+"a":"DOM stands for Document Object Model. It is the tree-like structure a browser builds in memory from an HTML page so JavaScript can read, add, change, or remove elements on the screen.",
+"w":"Without the DOM, JavaScript could not update a web page after it finishes loading.",
+"s":0,
+"r":0
+},
+{
+"id":"c6614d284",
+"t":11,
+"q":"What is the difference between digitisation and digitalisation?",
+"a":"Digitisation converts analog information, like paper forms, into digital files. Digitalisation uses digital technology to change and improve how a business process or service works.",
+"w":"Scanning a paper invoice is digitisation; automating the whole billing workflow is digitalisation.",
+"s":0,
+"r":0
+},
+{
+"id":"cedb03b58",
+"t":1,
+"q":"How many bytes are in 2048 bits?",
+"a":"256 bytes. Divide 2048 bits by 8 bits per byte to get 256 bytes.",
+"w":"Converting from bits to bytes always means dividing by 8.",
+"s":1,
+"r":0
+},
+{
+"id":"cdad2621f",
+"t":2,
+"q":"One loop runs n times, followed by a separate loop that also runs n times. For n = 50, how many total iterations run, and what is the Big-O?",
+"a":"It runs 50 + 50 = 100 iterations. The Big-O is O(n), because O(2n) simplifies to O(n).",
+"w":"Sequential loops add their counts (n + n = 2n), while nested loops multiply them (n x n = n^2).",
+"s":1,
+"r":0
+},
+{
+"id":"c7363d4a0",
+"t":4,
+"q":"What is the maximum number of nodes in a binary tree of height 3 (root at level 0)?",
+"a":"15 nodes (2^(3 + 1) - 1 = 15, which is 1 + 2 + 4 + 8).",
+"w":"Each new level doubles the maximum number of nodes.",
+"s":1,
+"r":0
+},
+{
+"id":"c25432d19",
+"t":5,
+"q":"How does quicksort work, and what is its average and worst-case time complexity?",
+"a":"Quicksort picks a pivot, places smaller items before it and larger items after it, then recursively sorts both sides. It takes O(n log n) on average, but O(n^2) in the worst case if the pivot splits badly.",
+"w":"With good pivot choices, quicksort is often the fastest general sort in practice.",
+"s":0,
+"r":0
+},
+{
+"id":"c176d395d",
+"t":6,
+"q":"What is a linker in a compiled language like C?",
+"a":"A linker combines compiled object files and external libraries into one final executable program. It resolves references so that a function call in one file points to the function's code in another.",
+"w":"Linking lets programmers split large projects into separate files and reuse standard libraries without recompiling everything.",
+"s":0,
+"r":0
+},
+{
+"id":"c33607f44",
+"t":8,
+"q":"What is paging in memory management?",
+"a":"Paging divides a process's virtual memory into fixed-size blocks called pages and physical RAM into equal-sized frames. A page table maps each page to a frame so a process does not need one continuous block of RAM.",
+"w":"Paging avoids external fragmentation because any free frame can hold any page.",
+"s":0,
+"r":0
+},
+{
+"id":"cdc53757c",
+"t":9,
+"q":"What is denormalisation and when is it used?",
+"a":"Denormalisation adds controlled duplicate data back into tables to reduce the number of JOINs. It is used in read-heavy systems or reporting to speed up queries, at the cost of extra storage and slower writes.",
+"w":"Normalisation protects consistency, while denormalisation trades some of that for faster reads.",
+"s":0,
+"r":0
+},
+{
+"id":"c5796a469",
+"t":10,
+"q":"What is the difference between bandwidth and latency?",
+"a":"Bandwidth is the maximum amount of data a network connection can transfer per second (measured in Mbps or Gbps). Latency is the delay it takes for a packet to travel from source to destination (measured in milliseconds).",
+"w":"Bandwidth is how wide the road is; latency is how long a single car takes to make the trip.",
+"s":0,
+"r":0
+},
+{
+"id":"cc406703f",
+"t":11,
+"q":"What is the difference between artificial intelligence, machine learning, and deep learning?",
+"a":"Artificial intelligence is the broad field of making machines perform tasks that normally need human intelligence. Machine learning is a subset where systems learn patterns from data, and deep learning uses multi-layer neural networks.",
+"w":"Think of three nested circles: deep learning sits inside machine learning, which sits inside AI.",
+"s":0,
+"r":0
+},
+{
+"id":"cd2ed611d",
+"t":1,
+"q":"What is two's complement used for in binary?",
+"a":"Two's complement is the standard way computers represent positive and negative integers in binary. To negate a number, you invert all its bits and add 1.",
+"w":"It lets the CPU use the same addition circuit for both adding and subtracting signed numbers.",
+"s":0,
+"r":0
+},
+{
+"id":"c0d80fd7a",
+"t":2,
+"q":"If an algorithm runs in O(2^n), about how many steps does it take for n = 10?",
+"a":"About 1024 steps, because 2^10 = 1024.",
+"w":"Exponential algorithms grow so fast that raising n from 10 to 20 jumps from 1,024 to over 1 million steps.",
+"s":1,
+"r":0
+},
+{
+"id":"cc02a6de3",
+"t":4,
+"q":"What is a graph in computer science?",
+"a":"A data structure made of vertices (nodes) and edges (connections) between them. Unlike trees, graphs can have cycles and do not require a single root.",
+"w":"Graphs model networks such as roads, social connections, and the internet.",
+"s":0,
+"r":0
+},
+{
+"id":"c4b42c2c4",
+"t":5,
+"q":"What is a stable sorting algorithm? Give one example.",
+"a":"A stable sort keeps items with equal keys in the same relative order they had in the original input. Merge sort and insertion sort are stable.",
+"w":"Stability matters when sorting records by one field after already sorting by another.",
+"s":0,
+"r":0
+},
+{
+"id":"c740d0f4c",
+"t":6,
+"q":"What is a pure function?",
+"a":"A pure function always returns the same output for the same input and has no side effects, such as changing global variables or writing to a file.",
+"w":"Pure functions are easy to test, debug, and run safely in parallel.",
+"s":0,
+"r":0
+},
+{
+"id":"c9325165e",
+"t":8,
+"q":"What is a page fault?",
+"a":"A page fault happens when a program tries to access a memory page that is not currently loaded in physical RAM. The OS pauses the program, loads the missing page from disk into RAM, updates the page table, and resumes the program.",
+"w":"Too many page faults slow the system down severely, a problem known as thrashing.",
+"s":0,
+"r":0
+},
+{
+"id":"c2ef81f13",
+"t":9,
+"q":"What does ACID stand for in database transactions?",
+"a":"Atomicity (all steps succeed or none do), Consistency (data stays valid), Isolation (concurrent transactions do not clash), and Durability (saved changes survive crashes).",
+"w":"ACID ensures a bank transfer never takes money from one account without adding it to the other.",
+"s":0,
+"r":0
+},
+{
+"id":"cc83e050d",
+"t":10,
+"q":"A connection runs at 24 Mbps. How many megabytes per second (MB/s) is that?",
+"a":"3 MB/s. Internet speeds are measured in megabits per second (Mbps), and there are 8 bits in 1 byte, so 24 / 8 = 3 MB/s.",
+"w":"A lowercase b means bits and an uppercase B means bytes; divide Mbps by 8 to get MB/s.",
+"s":1,
+"r":0
+},
+{
+"id":"c9e76f63d",
+"t":11,
+"q":"What is the difference between supervised and unsupervised learning?",
+"a":"Supervised learning trains a model on labeled data where the correct answers are known, such as spam detection. Unsupervised learning finds hidden patterns or groups in unlabeled data, such as customer clustering.",
+"w":"Labels tell a supervised model what to predict, while unsupervised models discover structure on their own.",
+"s":0,
+"r":0
+},
+{
+"id":"c3b57bfb7",
+"t":2,
+"q":"A loop starts at n = 128 and divides n by 2 each step until it reaches 1. How many steps does it take, and what is the Big-O?",
+"a":"It takes 7 steps (128 to 64, 32, 16, 8, 4, 2, 1), because log2(128) = 7. The Big-O is O(log n).",
+"w":"Any loop that halves or doubles its counter on every step runs in O(log n) time.",
+"s":0,
+"r":0
+},
+{
+"id":"c581bfe85",
+"t":4,
+"q":"What is the difference between a directed graph and an undirected graph?",
+"a":"In a directed graph, edges have a one-way direction from one vertex to another. In an undirected graph, edges work both ways with no direction.",
+"w":"Follows on social media are directed; two-way friendships are undirected.",
+"s":0,
+"r":0
+},
+{
+"id":"ca1446e4e",
+"t":5,
+"q":"What is an in-place sorting algorithm, and how do merge sort and quicksort compare?",
+"a":"An in-place sort rearranges the array using only a small, constant or log-sized amount of extra memory. Quicksort is in-place, while standard merge sort needs O(n) extra space for merging.",
+"w":"In-place sorts save memory when working with large arrays.",
+"s":0,
+"r":0
+},
+{
+"id":"c3f6d354e",
+"t":8,
+"q":"A program uses 245 MB and needs 378 MB extra. Total?",
+"a":"245 + 378 = 623 MB.",
+"w":"Add the base memory and the extra memory directly because both are in megabytes.",
+"s":1,
+"r":0
+},
+{
+"id":"c21469a16",
+"t":9,
+"q":"Why should you not put an index on every column of a table?",
+"a":"Each index uses extra disk space and must be updated on every INSERT, UPDATE, or DELETE. Too many indexes slow down writes, so you should only index columns searched or joined often.",
+"w":"Indexing columns you rarely filter on adds write cost with no read benefit.",
+"s":0,
+"r":0
+},
+{
+"id":"c0dbfec82",
+"t":4,
+"q":"What is the difference between BFS and DFS on a graph?",
+"a":"Breadth-First Search (BFS) explores neighbors level by level using a queue and finds the shortest path in unweighted graphs. Depth-First Search (DFS) goes as deep as possible along one branch before backtracking, using a stack or recursion.",
+"w":"BFS uses a queue to spread wide; DFS uses a stack to go deep.",
+"s":0,
+"r":0
+},
+{
+"id":"c0913b0eb",
+"t":8,
+"q":"A program needs 3 GB and 12 GB is free. How many copies can run?",
+"a":"12 / 3 = 4 copies.",
+"w":"Divide total free memory by the memory needed for one copy and round down if there is a remainder.",
+"s":1,
+"r":0
+},
+{
+"id":"c8f6c76cd",
+"t":9,
+"q":"A table has 10,000 rows and each row uses 200 bytes. How many KB is the table (1000 bytes = 1 KB)?",
+"a":"10,000 x 200 = 2,000,000 bytes. Dividing by 1,000 gives 2,000 KB.",
+"w":"Estimating table size helps plan storage, memory, and index overhead.",
+"s":1,
+"r":0
+},
+{
+"id":"cd7257fec",
+"t":4,
+"q":"How many edges does a complete undirected graph with 6 vertices have?",
+"a":"15 edges (6 x 5 / 2 = 15).",
+"w":"Every vertex connects to the other n - 1 vertices, and dividing by 2 avoids counting each edge twice.",
+"s":1,
+"r":0
+}
+]
+}

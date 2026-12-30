@@ -1,0 +1,417 @@
+{
+"label":"Geography, geology and environmental science",
+"topics":[
+"Weather and Climate",
+"Rocks and Landforms",
+"Water and Soils",
+"Maps, GIS and Population",
+"Environment and Sustainability"
+],
+"cards":[
+{
+"id":"ca5c9aec6",
+"t":1,
+"q":"Define erosion and name its main causes.",
+"a":"Erosion is the wearing away and movement of soil and rock from one place to another. Its main natural causes are running water, wind, ice, and gravity. Human actions like deforestation and overgrazing speed it up.",
+"w":"Erosion always involves moving material, while weathering only breaks it down in place.",
+"s":0,
+"r":1
+},
+{
+"id":"c1c3a169f",
+"t":2,
+"q":"Describe the water cycle.",
+"a":"Heat from the sun causes water from oceans, rivers, and land to evaporate into the air as vapour. The vapour cools and condenses into clouds, then falls back to Earth as precipitation such as rain. Water returns to rivers, soil, and seas through runoff and infiltration.",
+"w":"Solar energy lifts water up and gravity pulls it back down in a continuous loop.",
+"s":0,
+"r":1
+},
+{
+"id":"cfdb4497f",
+"t":2,
+"q":"Describe the water table.",
+"a":"The water table is the upper surface of the underground zone where all soil and rock pores are completely filled with water. Below it is the saturated groundwater zone, and above it is unsaturated soil with both air and water. It rises after heavy rain and drops during drought or heavy pumping.",
+"w":"A borehole or well must reach below the water table to draw steady groundwater.",
+"s":0,
+"r":1
+},
+{
+"id":"ca8521f94",
+"t":0,
+"q":"Differentiate between climate and weather.",
+"a":"Weather is the short-term state of the atmosphere in a place over hours or days, such as rain or wind today. Climate is the average weather pattern of a region measured over a long period, usually 30 years or more.",
+"w":"Weather changes from day to day, while climate describes the long-term norm.",
+"s":0,
+"r":1
+},
+{
+"id":"c35cb66b3",
+"t":0,
+"q":"What is climate?",
+"a":"Climate is the long-term average of atmospheric conditions such as temperature, rainfall, humidity, and wind in a region over at least 30 years. It is shaped by latitude, altitude, ocean currents, and distance from the sea.",
+"w":"Averaging over decades smooths out daily swings so regions can be classified.",
+"s":0,
+"r":1
+},
+{
+"id":"cee281e4d",
+"t":2,
+"q":"What is evaporation in the water cycle?",
+"a":"Evaporation is the process by which liquid water from oceans, lakes, rivers, and moist soil turns into water vapour and rises into the air. It is powered by heat from the sun. Warm temperatures, wind, and dry air make evaporation faster.",
+"w":"Evaporation moves fresh water into the sky and leaves dissolved salts behind.",
+"s":0,
+"r":1
+},
+{
+"id":"c8a07f3a3",
+"t":3,
+"q":"What is migration?",
+"a":"Migration is the permanent or semi-permanent movement of people from one place to live in another. It can be internal within one country or international across borders. People move because of push factors like job shortages and pull factors like better education or safety.",
+"w":"Migration reshapes population size, labour supply, and urban growth in both regions.",
+"s":0,
+"r":1
+},
+{
+"id":"cdc4918a6",
+"t":0,
+"q":"If rainfall reduces from 1000 mm to 800 mm, what is the percentage reduction of rainfall?",
+"a":"Find the drop: 1000 - 800 = 200 mm. Divide by the starting value and multiply by 100: (200 / 1000) x 100 = 20%. Rainfall reduced by 20%.",
+"w":"Percentage change always divides the difference by the original value.",
+"s":1,
+"r":1
+},
+{
+"id":"c8ccdff9e",
+"t":1,
+"q":"List the continents of the world.",
+"a":"The seven continents are Asia, Africa, North America, South America, Antarctica, Europe, and Australia (also called Oceania). Asia is the largest by area and population, and Australia is the smallest by land area.",
+"w":"Continents are the Earth's main landmasses, mostly resting on continental crust.",
+"s":0,
+"r":1
+},
+{
+"id":"cc10e5979",
+"t":4,
+"q":"What is sustainable development?",
+"a":"Sustainable development is development that meets the needs of the present without harming the ability of future generations to meet their own needs. It balances economic growth, social well-being, and environmental protection.",
+"w":"Using resources faster than nature can replace them breaks long-term survival.",
+"s":0,
+"r":1
+},
+{
+"id":"cb3593398",
+"t":4,
+"q":"What are environmental resources?",
+"a":"Environmental resources are natural materials and features from the Earth that humans use for survival and economic activity, such as water, soil, forests, sunlight, and minerals. They are divided into renewable resources that replenish naturally and non-renewable resources like oil and coal that are finite.",
+"w":"Knowing if a resource is renewable tells us how strictly we must conserve it.",
+"s":0,
+"r":1
+},
+{
+"id":"c6a10129f",
+"t":4,
+"q":"Name the effects of deforestation.",
+"a":"Deforestation leads to soil erosion, loss of wildlife habitats, and lower biodiversity. It also increases carbon dioxide in the atmosphere, speeds up climate change, and disrupts local rainfall and river flow.",
+"w":"Tree roots hold soil together while leaves absorb carbon and release moisture.",
+"s":0,
+"r":1
+},
+{
+"id":"c27106df9",
+"t":4,
+"q":"What is biodiversity? Give examples.",
+"a":"Biodiversity is the variety of all living organisms in an area, including genetic diversity, species diversity, and ecosystem diversity. Examples include the wide range of plants and animals in tropical rainforests, coral reefs, mangroves, and savannas.",
+"w":"More diverse ecosystems stay stable and recover faster from disease or climate shocks.",
+"s":0,
+"r":1
+},
+{
+"id":"c4e2c169c",
+"t":0,
+"q":"What are the three main types of rainfall?",
+"a":"The three main types are convectional, relief (orographic), and frontal (cyclonic) rainfall. Convectional rain comes from intense surface heating, relief rain occurs when moist air rises over mountains, and frontal rain happens when warm air rises over cold air.",
+"w":"All three types form because rising air cools and its water vapour condenses.",
+"s":0,
+"r":0
+},
+{
+"id":"c9d9e04ca",
+"t":0,
+"q":"What is the greenhouse effect?",
+"a":"The greenhouse effect is the natural warming of the Earth when gases like carbon dioxide, methane, and water vapour trap outgoing heat in the atmosphere. Human activities like burning fossil fuels add extra gases and make the planet warm faster.",
+"w":"Sunlight passes easily through these gases, but heat radiated back from Earth is trapped.",
+"s":0,
+"r":0
+},
+{
+"id":"c5dadeeac",
+"t":0,
+"q":"What are the main causes and effects of climate change?",
+"a":"Modern climate change is mainly caused by burning fossil fuels, deforestation, and intensive agriculture, which release greenhouse gases. Its effects include higher global temperatures, melting glaciers, rising sea levels, and more extreme droughts and floods.",
+"w":"Extra trapped heat adds energy to the atmosphere and shifts normal weather patterns.",
+"s":0,
+"r":0
+},
+{
+"id":"c55720cc9",
+"t":1,
+"q":"What are the three main types of rocks and how do they form?",
+"a":"Igneous rocks form when molten magma or lava cools and hardens, like granite and basalt. Sedimentary rocks form from compacted layers of sand, mud, or shells, like sandstone and limestone. Metamorphic rocks form when existing rocks are changed by intense heat and pressure, like marble and slate.",
+"w":"A rock's texture and minerals show the environment where it was formed.",
+"s":0,
+"r":0
+},
+{
+"id":"c93cb8296",
+"t":1,
+"q":"What is plate tectonics and what are the three plate boundary types?",
+"a":"Plate tectonics is the theory that Earth's outer shell is broken into rigid plates that move slowly over the softer mantle below. The three boundary types are divergent (plates pull apart), convergent (plates collide), and transform (plates slide past each other).",
+"w":"Most earthquakes, volcanoes, and mountain ranges happen along these plate edges.",
+"s":0,
+"r":0
+},
+{
+"id":"cd77e2940",
+"t":1,
+"q":"What is the difference between weathering and erosion?",
+"a":"Weathering is the breakdown of rock into smaller pieces in place through physical, chemical, or biological processes. Erosion is the picking up and transport of those broken pieces by water, wind, ice, or gravity.",
+"w":"Weathering loosens the rock first so erosion can carry it away.",
+"s":0,
+"r":0
+},
+{
+"id":"c208ced55",
+"t":1,
+"q":"What causes earthquakes and how are they measured?",
+"a":"Earthquakes occur when built-up stress along a fault or plate boundary is suddenly released, sending seismic waves through the ground. They are recorded by a seismograph and their strength is measured on the Richter or moment magnitude scale.",
+"w":"The point underground where rock breaks is the focus, and the point on the surface above it is the epicentre.",
+"s":0,
+"r":0
+},
+{
+"id":"ced9e8b25",
+"t":1,
+"q":"What are the three main layers of the Earth's interior?",
+"a":"From the outside in, the Earth consists of the thin solid crust, the thick rocky mantle, and the dense metallic core. The core has a liquid outer layer and a solid inner layer made mostly of iron and nickel.",
+"w":"Heat from the core drives convection in the mantle, which moves tectonic plates.",
+"s":0,
+"r":0
+},
+{
+"id":"c4965974e",
+"t":2,
+"q":"What is an aquifer?",
+"a":"An aquifer is an underground layer of permeable rock, sand, or gravel that holds groundwater and allows water to flow through it. People tap aquifers with wells and boreholes for drinking water and irrigation.",
+"w":"An aquifer must be both porous to store water and permeable to let water move.",
+"s":0,
+"r":0
+},
+{
+"id":"c32415f44",
+"t":2,
+"q":"What is the difference between infiltration and surface runoff?",
+"a":"Infiltration is the soaking of rainwater downward into the soil and rock pores. Surface runoff is the excess rainwater that cannot soak in and instead flows over the land surface into streams and rivers.",
+"w":"Paved roads and compacted soil reduce infiltration and increase flash flooding.",
+"s":0,
+"r":0
+},
+{
+"id":"c181fb952",
+"t":2,
+"q":"What are the main layers of a soil profile?",
+"a":"A typical soil profile has topsoil (A horizon) rich in dark organic matter, subsoil (B horizon) where leached minerals collect, weathered parent rock (C horizon), and solid bedrock (R horizon) at the base.",
+"w":"Topsoil is the most fertile layer and the one most easily lost to erosion.",
+"s":0,
+"r":0
+},
+{
+"id":"c5889be03",
+"t":3,
+"q":"What is GIS and what is it used for?",
+"a":"GIS stands for Geographic Information System, a computer system for capturing, storing, analyzing, and displaying data linked to locations on Earth. It layers spatial data such as roads, rivers, and land use to help with urban planning, flood mapping, and resource management.",
+"w":"GIS connects tables of data to exact map coordinates so patterns become visible.",
+"s":0,
+"r":0
+},
+{
+"id":"c1e47b968",
+"t":3,
+"q":"What is remote sensing?",
+"a":"Remote sensing is the collection of information about the Earth's surface from a distance, usually using sensors on satellites or aircraft. It is used to track deforestation, weather systems, crop health, and urban expansion.",
+"w":"Satellites can observe large or hard-to-reach areas quickly and repeatedly.",
+"s":0,
+"r":0
+},
+{
+"id":"ca792bc70",
+"t":3,
+"q":"What do contour lines on a topographic map show?",
+"a":"Contour lines connect points of equal elevation above sea level. Closely spaced contour lines show a steep slope, while widely spaced lines show a gentle slope.",
+"w":"Contours let a flat 2D map show the 3D shape of hills and valleys.",
+"s":0,
+"r":0
+},
+{
+"id":"c9cf14387",
+"t":3,
+"q":"What is urbanization and what are its main challenges?",
+"a":"Urbanization is the growing share of a country's population living in towns and cities, driven by rural-to-urban migration and natural growth. Rapid urbanization often strains housing, clean water supply, waste collection, and transport.",
+"w":"Cities offer jobs and services, but infrastructure often lags behind fast population growth.",
+"s":0,
+"r":0
+},
+{
+"id":"c415d45d4",
+"t":4,
+"q":"What are the main types of environmental pollution?",
+"a":"The main types are air pollution (from vehicle exhaust and factories), water pollution (from sewage, oil spills, and farm runoff), soil pollution (from pesticides and dumped waste), and noise pollution (from traffic and industry).",
+"w":"Pollution happens when harmful substances enter the environment faster than nature can break them down.",
+"s":0,
+"r":0
+},
+{
+"id":"c52f0c9d1",
+"t":4,
+"q":"What is eutrophication?",
+"a":"Eutrophication is the buildup of excess nutrients like nitrates and phosphates in lakes or rivers, mostly from farm fertilizer and sewage. It triggers rapid algae growth that blocks sunlight and uses up dissolved oxygen when the algae decay, killing fish.",
+"w":"Too much fertilizer in water starves aquatic life of oxygen.",
+"s":0,
+"r":0
+},
+{
+"id":"c12a54725",
+"t":4,
+"q":"What is the waste management hierarchy (the 3Rs)?",
+"a":"The 3Rs stand for Reduce, Reuse, and Recycle, listed in order of priority. Reducing waste at the source is best, followed by reusing items, and then recycling materials before sending anything to a landfill.",
+"w":"Preventing waste saves more energy and raw materials than recycling it later.",
+"s":0,
+"r":0
+},
+{
+"id":"cb7427822",
+"t":4,
+"q":"What is the ozone layer and why is it important?",
+"a":"The ozone layer is a region of ozone gas in the stratosphere that absorbs most of the sun's harmful ultraviolet (UV) radiation. Without it, UV rays would cause more skin cancer, eye damage, and harm to crops and marine life.",
+"w":"Banning CFC chemicals under the Montreal Protocol has helped the ozone layer recover.",
+"s":0,
+"r":0
+},
+{
+"id":"cbe5b7c65",
+"t":3,
+"q":"On a 1:50,000 map, two towns are 4 cm apart. What is the real distance in km?",
+"a":"Multiply map distance by the scale: 4 x 50,000 = 200,000 cm. Since 100,000 cm equals 1 km, divide by 100,000: 200,000 / 100,000 = 2 km.",
+"w":"On a 1:50,000 map, every 1 cm represents 0.5 km on the ground.",
+"s":1,
+"r":0
+},
+{
+"id":"c4747939e",
+"t":3,
+"q":"A road is 15 km long in reality. How many cm long is it on a 1:250,000 map?",
+"a":"Convert 15 km to cm: 15 x 100,000 = 1,500,000 cm. Divide by the scale denominator: 1,500,000 / 250,000 = 6 cm.",
+"w":"Going from ground to map means dividing by the scale number.",
+"s":1,
+"r":0
+},
+{
+"id":"c60a65fa4",
+"t":3,
+"q":"A district has 450,000 people and an area of 300 km2. What is its population density?",
+"a":"Population density equals total population divided by land area: 450,000 / 300 = 1,500 people per km2.",
+"w":"Density measures how crowded an area is, not just its total population.",
+"s":1,
+"r":0
+},
+{
+"id":"c2d0c3568",
+"t":1,
+"q":"A granite sample has a mass of 540 g and a volume of 200 cm3. What is its density in g/cm3?",
+"a":"Density equals mass divided by volume: 540 / 200 = 2.7 g/cm3.",
+"w":"Continental crust rocks like granite typically have a density near 2.7 g/cm3.",
+"s":1,
+"r":0
+},
+{
+"id":"cd1f66ef5",
+"t":0,
+"q":"Four months recorded rainfall of 120 mm, 180 mm, 240 mm, and 60 mm. What is the mean monthly rainfall?",
+"a":"Add all four readings: 120 + 180 + 240 + 60 = 600 mm. Divide by 4 months: 600 / 4 = 150 mm.",
+"w":"The mean smooths out wet and dry months into one average figure.",
+"s":1,
+"r":0
+},
+{
+"id":"c30002ffe",
+"t":2,
+"q":"A river basin receives 800 mm of rainfall in a year, and 25% becomes surface runoff. How many mm become runoff?",
+"a":"Calculate 25% of 800 mm: (25 / 100) x 800 = 200 mm of runoff.",
+"w":"The rest of the rainfall is lost to evaporation, transpiration, or groundwater recharge.",
+"s":1,
+"r":0
+},
+{
+"id":"cb4967790",
+"t":4,
+"q":"A forest reserve shrinks from 400 km2 to 340 km2. What is the percentage decrease in forest area?",
+"a":"Find the loss: 400 - 340 = 60 km2. Divide by the original area and multiply by 100: (60 / 400) x 100 = 15%.",
+"w":"Dividing the lost area by the starting area gives the rate of deforestation.",
+"s":1,
+"r":0
+},
+{
+"id":"ccb00da30",
+"t":3,
+"q":"A town's population grows from 50,000 to 65,000. What is the percentage increase?",
+"a":"Find the increase: 65,000 - 50,000 = 15,000. Divide by the starting population and multiply by 100: (15,000 / 50,000) x 100 = 30%.",
+"w":"Growth percentages let planners compare fast-growing small towns with big cities.",
+"s":1,
+"r":0
+},
+{
+"id":"c458fbcc3",
+"t":4,
+"q":"A city collects 2,000 tonnes of solid waste a day and recycles 300 tonnes. What percentage is recycled?",
+"a":"Divide recycled waste by total waste and multiply by 100: (300 / 2000) x 100 = 15%.",
+"w":"The recycling rate shows what share of waste is kept out of landfills.",
+"s":1,
+"r":0
+},
+{
+"id":"c593320c6",
+"t":0,
+"q":"A weather station records a highest monthly temperature of 34 C and a lowest of 21 C. What is the annual temperature range?",
+"a":"Subtract the lowest temperature from the highest: 34 - 21 = 13 C.",
+"w":"Coastal places have a small temperature range, while inland areas have a wider range.",
+"s":1,
+"r":0
+},
+{
+"id":"cf4909637",
+"t":3,
+"q":"A country has a birth rate of 32 per 1,000 and a death rate of 12 per 1,000. What is its natural increase rate per 1,000?",
+"a":"Subtract the death rate from the birth rate: 32 - 12 = 20 per 1,000 (which is 2% per year).",
+"w":"Natural increase ignores migration and measures growth from births and deaths alone.",
+"s":1,
+"r":0
+},
+{
+"id":"c8c9d1ab8",
+"t":1,
+"q":"A hill rises 150 m over a horizontal distance of 3,000 m. What is the slope gradient as a percentage?",
+"a":"Divide vertical rise by horizontal distance and multiply by 100: (150 / 3000) x 100 = 5%.",
+"w":"Gradient tells engineers and geographers how steep a slope is.",
+"s":1,
+"r":0
+},
+{
+"id":"c8d9f28a6",
+"t":0,
+"q":"Annual rainfall at a station rises from 600 mm to 750 mm. What is the percentage increase?",
+"a":"Find the increase: 750 - 600 = 150 mm. Divide by the original rainfall and multiply by 100: (150 / 600) x 100 = 25%.",
+"w":"Comparing percentage rainfall changes helps spot unusually wet or dry years.",
+"s":1,
+"r":0
+}
+]
+}

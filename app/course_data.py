@@ -1,0 +1,21 @@
+"""Phrases for each German week and links to outside pages."""
+WEEKS = [
+    ("Hallo! Who you are", ["Hallo, ich heiße Ada. = Hello, my name is Ada.", "Ich komme aus Nigeria. = I come from Nigeria.", "Ich wohne in Lagos. = I live in Lagos.", "Wie geht's? Gut, danke. = How are you? Good, thanks.", "Freut mich! = Nice to meet you!"]),
+    ("Numbers, time, days", ["Wie spät ist es? Es ist acht Uhr. = What time is it? It's eight o'clock.", "Heute ist Montag. = Today is Monday.", "Ich bin zweiundzwanzig Jahre alt. = I am 22 years old.", "Wie ist Ihre Telefonnummer? = What is your phone number?", "Am Wochenende habe ich Zeit. = I'm free at the weekend."]),
+    ("Family and languages", ["Das ist meine Mutter. = This is my mother.", "Ich habe zwei Brüder. = I have two brothers.", "Ich spreche Englisch und ein bisschen Deutsch. = I speak English and a little German.", "Ich bin Studentin. / Ich bin Student. = I am a student (f / m).", "Ich studiere in Berlin. = I study in Berlin."]),
+    ("Food and shopping", ["Ich möchte einen Kaffee, bitte. = I'd like a coffee, please.", "Was kostet das? = How much is that?", "Das kostet drei Euro fünfzig. = That costs three euros fifty.", "Die Rechnung, bitte. = The bill, please.", "Ich esse gern Reis. = I like eating rice."]),
+    ("Finding a flat", ["Ich suche eine Wohnung. = I'm looking for a flat.", "Die Wohnung hat zwei Zimmer. = The flat has two rooms.", "Wie hoch ist die Miete? = How much is the rent?", "Die Küche ist klein, aber schön. = The kitchen is small but nice.", "Wo ist das Bad? = Where is the bathroom?"]),
+    ("My day (separable verbs)", ["Ich stehe um sieben Uhr auf. = I get up at seven.", "Der Kurs fängt um neun Uhr an. = The course starts at nine.", "Ich kaufe im Supermarkt ein. = I shop at the supermarket.", "Am Abend sehe ich fern. = In the evening I watch TV.", "Ich gehe um elf Uhr ins Bett. = I go to bed at eleven."]),
+    ("Free time (können, möchten, müssen)", ["Ich kann gut kochen. = I can cook well.", "Ich möchte Deutsch lernen. = I'd like to learn German.", "Kannst du mir helfen? = Can you help me?", "Ich muss heute arbeiten. = I have to work today.", "Ich spiele gern Fußball. = I like playing football."]),
+    ("Getting around", ["Wo ist der Bahnhof? = Where is the station?", "Gehen Sie geradeaus und dann links. = Go straight on and then left.", "Ich fahre mit der U-Bahn. = I take the underground.", "Eine Fahrkarte nach Berlin, bitte. = A ticket to Berlin, please.", "Wann fährt der nächste Zug? = When does the next train leave?"]),
+    ("Doctor and appointments", ["Ich habe Kopfschmerzen. = I have a headache.", "Ich brauche einen Termin. = I need an appointment.", "Haben Sie am Dienstag Zeit? = Are you free on Tuesday?", "Mir geht es nicht gut. = I don't feel well.", "Ich bin krank. = I am ill."]),
+    ("Uni and work", ["Ich studiere Wirtschaftsinformatik. = I study business informatics.", "Ich arbeite als Entwickler. / Entwicklerin. = I work as a developer (m / f).", "Wann beginnt der Kurs? = When does the course start?", "Ich habe eine Frage. = I have a question.", "Können Sie das bitte wiederholen? = Could you repeat that, please?"]),
+    ("Talking about the past (Perfekt)", ["Ich habe Deutsch gelernt. = I learned German.", "Wir sind nach Berlin gefahren. = We travelled to Berlin.", "Was hast du gestern gemacht? = What did you do yesterday?", "Ich habe gekocht. = I cooked.", "Ich bin zu Hause geblieben. = I stayed at home."]),
+    ("Mock exam week", ["Können Sie das bitte buchstabieren? = Could you spell that, please?", "Ich spreche ein bisschen Deutsch. = I speak a little German.", "Kann ich bitte ein Glas Wasser haben? = Can I have a glass of water, please?", "Leider kann ich heute nicht kommen. = Unfortunately I can't come today.", "Vielen Dank für Ihre Hilfe. = Thank you very much for your help."]),
+]
+LINKS = [
+    ("Nicos Weg by DW: a free video course from A1 to B1", "https://learngerman.dw.com/en/overview"),
+    ("Goethe A1 practice exams (Start Deutsch 1)", "https://www.goethe.de/ins/sg/en/kur/prf/gzsd1/ueb.html"),
+    ("Goethe-Institut Nigeria: exam registration", "https://www.goethe.de/ins/ng/en/spr/prf/anm.html"),
+    ("Refold: a free roadmap for after these 12 weeks", "https://refold.la/roadmap"),
+]

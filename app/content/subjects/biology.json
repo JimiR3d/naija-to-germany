@@ -1,0 +1,418 @@
+{
+"label":"Biology, microbiology and biotechnology",
+"topics":[
+"Cells & Biochemistry",
+"Genetics & Biotech",
+"Microbiology",
+"Ecology & Evolution",
+"Physiology & Immunity",
+"Bio Calculations"
+],
+"cards":[
+{
+"id":"c8d1e3efe",
+"t":0,
+"q":"Explain photosynthesis and its importance.",
+"a":"Photosynthesis is the process where green plants use sunlight, water, and carbon dioxide to make glucose and release oxygen. It is important because it provides food for living things and keeps oxygen levels stable in the air.",
+"w":"Nearly all food chains and aerobic life on Earth depend on the energy and oxygen made by plants.",
+"s":0,
+"r":1
+},
+{
+"id":"c3ee40420",
+"t":1,
+"q":"What are the functions of DNA in the body?",
+"a":"DNA stores genetic instructions for building proteins and running cell activities. It also passes hereditary traits from parents to their offspring.",
+"w":"Every cell reads DNA like an instruction manual so the body develops and works properly.",
+"s":0,
+"r":1
+},
+{
+"id":"c34778a49",
+"t":0,
+"q":"What are the four main macromolecules in living things?",
+"a":"The four main macromolecules are carbohydrates, lipids, proteins, and nucleic acids. They provide energy, build cell structures, speed up reactions, and store genetic information.",
+"w":"Large biological molecules are built from smaller units like sugars, fatty acids, amino acids, and nucleotides.",
+"s":0,
+"r":1
+},
+{
+"id":"c8377f186",
+"t":1,
+"q":"What is a gene?",
+"a":"A gene is a specific segment of DNA on a chromosome that carries the code to make a protein or RNA molecule. It is the basic unit of heredity passed from parents to offspring.",
+"w":"Genes control inherited traits such as blood group, enzyme function, and eye colour.",
+"s":0,
+"r":1
+},
+{
+"id":"cb59285d9",
+"t":4,
+"q":"What is homeostasis in biological processes?",
+"a":"Homeostasis is the ability of an organism to keep its internal environment stable despite changes outside. Examples include keeping human body temperature around 37 degrees Celsius and balancing blood sugar.",
+"w":"Enzymes and cells only work well within narrow limits of temperature, pH, and water balance.",
+"s":0,
+"r":1
+},
+{
+"id":"cf0a6f600",
+"t":0,
+"q":"What is the function of mitochondria?",
+"a":"Mitochondria carry out aerobic respiration, using oxygen to break down pyruvate (from glucose) into carbon dioxide and water while releasing energy to make ATP. This ATP supplies the chemical energy cells need to survive and work.",
+"w":"Active cells like muscle cells contain many mitochondria because they need large amounts of energy.",
+"s":0,
+"r":1
+},
+{
+"id":"cb20ad6bf",
+"t":3,
+"q":"What is the function of nitrogen in the soil?",
+"a":"Soil nitrogen is absorbed by plants, mostly as nitrates, to build amino acids, proteins, DNA, and chlorophyll. Without enough nitrogen, plants grow poorly and their leaves turn yellow.",
+"w":"Soil bacteria convert nitrogen from the air and dead matter into forms that plant roots can take up.",
+"s":0,
+"r":1
+},
+{
+"id":"c2f8b978a",
+"t":0,
+"q":"What are the main differences between prokaryotic and eukaryotic cells?",
+"a":"Prokaryotic cells, such as bacteria, have no true nucleus and no membrane-bound organelles, and their DNA is circular. Eukaryotic cells, such as plant and animal cells, have a true nucleus, membrane-bound organelles, and linear DNA.",
+"w":"Prokaryotes are smaller and simpler, while eukaryotes use compartments like mitochondria to run complex tasks.",
+"s":0,
+"r":1
+},
+{
+"id":"c653eab21",
+"t":3,
+"q":"Explain natural selection.",
+"a":"Natural selection is the process where organisms with traits better suited to their environment survive and reproduce more successfully. Over many generations, these helpful traits become more common in the population.",
+"w":"Variation exists naturally in every population, and the environment filters which traits get passed on.",
+"s":0,
+"r":1
+},
+{
+"id":"cbdbcdd0a",
+"t":3,
+"q":"Name the main effects of deforestation.",
+"a":"Deforestation causes loss of biodiversity, soil erosion, and flooding because tree roots no longer hold the soil. It also increases carbon dioxide in the air, which worsens climate change.",
+"w":"Forests act as wildlife habitats, water sponges, and major carbon sinks.",
+"s":0,
+"r":1
+},
+{
+"id":"c4e5d13bf",
+"t":1,
+"q":"What are restriction enzymes?",
+"a":"Restriction enzymes are bacterial enzymes that cut DNA at specific short base sequences called recognition sites. In biotechnology, they are used like molecular scissors to cut DNA into fragments, which can then be joined by DNA ligase.",
+"w":"Bacteria originally evolved these enzymes to chop up invading viral DNA.",
+"s":0,
+"r":1
+},
+{
+"id":"c9d82c12e",
+"t":0,
+"q":"What are the functions of ribosomes?",
+"a":"Ribosomes are the sites of protein synthesis in the cell. They read messenger RNA (mRNA) and link amino acids in the right order to build polypeptide chains.",
+"w":"Both prokaryotic and eukaryotic cells have ribosomes because every living cell must make proteins.",
+"s":0,
+"r":1
+},
+{
+"id":"cda72aca2",
+"t":3,
+"q":"What are the main types of pests and how do you control them?",
+"a":"Common pests include insects, weeds, rodents, fungi, and nematodes that damage crops or spread disease. They are controlled using chemical pesticides, biological control with natural predators, and cultural methods like crop rotation.",
+"w":"Combining methods in integrated pest management reduces crop loss while limiting harm to the environment.",
+"s":0,
+"r":1
+},
+{
+"id":"cfa1ef55d",
+"t":1,
+"q":"What is DNA replication?",
+"a":"DNA replication is the process where a cell makes an exact copy of its DNA before cell division. The double helix unwinds, and DNA polymerase builds a new complementary strand on each template strand.",
+"w":"Replication is semi-conservative, meaning each new DNA molecule keeps one old strand and one new strand.",
+"s":0,
+"r":1
+},
+{
+"id":"c48a1a986",
+"t":1,
+"q":"What is DNA?",
+"a":"DNA (deoxyribonucleic acid) is a double-stranded nucleic acid shaped like a twisted ladder, called a double helix. It is made of nucleotides containing a sugar, a phosphate group, and one of four bases: A, T, C, or G.",
+"w":"Adenine always pairs with thymine, and cytosine always pairs with guanine, keeping the two strands matched.",
+"s":0,
+"r":1
+},
+{
+"id":"cc5120756",
+"t":3,
+"q":"What is biodiversity? Give examples.",
+"a":"Biodiversity is the variety of all living organisms in an area, including genetic, species, and ecosystem diversity. Examples include the wide mix of plants, insects, birds, and microbes found in a tropical rainforest or coral reef.",
+"w":"Higher biodiversity makes ecosystems more stable and better able to recover from disease or climate stress.",
+"s":0,
+"r":1
+},
+{
+"id":"ccd9e738f",
+"t":2,
+"q":"What is fermentation?",
+"a":"Fermentation is an anaerobic process where microbes like yeast or bacteria break down sugars without oxygen to release a small amount of energy. Common products include ethanol and carbon dioxide in brewing, or lactic acid in yoghurt.",
+"w":"Fermentation regenerates NAD+ so cells can keep running glycolysis when oxygen is absent.",
+"s":0,
+"r":1
+},
+{
+"id":"ccc6fb89a",
+"t":1,
+"q":"What is the importance of selective breeding?",
+"a":"Breeding selects plants or animals with useful traits, such as higher yield, disease resistance, or drought tolerance, to produce stronger offspring. It improves food security and farm productivity.",
+"w":"Humans have used selective breeding for centuries to shape crops and livestock before modern gene editing existed.",
+"s":0,
+"r":1
+},
+{
+"id":"ce9164f71",
+"t":1,
+"q":"What is the function of PCR in biotechnology?",
+"a":"PCR (polymerase chain reaction) rapidly makes millions of copies of a specific DNA segment in a test tube. It uses repeated heating and cooling cycles with primers and heat-stable DNA polymerase.",
+"w":"PCR lets scientists detect tiny amounts of DNA in medical diagnostics, forensics, and genetic research.",
+"s":0,
+"r":1
+},
+{
+"id":"c01ac693e",
+"t":0,
+"q":"What is the function of an enzyme in a chemical reaction?",
+"a":"An enzyme is a biological catalyst, usually a protein, that speeds up a chemical reaction by lowering its activation energy. It binds to a specific substrate at its active site and is not used up in the reaction.",
+"w":"Without enzymes, most metabolic reactions in the body would happen far too slowly to support life.",
+"s":0,
+"r":1
+},
+{
+"id":"c339d354b",
+"t":0,
+"q":"What is the difference between mitosis and meiosis?",
+"a":"Mitosis produces two genetically identical diploid cells for growth and tissue repair. Meiosis produces four genetically different haploid gametes (sperm or eggs) for sexual reproduction.",
+"w":"Halving the chromosome number in meiosis keeps the species chromosome count constant after fertilisation.",
+"s":0,
+"r":0
+},
+{
+"id":"ce28e08ac",
+"t":0,
+"q":"What is the difference between diffusion and osmosis?",
+"a":"Diffusion is the net movement of any particles from a region of higher concentration to lower concentration. Osmosis is the diffusion of water molecules across a selectively permeable membrane from a dilute solution to a more concentrated one.",
+"w":"Both processes are passive and do not require ATP energy from the cell.",
+"s":0,
+"r":0
+},
+{
+"id":"c5b8cb752",
+"t":1,
+"q":"What are transcription and translation?",
+"a":"Transcription is the copying of a DNA gene sequence into messenger RNA (mRNA) inside the nucleus. Translation is the reading of that mRNA by ribosomes in the cytoplasm to assemble a protein from amino acids.",
+"w":"Together they form the central dogma of molecular biology: DNA to RNA to protein.",
+"s":0,
+"r":0
+},
+{
+"id":"cff034a32",
+"t":1,
+"q":"What is a plasmid and how is it used in biotechnology?",
+"a":"A plasmid is a small, circular piece of DNA found naturally in bacteria outside the main chromosome. In biotechnology, scientists insert foreign genes into plasmids to carry them into host bacteria, such as for making human insulin.",
+"w":"Plasmids replicate independently inside bacteria, making them ideal gene vectors.",
+"s":0,
+"r":0
+},
+{
+"id":"c4424b773",
+"t":2,
+"q":"What is the difference between bacteria and viruses?",
+"a":"Bacteria are living single-celled organisms that can grow and reproduce on their own. Viruses are non-cellular particles made of genetic material inside a protein coat, and they must infect a living host cell to replicate.",
+"w":"Because viruses lack cell walls and ribosomes, antibiotics do not kill them.",
+"s":0,
+"r":0
+},
+{
+"id":"cbbe5284b",
+"t":2,
+"q":"What is Gram staining and what does it show?",
+"a":"Gram staining is a lab technique that separates bacteria into two groups based on their cell wall structure. Gram-positive bacteria have a thick peptidoglycan layer and stain purple, while Gram-negative bacteria have a thin layer with an outer membrane and stain pink or red.",
+"w":"Knowing whether a bacterium is Gram-positive or Gram-negative helps doctors choose the right antibiotic.",
+"s":0,
+"r":0
+},
+{
+"id":"cba859089",
+"t":2,
+"q":"What is sterilisation and what are two common lab methods?",
+"a":"Sterilisation is the complete removal or destruction of all living microorganisms, including bacterial spores. Two common methods are autoclaving (pressurised steam at 121 degrees Celsius for 15 to 20 minutes) and membrane filtration for heat-sensitive liquids.",
+"w":"Unlike disinfection, sterilisation leaves zero viable microbes behind, preventing culture contamination.",
+"s":0,
+"r":0
+},
+{
+"id":"c8c3e2fa7",
+"t":2,
+"q":"What are antibiotics and what is antibiotic resistance?",
+"a":"Antibiotics are medicines that kill bacteria or stop their growth, for example by blocking cell wall or protein synthesis. Antibiotic resistance happens when bacteria mutate or acquire genes that let them survive the drug.",
+"w":"Overusing or stopping antibiotics early selects for resistant bacteria that are harder to treat.",
+"s":0,
+"r":0
+},
+{
+"id":"c4c129019",
+"t":4,
+"q":"What is the difference between innate and adaptive immunity?",
+"a":"Innate immunity is the body's fast, non-specific first line of defence, such as skin, stomach acid, and phagocytes. Adaptive immunity is slower at first but targets specific pathogens using B cells, antibodies, and T cells, and it creates immunological memory.",
+"w":"Memory cells allow the adaptive system to respond much faster if the same pathogen enters again.",
+"s":0,
+"r":0
+},
+{
+"id":"cb3119478",
+"t":4,
+"q":"How do vaccines protect the body against disease?",
+"a":"A vaccine introduces a harmless or weakened form of a pathogen, or one of its antigens, into the body. This trains the immune system to make antibodies and memory cells without causing the full disease.",
+"w":"If the real pathogen arrives later, memory cells trigger a rapid response before you become seriously ill.",
+"s":0,
+"r":0
+},
+{
+"id":"cd46f2505",
+"t":4,
+"q":"What are the four main components of human blood and their functions?",
+"a":"Red blood cells carry oxygen using haemoglobin, white blood cells fight infection, and platelets help blood clot to stop bleeding. Plasma is the liquid part that transports water, nutrients, hormones, and waste.",
+"w":"Blood acts as the body's main transport and defence network.",
+"s":0,
+"r":0
+},
+{
+"id":"cdfd36611",
+"t":5,
+"q":"A microscope has a 10x eyepiece and a 40x objective lens. What is the total magnification?",
+"a":"Multiply the eyepiece magnification by the objective lens magnification: 10 x 40 = 400. The total magnification is 400x.",
+"w":"Compound microscopes magnify the image twice, so the two lens powers multiply together.",
+"s":1,
+"r":0
+},
+{
+"id":"c27f305c1",
+"t":5,
+"q":"A cell image is 20 mm wide at 500x magnification. What is the actual size of the cell in micrometres?",
+"a":"First convert 20 mm to micrometres: 20 x 1,000 = 20,000 um. Then divide by magnification: 20,000 / 500 = 40 um.",
+"w":"Actual size equals image size divided by magnification, and 1 mm equals 1,000 micrometres.",
+"s":1,
+"r":0
+},
+{
+"id":"c004fbd97",
+"t":5,
+"q":"A bacterium is 2 micrometres long and looks 6 mm long in a drawing. What is the magnification?",
+"a":"Convert 6 mm to micrometres: 6 x 1,000 = 6,000 um. Divide image size by actual size: 6,000 / 2 = 3,000x.",
+"w":"Always convert both measurements to the same unit before dividing.",
+"s":1,
+"r":0
+},
+{
+"id":"c122c625d",
+"t":5,
+"q":"You need 100 mL of a 2 M salt solution from a 10 M stock. How many mL of stock do you need?",
+"a":"Use C1V1 = C2V2: 10 x V1 = 2 x 100 = 200. Divide by 10 to get V1 = 200 / 10 = 20 mL of stock (then add 80 mL of water).",
+"w":"The total moles of solute stay the same before and after adding water.",
+"s":1,
+"r":0
+},
+{
+"id":"cd6dd1c3e",
+"t":5,
+"q":"In a serial dilution, you mix 1 mL of bacterial culture with 9 mL of water, then transfer 1 mL of the diluted mixture into 9 mL of fresh water twice more. What is the total dilution factor?",
+"a":"Each step puts 1 mL into 10 mL total, which is a 10-fold dilution. After 3 steps, the total dilution factor is 10 x 10 x 10 = 1,000.",
+"w":"In a serial dilution, you multiply the dilution factor of each step together.",
+"s":1,
+"r":0
+},
+{
+"id":"ccf91cc5d",
+"t":5,
+"q":"You plate 0.1 mL of a 1 in 1,000 diluted sample and count 50 colonies. How many CFU per mL were in the original sample?",
+"a":"Divide colonies by plated volume and multiply by the dilution factor: (50 / 0.1) x 1,000 = 500 x 1,000 = 500,000 CFU/mL.",
+"w":"Plating 0.1 mL samples only one-tenth of a millilitre, so you scale up by 10 and then by the dilution factor.",
+"s":1,
+"r":0
+},
+{
+"id":"ca9f78bf4",
+"t":5,
+"q":"A single bacterium divides every 20 minutes. How many bacteria are there after 2 hours?",
+"a":"2 hours is 120 minutes, which gives 120 / 20 = 6 divisions. Starting from 1 cell, the count is 2^6 = 64 bacteria.",
+"w":"Bacteria grow by binary fission, doubling the population each generation.",
+"s":1,
+"r":0
+},
+{
+"id":"c44073bef",
+"t":5,
+"q":"A culture starts with 100 bacteria that double every 30 minutes. How many bacteria are present after 2 hours?",
+"a":"2 hours is 120 minutes, which is 120 / 30 = 4 doubling periods. Final count = 100 x 2^4 = 100 x 16 = 1,600 bacteria.",
+"w":"Use N = N0 x 2^n, where N0 is the starting number and n is the number of generations.",
+"s":1,
+"r":0
+},
+{
+"id":"c037517f8",
+"t":5,
+"q":"You catch and mark 40 fish, then release them. Later you catch 50 fish and 10 are marked. Estimate the total fish population.",
+"a":"Multiply the two sample sizes and divide by the marked fish recaptured: (40 x 50) / 10 = 2,000 / 10 = 200 fish.",
+"w":"The mark-recapture method assumes the fraction of marked fish in the second catch matches the whole pond.",
+"s":1,
+"r":0
+},
+{
+"id":"c87aad9c2",
+"t":5,
+"q":"A potato strip weighs 50 g before soaking in salt water and 40 g after. What is the percentage decrease in mass?",
+"a":"Find the loss: 50 - 40 = 10 g. Divide by the starting mass and multiply by 100: (10 / 50) x 100 = 20%.",
+"w":"Percentage change is always calculated relative to the original starting value.",
+"s":1,
+"r":0
+},
+{
+"id":"c439025d8",
+"t":5,
+"q":"A double-stranded DNA sample has 20% adenine (A). What percentage of the bases is guanine (G)?",
+"a":"Adenine pairs with thymine, so T is also 20%, making A + T = 40%. The remaining 60% is split equally between C and G, so G = 60 / 2 = 30%.",
+"w":"By Chargaff's rule, A equals T and C equals G in double-stranded DNA, and all four sum to 100%.",
+"s":1,
+"r":0
+},
+{
+"id":"cc44d2c5f",
+"t":5,
+"q":"How many grams of glucose do you need to make 250 mL of a 4% (w/v) glucose solution?",
+"a":"A 4% (w/v) solution has 4 g per 100 mL. For 250 mL, calculate (4 / 100) x 250 = 10 g of glucose.",
+"w":"Weight per volume percentage means grams of solute dissolved in 100 mL of final solution.",
+"s":1,
+"r":0
+},
+{
+"id":"c0119036f",
+"t":5,
+"q":"Out of 80 seeds planted in a lab test, 68 germinate. What is the germination percentage?",
+"a":"Divide germinated seeds by total seeds and multiply by 100: (68 / 80) x 100 = 0.85 x 100 = 85%.",
+"w":"Simplifying 68 / 80 by dividing both by 4 gives 17 / 20, which easily scales by 5 to 85 / 100.",
+"s":1,
+"r":0
+},
+{
+"id":"ce0479fe2",
+"t":5,
+"q":"Two heterozygous pea plants (Tt x Tt) produce 400 seeds, where T (tall) is dominant. How many offspring are expected to be tall?",
+"a":"A Tt x Tt cross gives TT, Tt, Tt, and tt, so 3 out of 4 (75%) are tall. Multiply 400 by 3 / 4 = 300 tall plants.",
+"w":"A monohybrid cross between two heterozygotes gives a 3:1 dominant-to-recessive phenotype ratio.",
+"s":1,
+"r":0
+}
+]
+}

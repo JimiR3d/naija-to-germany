@@ -1,0 +1,418 @@
+{
+"label":"Biochemistry",
+"topics":[
+"Macromolecules and Proteins",
+"Enzymes and Catalysis",
+"DNA, RNA and Biotech",
+"Metabolism and Cell",
+"Buffers, pH and Membranes",
+"Biochemistry Calculations"
+],
+"cards":[
+{
+"id":"cd19f9c2e",
+"t":5,
+"q":"What are the four basic biochemistry calculations?",
+"a":"The four basic calculations are moles from mass (moles = mass / molar mass), molarity (M = moles / volume in litres), dilution (C1V1 = C2V2), and pH (pH = -log[H+]). Percentage yield and percent concentration are also commonly tested.",
+"w":"Almost every lab solution or reaction problem uses one of these four formulas.",
+"s":0,
+"r":1
+},
+{
+"id":"cfc31e05e",
+"t":2,
+"q":"What is DNA?",
+"a":"DNA (deoxyribonucleic acid) is a double-stranded helix made of nucleotides. Each nucleotide has a deoxyribose sugar, a phosphate group, and one of four nitrogenous bases: A, T, C, or G.",
+"w":"DNA is the physical molecule that holds the genetic blueprint of a cell.",
+"s":0,
+"r":1
+},
+{
+"id":"c305847b4",
+"t":2,
+"q":"What is the function of DNA in the body?",
+"a":"DNA stores genetic information and carries instructions for making proteins. It also passes inherited traits from parents to offspring when cells divide.",
+"w":"Proteins do most of the work in cells, and DNA is the recipe book for building them.",
+"s":0,
+"r":1
+},
+{
+"id":"c46ce5b32",
+"t":2,
+"q":"What is DNA replication?",
+"a":"DNA replication is the process where a cell makes an exact copy of its DNA before cell division. The two strands unwind, and DNA polymerase builds a new matching strand on each old strand.",
+"w":"It is semi-conservative, meaning each new DNA molecule has one old strand and one new strand.",
+"s":0,
+"r":1
+},
+{
+"id":"ca2fb3107",
+"t":2,
+"q":"What is the function of PCR in biotechnology?",
+"a":"PCR (polymerase chain reaction) makes millions of copies of a specific DNA segment from a very small sample in a short time. It uses repeated heating and cooling cycles with primers and a heat-stable DNA polymerase.",
+"w":"Having many copies makes DNA easy to test for disease diagnosis, forensics, and cloning.",
+"s":0,
+"r":1
+},
+{
+"id":"ccbec0228",
+"t":2,
+"q":"What are restriction enzymes?",
+"a":"Restriction enzymes are bacterial enzymes that cut DNA at specific short base sequences called recognition sites. They act like molecular scissors in genetic engineering.",
+"w":"Scientists use them to cut and join DNA pieces when making recombinant DNA.",
+"s":0,
+"r":1
+},
+{
+"id":"c30139b7e",
+"t":1,
+"q":"What is the function of an enzyme in a chemical reaction?",
+"a":"An enzyme is a biological catalyst that speeds up a chemical reaction by lowering its activation energy. It is not used up in the reaction and can act again.",
+"w":"Without enzymes, most reactions in the body would be too slow to support life.",
+"s":0,
+"r":1
+},
+{
+"id":"ce2b74b04",
+"t":3,
+"q":"What is the function of the mitochondria?",
+"a":"Mitochondria produce most of the cell's energy in the form of ATP through aerobic cellular respiration. They host the Krebs cycle and oxidative phosphorylation.",
+"w":"Active tissues like heart and muscle cells have many mitochondria because they need lots of ATP.",
+"s":0,
+"r":1
+},
+{
+"id":"c6bce03ec",
+"t":0,
+"q":"What are the four main macromolecules in living organisms?",
+"a":"The four macromolecules are carbohydrates, lipids, proteins, and nucleic acids. They provide energy, build cell structures, speed up reactions, and store genetic information.",
+"w":"Every living cell is built from these four classes of large carbon-based molecules.",
+"s":0,
+"r":1
+},
+{
+"id":"cb258a01f",
+"t":0,
+"q":"What is the primary structure of a protein?",
+"a":"The primary structure of a protein is the exact linear sequence of amino acids joined by peptide bonds. It is determined directly by the gene's DNA sequence.",
+"w":"Changing even one amino acid in the primary structure can alter how the protein folds and works.",
+"s":0,
+"r":1
+},
+{
+"id":"c5968967d",
+"t":0,
+"q":"What is the denaturation of a protein?",
+"a":"Denaturation is the loss of a protein's natural 3D shape caused by heat, extreme pH, or harsh chemicals. It breaks weak bonds like hydrogen bonds, so the protein loses its function while its peptide bonds stay intact.",
+"w":"A protein's shape controls its job, so unfolding it stops it from working, like cooking an egg white.",
+"s":0,
+"r":1
+},
+{
+"id":"ceaf610b9",
+"t":4,
+"q":"What is pH?",
+"a":"pH is a measure of how acidic or basic a solution is, based on its hydrogen ion concentration. It is defined as pH = -log10[H+].",
+"w":"A higher hydrogen ion concentration gives a lower pH and a stronger acid.",
+"s":0,
+"r":1
+},
+{
+"id":"c1cd7d439",
+"t":4,
+"q":"What is a pH scale and what does it do?",
+"a":"The pH scale runs from 0 to 14 and measures acidity or alkalinity. Values below 7 are acidic, 7 is neutral, and values above 7 are basic (alkaline).",
+"w":"Each step of 1 on the scale means a tenfold change in hydrogen ion concentration.",
+"s":0,
+"r":1
+},
+{
+"id":"c1a9d187c",
+"t":5,
+"q":"Calculate the molarity of a 0.5 L solution containing 2 moles of NaCl.",
+"a":"Molarity = moles / volume in litres = 2 / 0.5 = 4 M.",
+"w":"Dividing by 0.5 is the same as multiplying by 2, so 2 moles in half a litre is 4 moles per litre.",
+"s":1,
+"r":1
+},
+{
+"id":"c3c99e1ff",
+"t":5,
+"q":"You dissolve 80 g of NaOH (molar mass 40 g/mol) to make 2 L of solution. What is the molarity?",
+"a":"First find moles: 80 / 40 = 2 mol. Then divide by volume: 2 mol / 2 L = 1 M.",
+"w":"Always convert grams to moles using molar mass before calculating molarity.",
+"s":1,
+"r":1
+},
+{
+"id":"c83865cbe",
+"t":5,
+"q":"How many moles of glucose are in 2.5 L of a 0.4 M solution?",
+"a":"Moles = molarity x volume = 0.4 x 2.5 = 1 mol.",
+"w":"Rearranging M = n / V gives n = M x V, which tells you the total amount of solute.",
+"s":1,
+"r":1
+},
+{
+"id":"c974f2f1f",
+"t":0,
+"q":"What is a peptide bond?",
+"a":"A peptide bond is a covalent bond formed between the carboxyl group of one amino acid and the amino group of the next. A water molecule is released when it forms (condensation reaction).",
+"w":"Peptide bonds link amino acids into polypeptide chains that fold into proteins.",
+"s":0,
+"r":0
+},
+{
+"id":"c9c607253",
+"t":0,
+"q":"What are the four levels of protein structure?",
+"a":"Primary is the amino acid sequence, secondary is local folding like alpha helices and beta sheets, tertiary is the full 3D shape of one chain, and quaternary is two or more chains working together.",
+"w":"Each level builds on the one before it to give the protein its working shape.",
+"s":0,
+"r":0
+},
+{
+"id":"c25bc3b47",
+"t":0,
+"q":"How do starch, glycogen, and cellulose differ?",
+"a":"All three are polymers of glucose, but starch stores energy in plants, glycogen stores energy in animals, and cellulose gives strength to plant cell walls. Humans can digest starch and glycogen, but not cellulose.",
+"w":"A small difference in how glucose units link together changes whether our enzymes can break them down.",
+"s":0,
+"r":0
+},
+{
+"id":"c2f7aecf0",
+"t":0,
+"q":"What is the difference between saturated and unsaturated fatty acids?",
+"a":"Saturated fatty acids have only single bonds between carbon atoms and are usually solid at room temperature. Unsaturated fatty acids have one or more double bonds, creating kinks that keep them liquid.",
+"w":"Double bonds stop fatty acid chains from packing tightly together.",
+"s":0,
+"r":0
+},
+{
+"id":"cdb0c4402",
+"t":1,
+"q":"What is the active site of an enzyme?",
+"a":"The active site is the specific pocket or groove on an enzyme where the substrate binds and the reaction takes place. Its shape and chemical groups fit the substrate closely.",
+"w":"This tight fit explains why each enzyme usually works on only one specific substrate.",
+"s":0,
+"r":0
+},
+{
+"id":"c8ab98b13",
+"t":1,
+"q":"What is the difference between competitive and non-competitive inhibition?",
+"a":"A competitive inhibitor binds to the active site and blocks the substrate, which can be overcome by adding more substrate. A non-competitive inhibitor binds elsewhere on the enzyme, changing its shape so extra substrate cannot fix it.",
+"w":"Knowing where an inhibitor binds explains how many drugs slow down target enzymes.",
+"s":0,
+"r":0
+},
+{
+"id":"c985ddb9f",
+"t":1,
+"q":"How do temperature and pH affect enzyme activity?",
+"a":"Each enzyme has an optimum temperature and pH where it works fastest. Too much heat or extreme pH denatures the enzyme, while low temperature slows the reaction without destroying the enzyme.",
+"w":"Cold slows down molecular collisions, while high heat breaks the bonds holding the enzyme's shape.",
+"s":0,
+"r":0
+},
+{
+"id":"c3fb726e8",
+"t":1,
+"q":"What is the difference between a cofactor and a coenzyme?",
+"a":"A cofactor is any non-protein helper an enzyme needs to work, including metal ions like Mg2+ or Zn2+. A coenzyme is an organic cofactor, often made from a vitamin, such as NAD+ or FAD.",
+"w":"All coenzymes are cofactors, but inorganic metal ions are cofactors and not coenzymes.",
+"s":0,
+"r":0
+},
+{
+"id":"cbf506d1c",
+"t":2,
+"q":"What are the three main differences between DNA and RNA?",
+"a":"DNA is double-stranded, has deoxyribose sugar, and uses the base thymine (T). RNA is usually single-stranded, has ribose sugar, and uses uracil (U) instead of thymine.",
+"w":"DNA is built for stable long-term storage, while RNA is built for short-term work in protein making.",
+"s":0,
+"r":0
+},
+{
+"id":"c20809df0",
+"t":2,
+"q":"What are transcription and translation?",
+"a":"Transcription is copying a DNA gene into a messenger RNA (mRNA) strand. Translation is reading that mRNA at a ribosome to assemble amino acids into a protein.",
+"w":"Together they form the central dogma of molecular biology: DNA to RNA to protein.",
+"s":0,
+"r":0
+},
+{
+"id":"ce1dfb666",
+"t":2,
+"q":"What are the roles of mRNA, tRNA, and rRNA?",
+"a":"mRNA carries the genetic code from DNA to the ribosome, tRNA brings the matching amino acids, and rRNA forms part of the ribosome and helps join amino acids together.",
+"w":"All three types of RNA must cooperate to build a protein accurately.",
+"s":0,
+"r":0
+},
+{
+"id":"c7ea89239",
+"t":3,
+"q":"What is glycolysis and where does it occur?",
+"a":"Glycolysis is the breakdown of one 6-carbon glucose molecule into two 3-carbon pyruvate molecules. It happens in the cytoplasm, needs no oxygen, and gives a net gain of 2 ATP and 2 NADH.",
+"w":"Glycolysis is the first step of both aerobic and anaerobic respiration in almost all cells.",
+"s":0,
+"r":0
+},
+{
+"id":"c7656c28d",
+"t":3,
+"q":"What is the Krebs cycle and where does it occur?",
+"a":"The Krebs cycle (citric acid cycle) oxidizes acetyl-CoA into CO2 inside the mitochondrial matrix. It generates NADH and FADH2, which carry high-energy electrons to the electron transport chain, plus 1 ATP (or GTP) per turn.",
+"w":"Its main job is harvesting electrons for large-scale ATP production, not making much ATP directly.",
+"s":0,
+"r":0
+},
+{
+"id":"c281ad3fb",
+"t":3,
+"q":"Why is ATP called the energy currency of the cell?",
+"a":"ATP (adenosine triphosphate) stores usable chemical energy in its phosphate bonds. When cells break off the last phosphate to form ADP, energy is released to drive muscle contraction, transport, and biosynthesis.",
+"w":"Cells constantly recharge ADP back into ATP using energy from food.",
+"s":0,
+"r":0
+},
+{
+"id":"ce8ef71c8",
+"t":3,
+"q":"What is the difference between aerobic and anaerobic respiration?",
+"a":"Aerobic respiration uses oxygen, breaks glucose down completely to CO2 and water, and yields about 30 to 32 ATP per glucose. Anaerobic respiration uses no oxygen, yields only 2 ATP, and produces lactate or ethanol.",
+"w":"Oxygen lets mitochondria extract far more energy from each glucose molecule.",
+"s":0,
+"r":0
+},
+{
+"id":"cd1ffb09c",
+"t":3,
+"q":"Which vitamins are water-soluble and which are fat-soluble?",
+"a":"Vitamin C and the B-complex vitamins are water-soluble and are not stored in large amounts, so they are needed regularly. Vitamins A, D, E, and K are fat-soluble and are stored in body fat and the liver.",
+"w":"Water-soluble excess leaves in urine, while fat-soluble excess can build up in tissues.",
+"s":0,
+"r":0
+},
+{
+"id":"c21c5d131",
+"t":4,
+"q":"What is a buffer solution and why do cells need it?",
+"a":"A buffer is a solution of a weak acid and its conjugate base (or weak base and conjugate acid) that resists pH changes when small amounts of acid or base are added. Cells need buffers like bicarbonate to keep blood near pH 7.4 so enzymes keep working.",
+"w":"Even a small shift in blood pH can denature enzymes and disrupt metabolism.",
+"s":0,
+"r":0
+},
+{
+"id":"c88d644ce",
+"t":4,
+"q":"What is the fluid mosaic model of the cell membrane?",
+"a":"The fluid mosaic model describes the cell membrane as a flexible phospholipid bilayer with embedded proteins, cholesterol, and carbohydrates. Lipids and proteins can move sideways within the layer.",
+"w":"The hydrophobic fatty acid tails block polar molecules, making the membrane selectively permeable.",
+"s":0,
+"r":0
+},
+{
+"id":"cdb0ba745",
+"t":5,
+"q":"How many grams of glucose (molar mass 180 g/mol) are needed to make 0.5 L of a 2 M solution?",
+"a":"Moles needed = 2 M x 0.5 L = 1 mol. Mass = 1 mol x 180 g/mol = 180 g.",
+"w":"Multiply molarity by volume to get moles, then multiply by molar mass to get grams.",
+"s":1,
+"r":0
+},
+{
+"id":"c74faa65c",
+"t":5,
+"q":"What is the molarity of a 500 mL solution containing 0.25 moles of HCl?",
+"a":"Convert volume to litres: 500 mL = 0.5 L. Molarity = 0.25 / 0.5 = 0.5 M.",
+"w":"Molarity always uses litres, so divide millilitres by 1000 first.",
+"s":1,
+"r":0
+},
+{
+"id":"ce4f748a5",
+"t":5,
+"q":"How many mL of a 10 M stock solution do you need to make 200 mL of a 2 M solution?",
+"a":"Use C1V1 = C2V2: 10 x V1 = 2 x 200 = 400. Divide by 10 to get V1 = 40 mL.",
+"w":"The total moles of solute stay the same before and after dilution.",
+"s":1,
+"r":0
+},
+{
+"id":"c6264c911",
+"t":5,
+"q":"If you dilute 50 mL of a 4 M buffer to a final volume of 200 mL, what is the new concentration?",
+"a":"Use C1V1 = C2V2: 4 x 50 = C2 x 200, so 200 = 200 x C2. Thus C2 = 1 M.",
+"w":"Multiplying the volume by 4 divides the concentration by 4.",
+"s":1,
+"r":0
+},
+{
+"id":"c0e4764d9",
+"t":5,
+"q":"You have 100 mL of a 6 M solution and want to dilute it to 2 M. How much water must you add?",
+"a":"First find final volume: V2 = (6 x 100) / 2 = 300 mL. Water to add = 300 - 100 = 200 mL.",
+"w":"V2 is the total final volume, so subtract the starting volume to find the water added.",
+"s":1,
+"r":0
+},
+{
+"id":"c960daf6f",
+"t":5,
+"q":"What is the pH of a 0.001 M HCl solution?",
+"a":"HCl is a strong acid, so [H+] = 0.001 M = 10^-3 M. Therefore pH = -log10(10^-3) = 3.",
+"w":"For a strong acid with [H+] = 10^-n, the pH is simply n.",
+"s":1,
+"r":0
+},
+{
+"id":"c38b4ac01",
+"t":5,
+"q":"What is the pH of a 0.01 M NaOH solution at 25 C?",
+"a":"NaOH is a strong base, so [OH-] = 0.01 M = 10^-2 M, giving pOH = 2. Since pH + pOH = 14, pH = 14 - 2 = 12.",
+"w":"For strong bases, find pOH first and then subtract it from 14.",
+"s":1,
+"r":0
+},
+{
+"id":"c0738ab4d",
+"t":5,
+"q":"A buffer has a pKa of 5 and the conjugate base concentration is 10 times the acid concentration. What is its pH?",
+"a":"Use Henderson-Hasselbalch: pH = pKa + log10([base]/[acid]) = 5 + log10(10) = 5 + 1 = 6.",
+"w":"A 10-to-1 ratio of base to acid always adds 1 to the pKa.",
+"s":1,
+"r":0
+},
+{
+"id":"c1961c194",
+"t":5,
+"q":"A reaction has a theoretical yield of 50 g, and you collect 40 g of product. What is the percentage yield?",
+"a":"Percentage yield = (actual yield / theoretical yield) x 100 = (40 / 50) x 100 = 80%.",
+"w":"Percentage yield shows how efficient a reaction was compared to the ideal maximum.",
+"s":1,
+"r":0
+},
+{
+"id":"cf4223740",
+"t":5,
+"q":"A synthesis has a theoretical yield of 200 g and gives a 75% yield. What is the actual mass collected?",
+"a":"Actual yield = (75 / 100) x 200 = 150 g.",
+"w":"Multiply the theoretical yield by the percentage written as a fraction or decimal.",
+"s":1,
+"r":0
+},
+{
+"id":"c5d388faa",
+"t":5,
+"q":"How many grams of glucose are in 250 mL of a 4% (w/v) glucose solution?",
+"a":"A 4% (w/v) solution contains 4 g per 100 mL. In 250 mL, mass = (4 / 100) x 250 = 10 g.",
+"w":"Percent weight by volume (w/v) always means grams of solute per 100 mL of solution.",
+"s":1,
+"r":0
+}
+]
+}

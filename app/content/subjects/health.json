@@ -1,0 +1,417 @@
+{
+"label":"Nursing, public health and medical sciences",
+"topics":[
+"Biology and Anatomy",
+"Vital Signs and Clinical Care",
+"Diseases and Infection Control",
+"Public Health and Ethics",
+"Medical Math and Doses"
+],
+"cards":[
+{
+"id":"c89c8c193",
+"t":0,
+"q":"What is DNA?",
+"a":"DNA stands for deoxyribonucleic acid. It is a double-helix molecule inside cells that stores genetic instructions for building and running a living organism.",
+"w":"DNA is the chemical blueprint passed from parents to children.",
+"s":0,
+"r":1
+},
+{
+"id":"c459891c9",
+"t":0,
+"q":"What are the functions of DNA in the body?",
+"a":"DNA stores genetic information, guides the making of proteins, and passes traits from parent cells to new cells during cell division.",
+"w":"Every cell uses DNA instructions to grow, repair tissue, and do its specific job.",
+"s":0,
+"r":1
+},
+{
+"id":"c5907b3e3",
+"t":0,
+"q":"What is a gene?",
+"a":"A gene is a specific section of DNA that carries the code to make a particular protein or functional RNA molecule. Genes are the basic units of heredity.",
+"w":"Genes determine inherited traits such as blood group and eye color.",
+"s":0,
+"r":1
+},
+{
+"id":"c78634e63",
+"t":0,
+"q":"What is DNA replication?",
+"a":"DNA replication is the process by which a cell makes an exact copy of its DNA before dividing. The two strands unzip, and each strand serves as a template for a new matching strand.",
+"w":"Copying DNA ensures every new cell gets a complete set of genetic instructions.",
+"s":0,
+"r":1
+},
+{
+"id":"c01595950",
+"t":0,
+"q":"What is homeostasis in biological process?",
+"a":"Homeostasis is the body's ability to keep its internal environment stable despite changes outside. Examples include keeping body temperature near 37 degrees Celsius and blood sugar in a safe range.",
+"w":"Cells and enzymes work properly only within narrow physical and chemical limits.",
+"s":0,
+"r":1
+},
+{
+"id":"c65646cdd",
+"t":0,
+"q":"What are the four chambers of the human heart?",
+"a":"The heart has two upper chambers called the right and left atria, and two lower chambers called the right and left ventricles. Atria receive blood and ventricles pump it out.",
+"w":"Separating oxygen-poor blood on the right from oxygen-rich blood on the left keeps circulation efficient.",
+"s":0,
+"r":0
+},
+{
+"id":"cf10f011d",
+"t":0,
+"q":"What is the main function of red blood cells?",
+"a":"Red blood cells carry oxygen from the lungs to body tissues using a protein called hemoglobin. They also help carry some carbon dioxide back to the lungs.",
+"w":"Body cells need a steady supply of oxygen to produce energy.",
+"s":0,
+"r":0
+},
+{
+"id":"cb29966a2",
+"t":0,
+"q":"What is the main role of the kidneys?",
+"a":"The kidneys filter waste products and extra water from the blood to form urine. They also help control blood pressure and balance electrolytes like sodium and potassium.",
+"w":"Without kidney filtration, wastes like urea quickly build up in the blood.",
+"s":0,
+"r":0
+},
+{
+"id":"c3c8c5e2d",
+"t":0,
+"q":"Where does gas exchange happen in the lungs?",
+"a":"Gas exchange happens in tiny air sacs called alveoli. Oxygen moves from the alveoli into nearby capillaries, while carbon dioxide moves from the blood into the alveoli to be breathed out.",
+"w":"Alveoli have very thin walls and a large surface area so gases cross easily.",
+"s":0,
+"r":0
+},
+{
+"id":"c519ee0d5",
+"t":0,
+"q":"What is the difference between arteries and veins?",
+"a":"Arteries carry blood away from the heart under high pressure and have thick muscular walls. Veins carry blood back to the heart under lower pressure and have valves to stop backflow.",
+"w":"Vessel wall thickness and valves match the pressure and direction of blood flow.",
+"s":0,
+"r":0
+},
+{
+"id":"c7aee7c91",
+"t":1,
+"q":"What are the four main vital signs checked in a patient?",
+"a":"The four main vital signs are body temperature, pulse rate, respiratory rate, and blood pressure. Many clinics also check oxygen saturation alongside them.",
+"w":"Vital signs give a fast picture of how well the body's core organs are working.",
+"s":0,
+"r":0
+},
+{
+"id":"c3db29382",
+"t":1,
+"q":"What is the normal resting heart rate and respiratory rate for a healthy adult?",
+"a":"A normal adult resting heart rate is 60 to 100 beats per minute. A normal adult resting respiratory rate is 12 to 20 breaths per minute.",
+"w":"Rates outside these ranges can signal fever, infection, pain, or heart and lung stress.",
+"s":0,
+"r":0
+},
+{
+"id":"c48910f28",
+"t":1,
+"q":"What is normal adult blood pressure and what do the two numbers mean?",
+"a":"Normal adult blood pressure is around 120/80 mmHg. The top number (systolic) is the pressure when the heart contracts, and the bottom number (diastolic) is the pressure when the heart rests between beats.",
+"w":"Both numbers show how hard the heart works and how much resistance is in the blood vessels.",
+"s":0,
+"r":0
+},
+{
+"id":"cd7d4434d",
+"t":1,
+"q":"What is the difference between a generic drug name and a brand name?",
+"a":"A generic name is the standard name of the active chemical ingredient, such as paracetamol. A brand name is the commercial name chosen by a specific manufacturer.",
+"w":"Using generic names reduces prescribing errors because one active drug can have many brand names.",
+"s":0,
+"r":0
+},
+{
+"id":"c61d7db9d",
+"t":1,
+"q":"What does drug half-life mean in pharmacology?",
+"a":"Drug half-life is the time it takes for the amount of a drug in the body to drop by half. It helps determine how often a medicine should be given.",
+"w":"Drugs with a short half-life leave the body quickly and usually need more frequent doses.",
+"s":0,
+"r":0
+},
+{
+"id":"cba08eafe",
+"t":1,
+"q":"What are the five rights of safe medication administration?",
+"a":"The five rights are the right patient, right drug, right dose, right route, and right time. Checking all five before giving medicine prevents avoidable harm.",
+"w":"Most medication errors happen when one of these basic checks is skipped.",
+"s":0,
+"r":0
+},
+{
+"id":"c26a3148c",
+"t":1,
+"q":"What is the difference between enteral and parenteral drug routes?",
+"a":"Enteral routes give medicine through the digestive tract, such as oral tablets or syrups. Parenteral routes bypass the digestive tract through injections, such as intravenous or intramuscular shots.",
+"w":"Parenteral routes act faster and help when a patient cannot swallow or stomach acid would destroy the drug.",
+"s":0,
+"r":0
+},
+{
+"id":"c178c988c",
+"t":2,
+"q":"What causes malaria and how is it transmitted?",
+"a":"Malaria is caused by Plasmodium parasites, most severely Plasmodium falciparum. It is transmitted to humans through the bite of an infected female Anopheles mosquito.",
+"w":"Knowing the mosquito vector explains why treated bed nets and draining stagnant water cut malaria cases.",
+"s":0,
+"r":0
+},
+{
+"id":"cc245127a",
+"t":2,
+"q":"What is hypertension and why is it called a silent killer?",
+"a":"Hypertension is persistently high blood pressure, commonly defined as 140/90 mmHg or higher. It is called a silent killer because it often causes no symptoms while slowly damaging the heart, brain, and kidneys.",
+"w":"Regular blood pressure checks are needed to catch it before a stroke or heart attack occurs.",
+"s":0,
+"r":0
+},
+{
+"id":"c1e4b73d0",
+"t":2,
+"q":"What is the main difference between type 1 and type 2 diabetes?",
+"a":"In type 1 diabetes, the immune system destroys the pancreas cells that make insulin, leaving the body with little or no insulin. In type 2 diabetes, body cells resist insulin and the pancreas cannot keep up.",
+"w":"Both types raise blood glucose, but their causes and management differ.",
+"s":0,
+"r":0
+},
+{
+"id":"c3cc44411",
+"t":2,
+"q":"What is the single most effective way to prevent hospital-acquired infections?",
+"a":"Proper hand hygiene, using soap and water or alcohol-based hand rub before and after patient contact, is the most effective measure. It breaks the chain of infection between patients and staff.",
+"w":"Healthcare workers' hands are the most common way germs move between patients.",
+"s":0,
+"r":0
+},
+{
+"id":"c198dee50",
+"t":2,
+"q":"What is the difference between sterilization and disinfection?",
+"a":"Sterilization destroys all forms of microbial life, including bacterial spores, usually with steam heat or special chemicals. Disinfection kills most harmful germs on surfaces but does not remove all spores.",
+"w":"Surgical tools entering sterile tissue must be sterilized, while floors and beds only need disinfection.",
+"s":0,
+"r":0
+},
+{
+"id":"cc2c9c66c",
+"t":2,
+"q":"How does a vaccine protect a person against an infectious disease?",
+"a":"A vaccine introduces a weakened, killed, or harmless part of a germ so the immune system learns to make antibodies and memory cells. If the real germ enters later, the body fights it off quickly.",
+"w":"Vaccines build active immunity without causing the full disease.",
+"s":0,
+"r":0
+},
+{
+"id":"c8860b0c7",
+"t":2,
+"q":"What is antibiotic resistance and what drives it?",
+"a":"Antibiotic resistance happens when bacteria adapt so that antibiotics can no longer kill them. It is driven by overusing antibiotics, taking them for viral infections, or stopping a course too early.",
+"w":"Resistant infections are harder to treat and cause longer illness and higher death rates.",
+"s":0,
+"r":0
+},
+{
+"id":"c50e7873f",
+"t":3,
+"q":"What is epidemiology?",
+"a":"Epidemiology is the study of how diseases and health events are distributed in populations and what causes them. Public health teams use it to control outbreaks and plan prevention.",
+"w":"Epidemiology looks at groups and communities rather than a single patient.",
+"s":0,
+"r":0
+},
+{
+"id":"cf912a26f",
+"t":3,
+"q":"What is the difference between incidence and prevalence?",
+"a":"Incidence counts the number of new cases of a disease in a population over a set time period. Prevalence counts all existing cases, both new and old, in a population at a given time.",
+"w":"Incidence shows the risk of getting a disease, while prevalence shows the total burden on health services.",
+"s":0,
+"r":0
+},
+{
+"id":"cd779a540",
+"t":3,
+"q":"What is the difference between an endemic disease, an epidemic, and a pandemic?",
+"a":"An endemic disease is always present at a steady level in a region, like malaria in parts of West Africa. An epidemic is a sudden rise in cases above normal in an area, and a pandemic is an epidemic that spreads across countries or continents.",
+"w":"These terms guide the scale of the public health response.",
+"s":0,
+"r":0
+},
+{
+"id":"c944b7f25",
+"t":3,
+"q":"What are the three levels of disease prevention in public health?",
+"a":"Primary prevention stops disease before it starts, such as vaccination. Secondary prevention finds disease early through screening, and tertiary prevention limits disability after disease has started.",
+"w":"Stopping disease early is safer and less costly than treating advanced illness.",
+"s":0,
+"r":0
+},
+{
+"id":"ca33aae37",
+"t":3,
+"q":"What is herd immunity?",
+"a":"Herd immunity occurs when a large enough share of a population is immune to a contagious disease, making it hard for the germ to spread. This indirectly protects people who cannot be vaccinated, such as newborns.",
+"w":"High vaccination coverage protects both individuals and the wider community.",
+"s":0,
+"r":0
+},
+{
+"id":"cedd28618",
+"t":3,
+"q":"What is health promotion?",
+"a":"Health promotion is the process of enabling people to increase control over and improve their own health. It combines health education, healthy public policies, and supportive environments.",
+"w":"Good health depends on clean water, safe food, and daily habits, not just hospital care.",
+"s":0,
+"r":0
+},
+{
+"id":"c1978e7e9",
+"t":3,
+"q":"What are the four core principles of medical ethics?",
+"a":"The four principles are autonomy (respecting a patient's right to decide), beneficence (acting for the patient's good), non-maleficence (doing no harm), and justice (treating patients fairly).",
+"w":"These four rules guide fair decisions when clinical choices are difficult.",
+"s":0,
+"r":0
+},
+{
+"id":"c77793ebc",
+"t":4,
+"q":"A patient is prescribed 750 mg of a medicine. Each tablet contains 250 mg. How many tablets should be given?",
+"a":"Divide the prescribed dose by the strength per tablet: 750 / 250 = 3 tablets.",
+"w":"Tablet count equals required dose divided by available strength per tablet.",
+"s":1,
+"r":0
+},
+{
+"id":"c11ee8056",
+"t":4,
+"q":"A syrup has a strength of 100 mg per 5 mL. A child needs a 200 mg dose. How many mL should be given?",
+"a":"Divide the needed dose by the strength and multiply by the volume: (200 / 100) * 5 = 2 * 5 = 10 mL.",
+"w":"When the required dose doubles from 100 mg to 200 mg, the liquid volume also doubles.",
+"s":1,
+"r":0
+},
+{
+"id":"c2d9147d7",
+"t":4,
+"q":"A drug dose is 10 mg per kg of body weight per day. What is the daily dose for a child weighing 15 kg?",
+"a":"Multiply the dose per kg by the child's weight: 10 * 15 = 150 mg per day.",
+"w":"Children's doses are based on body weight to avoid underdosing or toxicity.",
+"s":1,
+"r":0
+},
+{
+"id":"c10ea7650",
+"t":4,
+"q":"A patient's total daily dose is 600 mg, given in 3 equal doses over 24 hours. How many mg are in each single dose?",
+"a":"Divide the total daily dose by the number of doses: 600 / 3 = 200 mg per dose.",
+"w":"Splitting a daily dose keeps the medicine level steady in the blood.",
+"s":1,
+"r":0
+},
+{
+"id":"c398afebf",
+"t":4,
+"q":"A patient takes 2 tablets twice a day for 5 days. How many tablets are needed for the full course?",
+"a":"First find tablets per day: 2 * 2 = 4 tablets. Then multiply by 5 days: 4 * 5 = 20 tablets.",
+"w":"Counting the full course ensures enough medicine is dispensed to finish treatment.",
+"s":1,
+"r":0
+},
+{
+"id":"c71ac7d43",
+"t":4,
+"q":"A patient must receive 1000 mL of normal saline over 8 hours. What is the infusion rate in mL per hour?",
+"a":"Divide total volume by total hours: 1000 / 8 = 125 mL per hour.",
+"w":"Hourly flow rate equals total fluid volume divided by infusion time in hours.",
+"s":1,
+"r":0
+},
+{
+"id":"cdf88ec25",
+"t":4,
+"q":"A drip delivers 120 mL over 60 minutes using a tubing set with a drop factor of 20 drops per mL. How many drops per minute is that?",
+"a":"Multiply volume by drop factor, then divide by minutes: (120 * 20) / 60 = 2400 / 60 = 40 drops per minute.",
+"w":"Converting mL to drops lets a nurse count and set the drip rate by hand without a pump.",
+"s":1,
+"r":0
+},
+{
+"id":"c3108a9dd",
+"t":4,
+"q":"An adult weighs 54 kg and is 1.5 m tall. What is their BMI (Body Mass Index)?",
+"a":"BMI is weight in kg divided by height in meters squared: 1.5 * 1.5 = 2.25, then 54 / 2.25 = 24 kg/m^2.",
+"w":"BMI combines weight and height to screen for underweight, healthy weight, or obesity.",
+"s":1,
+"r":0
+},
+{
+"id":"ca7834340",
+"t":4,
+"q":"In a town of 500 people, 25 people currently have hypertension. What is the prevalence as a percentage?",
+"a":"Divide existing cases by total population and multiply by 100: (25 / 500) * 100 = 0.05 * 100 = 5%.",
+"w":"Percentages make it easy to compare disease levels across towns of different sizes.",
+"s":1,
+"r":0
+},
+{
+"id":"cfcc491d0",
+"t":4,
+"q":"In a community of 2000 people, 30 new malaria cases occur in one month. What is the incidence rate per 1000 people?",
+"a":"Divide new cases by the population and multiply by 1000: (30 / 2000) * 1000 = 15 cases per 1000 people.",
+"w":"Rates per 1000 people turn small fractions into clear whole numbers for public health reports.",
+"s":1,
+"r":0
+},
+{
+"id":"c4944f44e",
+"t":4,
+"q":"During an outbreak, 200 people catch a disease and 10 of them die from it. What is the case fatality rate in percent?",
+"a":"Divide deaths by total cases and multiply by 100: (10 / 200) * 100 = 5%.",
+"w":"Case fatality rate shows how deadly an infection is among people who catch it.",
+"s":1,
+"r":0
+},
+{
+"id":"cb33c5bb1",
+"t":4,
+"q":"A clinic aims to vaccinate 400 children and reaches 340 of them. What is the vaccination coverage percentage?",
+"a":"Divide vaccinated children by the target group and multiply by 100: (340 / 400) * 100 = 85%.",
+"w":"Coverage percentage shows how close a community is to herd immunity.",
+"s":1,
+"r":0
+},
+{
+"id":"ccef32a18",
+"t":4,
+"q":"A patient receives 1.5 grams of an antibiotic. How many milligrams (mg) is this?",
+"a":"Since 1 gram equals 1000 mg, multiply by 1000: 1.5 * 1000 = 1500 mg.",
+"w":"Metric unit conversions prevent tenfold or thousandfold dosing mistakes.",
+"s":1,
+"r":0
+},
+{
+"id":"cb4031628",
+"t":4,
+"q":"A ward had 40 infections last month and 30 infections this month. What is the percentage reduction in infections?",
+"a":"Find the drop: 40 - 30 = 10. Divide by the starting number and multiply by 100: (10 / 40) * 100 = 25%.",
+"w":"Percentage change measures whether an infection control effort is working.",
+"s":1,
+"r":0
+}
+]
+}

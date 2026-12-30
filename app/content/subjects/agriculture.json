@@ -1,0 +1,418 @@
+{
+"label":"Agriculture and food science",
+"topics":[
+"Crops and Soil",
+"Pests and Irrigation",
+"Livestock and Breeding",
+"Food Science",
+"Farm Management",
+"Farm Calculations"
+],
+"cards":[
+{
+"id":"c6bfcd0cf",
+"t":0,
+"q":"What is crop rotation?",
+"a":"Crop rotation is the practice of growing different crops in a planned sequence on the same piece of land across seasons. For example, a farmer grows maize one season and cowpea the next.",
+"w":"Rotating crops breaks pest cycles and helps legumes put nitrogen back into the soil.",
+"s":0,
+"r":1
+},
+{
+"id":"c3a603f7c",
+"t":4,
+"q":"Differentiate between commercial farming and subsistence farming.",
+"a":"Subsistence farming grows food mainly to feed the farmer and their family, using small plots and simple tools. Commercial farming grows crops or livestock on a large scale for sale and profit, often using machines and hired labour.",
+"w":"The main difference is the goal: household survival versus market profit.",
+"s":0,
+"r":1
+},
+{
+"id":"c819d8be5",
+"t":0,
+"q":"What is organic farming?",
+"a":"Organic farming is a system of producing crops and livestock without synthetic fertilizers, chemical pesticides, or artificial growth hormones. It relies on compost, animal manure, crop rotation, and biological pest control.",
+"w":"It protects soil life and water quality while producing chemical-free food.",
+"s":0,
+"r":1
+},
+{
+"id":"c0b3928de",
+"t":1,
+"q":"What are the types of pests and how do you control them?",
+"a":"Major farm pests include insects (like stem borers), weeds, rodents, birds, nematodes, and plant diseases caused by fungi, bacteria, or viruses. They are controlled using cultural practices (crop rotation, weeding), physical methods (traps), biological enemies, and chemical pesticides.",
+"w":"Identifying the pest type first lets a farmer pick the safest and cheapest control method.",
+"s":0,
+"r":1
+},
+{
+"id":"c04aa4f18",
+"t":1,
+"q":"What is integrated pest management (IPM)?",
+"a":"Integrated pest management is a strategy that combines cultural, biological, mechanical, and chemical methods to keep pest numbers below damaging levels. Chemicals are used only as a last resort.",
+"w":"IPM lowers farm costs and stops pests from building resistance to pesticides.",
+"s":0,
+"r":1
+},
+{
+"id":"c2acb0607",
+"t":1,
+"q":"What is irrigation?",
+"a":"Irrigation is the artificial application of controlled amounts of water to land to help crops grow. It is used when rainfall is too low or unreliable.",
+"w":"Crops need steady water to take up nutrients and form grain or fruit.",
+"s":0,
+"r":1
+},
+{
+"id":"cadabe600",
+"t":1,
+"q":"What is the importance of irrigation?",
+"a":"Irrigation allows farmers to grow crops during the dry season and protects farms from drought. It also increases yields, improves crop quality, and lets farmers harvest more than once a year.",
+"w":"Reliable water turns seasonal farming into year-round income.",
+"s":0,
+"r":1
+},
+{
+"id":"cd2d30e4b",
+"t":2,
+"q":"What is the importance of breeding in agriculture?",
+"a":"Breeding selects and crosses the best plants or animals to produce offspring with better traits. It improves yield, disease resistance, drought tolerance, and product quality such as milk or meat.",
+"w":"Better genetics give higher output from the same land, water, and feed.",
+"s":0,
+"r":1
+},
+{
+"id":"c2ec9fbaf",
+"t":0,
+"q":"What is the difference between inorganic and organic fertilizer?",
+"a":"Organic fertilizer comes from natural sources like compost and animal manure, releasing nutrients slowly and improving soil structure. Inorganic fertilizer is factory-made (like NPK or urea), supplying exact nutrients quickly but adding no organic matter.",
+"w":"Organic feeds the soil over time, while inorganic feeds the plant fast.",
+"s":0,
+"r":1
+},
+{
+"id":"cf48d3208",
+"t":0,
+"q":"What is the function of nitrogen in the soil?",
+"a":"Nitrogen is a key plant nutrient needed to make chlorophyll, proteins, and amino acids. It drives strong green leaf and stem growth, and a shortage causes older leaves to turn yellow.",
+"w":"Without enough nitrogen, plants stay stunted and cannot make enough food by photosynthesis.",
+"s":0,
+"r":1
+},
+{
+"id":"cd75c86ff",
+"t":3,
+"q":"What is fermentation?",
+"a":"Fermentation is a process where microorganisms like yeast or bacteria break down sugars into acids, alcohol, or gases without oxygen. Common examples include making garri, ogi, yoghurt, and bread.",
+"w":"Fermentation preserves food, improves flavour, and can make nutrients easier to digest.",
+"s":0,
+"r":1
+},
+{
+"id":"c8c58e217",
+"t":5,
+"q":"Out of 200 maize seeds planted in a test, 170 sprout. What is the percentage germination rate?",
+"a":"Germination rate = (170 / 200) x 100 = 85%. So 85% of the seeds are viable.",
+"w":"Testing germination before planting stops farmers from wasting land on dead seed.",
+"s":1,
+"r":1
+},
+{
+"id":"c8da598d9",
+"t":5,
+"q":"A farmer plants cassava at a spacing of 1 m by 1 m on 1 hectare (10,000 m2). How many plants fit on the farm?",
+"a":"Area per plant = 1 x 1 = 1 m2. Plant population = 10,000 / 1 = 10,000 plants.",
+"w":"Knowing plant population helps you buy the right amount of stems or seeds.",
+"s":1,
+"r":1
+},
+{
+"id":"cab5e3ce3",
+"t":5,
+"q":"If the recommended seed rate for maize is 25 kg per hectare, how much seed is needed for a 4 hectare farm?",
+"a":"Total seed needed = 25 kg x 4 = 100 kg.",
+"w":"Buying the exact seed rate avoids both bare patches and overcrowded crops.",
+"s":1,
+"r":1
+},
+{
+"id":"cc312ac95",
+"t":5,
+"q":"A rectangular farm measures 200 m long by 150 m wide. What is its area in hectares?",
+"a":"Area = 200 x 150 = 30,000 m2. Since 1 hectare is 10,000 m2, area = 30,000 / 10,000 = 3 hectares.",
+"w":"Almost every farm input recommendation (seed, fertilizer, yield) is given per hectare.",
+"s":1,
+"r":1
+},
+{
+"id":"c37110b3c",
+"t":5,
+"q":"A dairy farm has 20 cows. Each cow produces 8 litres of milk in the morning and 7 litres in the evening. What is the total daily milk production?",
+"a":"Each cow gives 8 + 7 = 15 litres per day. Total daily milk = 20 x 15 = 300 litres.",
+"w":"Tracking daily milk output helps farmers plan cooling, transport, and daily sales.",
+"s":1,
+"r":1
+},
+{
+"id":"c668a0e87",
+"t":5,
+"q":"Crops are planted at 50 cm by 50 cm (0.5 m by 0.5 m) on 1 hectare (10,000 m2). What is the plant population?",
+"a":"Area per plant = 0.5 x 0.5 = 0.25 m2. Plant population = 10,000 / 0.25 = 40,000 plants.",
+"w":"Always convert spacing from centimetres to metres before dividing 10,000 m2.",
+"s":1,
+"r":0
+},
+{
+"id":"c12f2f75d",
+"t":5,
+"q":"A farmer harvests 7,500 kg of rice from a 2.5 hectare plot. What is the yield in tonnes per hectare?",
+"a":"Convert to tonnes: 7,500 / 1,000 = 7.5 tonnes. Yield per hectare = 7.5 / 2.5 = 3 tonnes per hectare.",
+"w":"Yield per hectare lets you compare farm performance fairly across different plot sizes.",
+"s":1,
+"r":0
+},
+{
+"id":"c31f1bef8",
+"t":5,
+"q":"A broiler chicken eats 4 kg of feed to gain 2 kg of body weight. What is its feed conversion ratio (FCR)?",
+"a":"FCR = feed eaten / weight gained = 4 / 2 = 2. A lower FCR means more efficient growth.",
+"w":"Feed is the biggest cost in livestock, so FCR directly shows farm efficiency.",
+"s":1,
+"r":0
+},
+{
+"id":"c2f4ced00",
+"t":5,
+"q":"A poultry farmer has 100 hens, and each hen eats 0.12 kg (120 g) of feed per day. How many kg of feed are needed for 10 days?",
+"a":"Daily feed = 100 x 0.12 = 12 kg. For 10 days = 12 x 10 = 120 kg.",
+"w":"Budgeting feed ahead of time prevents sudden shortages that drop egg production.",
+"s":1,
+"r":0
+},
+{
+"id":"c0f4afff6",
+"t":5,
+"q":"A crop needs 20 kg of pure live seed per hectare, and the seed lot has 80% germination. How many kg of seed must be sown per hectare?",
+"a":"Adjusted seed rate = 20 / 0.80 = 25 kg per hectare.",
+"w":"When germination is below 100%, you must sow extra seed to reach the target plant stand.",
+"s":1,
+"r":0
+},
+{
+"id":"cde1671a4",
+"t":5,
+"q":"A 3 hectare farm needs 200 kg of NPK fertilizer per hectare. If one bag weighs 50 kg, how many bags are needed?",
+"a":"Total fertilizer = 3 x 200 = 600 kg. Number of bags = 600 / 50 = 12 bags.",
+"w":"Fertilizer is sold by the bag, so converting kg to bags is essential for farm budgeting.",
+"s":1,
+"r":0
+},
+{
+"id":"c33cf250d",
+"t":5,
+"q":"A 200 g sample of fresh maize weighs 160 g after oven drying. What is its percentage moisture content?",
+"a":"Water lost = 200 - 160 = 40 g. Moisture content = (40 / 200) x 100 = 20%.",
+"w":"Grains stored above 12% to 14% moisture quickly grow mould and spoil.",
+"s":1,
+"r":0
+},
+{
+"id":"c3fc1eaa1",
+"t":5,
+"q":"A farmer sells 50 bags of yam at 10,000 naira each and spends 350,000 naira on inputs and labour. What is the net profit?",
+"a":"Total revenue = 50 x 10,000 = 500,000 naira. Net profit = 500,000 - 350,000 = 150,000 naira.",
+"w":"Revenue alone does not show success; you must subtract all costs to know real profit.",
+"s":1,
+"r":0
+},
+{
+"id":"cd9f4111e",
+"t":5,
+"q":"A farmer stocks 500 day-old chicks and 25 die during brooding. What is the percentage mortality rate?",
+"a":"Mortality rate = (25 / 500) x 100 = 5%.",
+"w":"Tracking mortality early alerts a farmer to disease, poor heat, or bad feed.",
+"s":1,
+"r":0
+},
+{
+"id":"cc85df22c",
+"t":0,
+"q":"What is soil pH and why does it matter?",
+"a":"Soil pH measures how acidic or alkaline the soil is on a scale from 0 to 14, with 7 as neutral. Most crops grow best between pH 6.0 and 7.0 because soil nutrients are most available in that range.",
+"w":"Even fertile soil gives poor yields if extreme pH locks nutrients away from plant roots.",
+"s":0,
+"r":0
+},
+{
+"id":"cfddf872d",
+"t":0,
+"q":"What are the three main soil texture types?",
+"a":"The three main types are sandy, silty, and clayey soils, based on particle size. Sandy soil drains fast but holds few nutrients, clay holds water and nutrients tightly, and loam (a balanced mix) is best for most crops.",
+"w":"Soil texture tells a farmer how often to irrigate and fertilize.",
+"s":0,
+"r":0
+},
+{
+"id":"cadf33fa5",
+"t":0,
+"q":"What are the functions of phosphorus and potassium in plants?",
+"a":"Phosphorus supports strong root growth, flowering, and seed formation. Potassium regulates water balance, strengthens stems, and improves disease resistance and fruit quality.",
+"w":"Together with nitrogen, they form the N-P-K trio printed on standard fertilizer bags.",
+"s":0,
+"r":0
+},
+{
+"id":"cd0d78048",
+"t":0,
+"q":"What is soil erosion and how can farmers prevent it?",
+"a":"Soil erosion is the washing or blowing away of fertile topsoil by water or wind. Farmers prevent it using cover crops, mulching, contour ploughing, terracing, and planting windbreaks.",
+"w":"Topsoil takes centuries to form and holds most of the nutrients crops need.",
+"s":0,
+"r":0
+},
+{
+"id":"cc78b2914",
+"t":0,
+"q":"What is photosynthesis?",
+"a":"Photosynthesis is the process by which green plants use sunlight, water, and carbon dioxide to make glucose (food) and release oxygen. It happens in the chloroplasts of leaves, where chlorophyll absorbs light.",
+"w":"Every crop yield starts with leaves capturing sunlight energy.",
+"s":0,
+"r":0
+},
+{
+"id":"c18dd6999",
+"t":0,
+"q":"What is intercropping (mixed cropping)?",
+"a":"Intercropping is growing two or more different crops on the same field at the same time, such as maize with cowpea. It makes better use of sunlight, water, and nutrients.",
+"w":"If one crop fails from pests or drought, the second crop still gives the farmer a harvest.",
+"s":0,
+"r":0
+},
+{
+"id":"c1e0d59e0",
+"t":1,
+"q":"What are the three main methods of irrigation?",
+"a":"The three main methods are surface irrigation (water flows over the soil in channels), sprinkler irrigation (water sprays like rain), and drip irrigation (water drips slowly near plant roots). Drip irrigation saves the most water.",
+"w":"Choosing the right method depends on water supply, slope, crop type, and budget.",
+"s":0,
+"r":0
+},
+{
+"id":"ca6b285f2",
+"t":1,
+"q":"What is a weed and why is it harmful to crops?",
+"a":"A weed is any unwanted plant growing where it is not wanted, such as speargrass in a maize field. Weeds compete with crops for water, nutrients, light, and space, and can harbour pests.",
+"w":"Early weeding in the first few weeks after planting protects most of the final yield.",
+"s":0,
+"r":0
+},
+{
+"id":"c62a530dd",
+"t":1,
+"q":"What is biological pest control?",
+"a":"Biological pest control uses natural enemies like predators, parasites, or disease microbes to reduce pest populations. For example, releasing ladybirds to eat aphids.",
+"w":"It lowers chemical residue on food and protects beneficial insects like bees.",
+"s":0,
+"r":0
+},
+{
+"id":"c9f3726b4",
+"t":2,
+"q":"What is the difference between ruminant and non-ruminant animals?",
+"a":"Ruminants (like cattle, sheep, and goats) have a four-chambered stomach and chew cud, so they can digest tough grass. Non-ruminants (like pigs and poultry) have a simple single stomach and need more concentrated feeds like grains.",
+"w":"Stomach type decides what feed is cheapest and healthiest for each animal.",
+"s":0,
+"r":0
+},
+{
+"id":"cfe70122c",
+"t":2,
+"q":"What is artificial insemination (AI) in livestock?",
+"a":"Artificial insemination is the process of collecting semen from a superior male and placing it into a female's reproductive tract using instruments. It improves herd genetics without keeping many breeding bulls.",
+"w":"AI spreads top genetics safely while reducing the risk of sexually transmitted diseases.",
+"s":0,
+"r":0
+},
+{
+"id":"c0bd60f34",
+"t":2,
+"q":"What is colostrum and why is it important for newborn animals?",
+"a":"Colostrum is the thick, yellow first milk produced by a mother right after giving birth. It is rich in antibodies, energy, and vitamins that protect the newborn against early infections.",
+"w":"Newborns are born with weak immunity, so missing colostrum sharply raises death rates.",
+"s":0,
+"r":0
+},
+{
+"id":"c19051e00",
+"t":2,
+"q":"What is biosecurity on a livestock farm?",
+"a":"Biosecurity is the set of rules and habits used to stop diseases from entering or spreading on a farm. Examples include footbaths at gates, limiting visitors, isolating sick animals, and regular cleaning.",
+"w":"Preventing a disease outbreak is far cheaper than treating or losing an entire herd.",
+"s":0,
+"r":0
+},
+{
+"id":"cbd6b812f",
+"t":3,
+"q":"What is pasteurization?",
+"a":"Pasteurization is the mild heat treatment of liquid foods like milk or juice to kill harmful bacteria without spoiling taste or nutrition. The product is then cooled quickly and sealed.",
+"w":"It makes milk safe to drink and extends its shelf life in the fridge.",
+"s":0,
+"r":0
+},
+{
+"id":"c172a4e64",
+"t":3,
+"q":"What are common methods of food preservation?",
+"a":"Common methods include drying, refrigeration, freezing, salting, smoking, canning, fermentation, and pasteurization. All of them slow down or stop the growth of spoilage microbes and enzymes.",
+"w":"Good preservation reduces post-harvest losses and keeps food safe between harvests.",
+"s":0,
+"r":0
+},
+{
+"id":"cea2a946a",
+"t":3,
+"q":"What is HACCP in food safety?",
+"a":"HACCP stands for Hazard Analysis and Critical Control Points. It is a prevention system that finds where biological, chemical, or physical hazards can enter food and sets strict checks at those steps.",
+"w":"Preventing hazards during processing is much safer than testing finished food at the end.",
+"s":0,
+"r":0
+},
+{
+"id":"cc6d6a199",
+"t":3,
+"q":"What are macronutrients and micronutrients in human nutrition?",
+"a":"Macronutrients are nutrients needed in large amounts for energy and body building: carbohydrates, proteins, and fats. Micronutrients are vitamins and minerals needed in small amounts to keep body functions healthy.",
+"w":"A balanced diet needs both enough calories from macros and enough micros to prevent deficiency diseases.",
+"s":0,
+"r":0
+},
+{
+"id":"c86b0f073",
+"t":3,
+"q":"What causes food spoilage?",
+"a":"Food spoilage is caused mainly by microorganisms (bacteria, yeasts, and moulds), natural enzymes inside the food, pests, and chemical reactions like oxidation. Warm temperatures and high moisture speed it up.",
+"w":"Knowing the cause tells you whether drying, cooling, or airtight packaging will stop it.",
+"s":0,
+"r":0
+},
+{
+"id":"cea7162e1",
+"t":4,
+"q":"What is the difference between fixed costs and variable costs on a farm?",
+"a":"Fixed costs stay the same no matter how much you produce, such as land rent, machinery depreciation, and permanent staff salaries. Variable costs rise and fall with output, such as seeds, fertilizer, feed, and harvest labour.",
+"w":"Separating the two helps a farmer know the minimum output needed to break even.",
+"s":0,
+"r":0
+},
+{
+"id":"cc3edf0e7",
+"t":4,
+"q":"What is an agricultural value chain?",
+"a":"An agricultural value chain is the full set of steps that takes a product from farm inputs to the final consumer. It includes input supply, farming, harvesting, storage, processing, transport, and retail.",
+"w":"Adding value through storage or processing usually earns more money than selling raw harvest at the farm gate.",
+"s":0,
+"r":0
+}
+]
+}

@@ -1,0 +1,418 @@
+{
+"label":"English, literature and linguistics",
+"topics":[
+"Literature Basics",
+"Literary Devices & Authors",
+"Phonetics & Morphology",
+"Syntax, Semantics & Grammar",
+"Sociolinguistics & Pragmatics",
+"Everyday Arithmetic"
+],
+"cards":[
+{
+"id":"cd4ef468f",
+"t":0,
+"q":"What is literature and why is it important to culture?",
+"a":"Literature is written or spoken creative work such as novels, poems, and plays. It is important to culture because it preserves history, passes down values, and helps people understand different ways of life.",
+"w":"Literature acts as a mirror and memory for a society.",
+"s":0,
+"r":1
+},
+{
+"id":"c5ebc91b6",
+"t":0,
+"q":"Who is a protagonist?",
+"a":"A protagonist is the main character in a story, play, or novel. The central plot revolves around their goals, choices, and struggles.",
+"w":"Knowing the protagonist helps you identify the core conflict of any work.",
+"s":0,
+"r":1
+},
+{
+"id":"c359257dc",
+"t":1,
+"q":"List 5 popular authors and one literary work by each.",
+"a":"1. Chinua Achebe: Things Fall Apart. 2. Wole Soyinka: Death and the King's Horseman. 3. William Shakespeare: Macbeth. 4. Jane Austen: Pride and Prejudice. 5. Chimamanda Ngozi Adichie: Half of a Yellow Sun.",
+"w":"Mixing Nigerian and classic world authors shows broad literary knowledge.",
+"s":0,
+"r":1
+},
+{
+"id":"c04d58600",
+"t":0,
+"q":"Name one literary genre and describe its main elements.",
+"a":"Drama is a literary genre written to be performed on stage by actors. Its main elements are dialogue, characters, plot, setting, and stage directions.",
+"w":"Drama relies on spoken lines and action rather than a narrator telling the story.",
+"s":0,
+"r":1
+},
+{
+"id":"c4cca5b13",
+"t":2,
+"q":"What is a morpheme?",
+"a":"A morpheme is the smallest unit of meaning in a language. For example, the word 'unhappy' has two morphemes: 'un-' (not) and 'happy'.",
+"w":"Words are built by combining morphemes, just as sentences are built from words.",
+"s":0,
+"r":1
+},
+{
+"id":"c71a4024e",
+"t":3,
+"q":"What is the difference between a noun and a verb? Give examples.",
+"a":"A noun names a person, place, thing, or idea, such as 'teacher', 'Lagos', or 'freedom'. A verb shows an action or state of being, such as 'write', 'run', or 'is'.",
+"w":"Nouns name who or what is involved, while verbs tell what happens.",
+"s":0,
+"r":1
+},
+{
+"id":"ce5248e60",
+"t":0,
+"q":"What is the difference between prose and poetry?",
+"a":"Prose is ordinary writing arranged in sentences and paragraphs, such as novels and essays. Poetry is arranged in lines and stanzas and often uses rhythm, rhyme, and concentrated imagery.",
+"w":"Prose follows natural speech structure, while poetry uses form and sound for artistic effect.",
+"s":0,
+"r":1
+},
+{
+"id":"c5990d605",
+"t":2,
+"q":"What is phonetics?",
+"a":"Phonetics is the branch of linguistics that studies the physical production, transmission, and hearing of human speech sounds. It focuses on how the mouth, tongue, and vocal cords make sounds.",
+"w":"Phonetics looks at real speech sounds rather than spelling or grammar rules.",
+"s":0,
+"r":1
+},
+{
+"id":"c8b015701",
+"t":4,
+"q":"What is sociolinguistics?",
+"a":"Sociolinguistics is the study of how language relates to society. It examines how factors like region, social class, age, gender, and culture shape the way people speak.",
+"w":"Language changes depending on who is speaking and who they are speaking to.",
+"s":0,
+"r":1
+},
+{
+"id":"c59327787",
+"t":3,
+"q":"What are syntax and semantics?",
+"a":"Syntax is the set of rules that governs how words combine to form grammatical sentences. Semantics is the study of the literal meaning of words, phrases, and sentences.",
+"w":"A sentence can have correct syntax without making sense in semantics.",
+"s":0,
+"r":1
+},
+{
+"id":"c97e05e76",
+"t":2,
+"q":"What is the difference between phonetics and phonology?",
+"a":"Phonetics studies the physical speech sounds humans produce and hear. Phonology studies how those sounds are organized and function as patterns in a specific language.",
+"w":"Phonetics is physical and universal, while phonology is rule-based and language-specific.",
+"s":0,
+"r":0
+},
+{
+"id":"cffb03d55",
+"t":2,
+"q":"What is a phoneme? Give an example.",
+"a":"A phoneme is the smallest sound unit in a language that can change the meaning of a word. For example, /p/ and /b/ are different phonemes because 'pat' and 'bat' have different meanings.",
+"w":"Swapping one phoneme for another creates a new word.",
+"s":0,
+"r":0
+},
+{
+"id":"c76156f34",
+"t":2,
+"q":"What is the difference between voiced and voiceless sounds?",
+"a":"Voiced sounds are made when the vocal cords vibrate, such as /b/, /d/, and /z/. Voiceless sounds are made without vocal cord vibration, such as /p/, /t/, and /s/.",
+"w":"You can feel the difference by placing your fingers on your throat while speaking.",
+"s":0,
+"r":0
+},
+{
+"id":"c25483291",
+"t":2,
+"q":"What is the difference between a free morpheme and a bound morpheme?",
+"a":"A free morpheme can stand alone as a complete word, such as 'book' or 'kind'. A bound morpheme cannot stand alone and must attach to another word, such as '-s', 'un-', or '-ness'.",
+"w":"Free morphemes carry core meaning, while bound morphemes modify or extend it.",
+"s":0,
+"r":0
+},
+{
+"id":"c22d8ba4d",
+"t":2,
+"q":"What are prefixes and suffixes? Give examples.",
+"a":"A prefix is a bound morpheme added to the start of a root word, like 're-' in 'rewrite'. A suffix is added to the end of a root word, like '-er' in 'teacher'.",
+"w":"Prefixes usually change meaning, while suffixes often change a word's part of speech.",
+"s":0,
+"r":0
+},
+{
+"id":"cbacf0ffb",
+"t":3,
+"q":"What is the difference between a phrase and a clause?",
+"a":"A phrase is a group of related words without a subject and a finite verb, such as 'in the morning'. A clause contains both a subject and a verb, such as 'she arrived early'.",
+"w":"Every complete sentence needs at least one independent clause.",
+"s":0,
+"r":0
+},
+{
+"id":"c95411ebd",
+"t":3,
+"q":"What is the difference between active voice and passive voice?",
+"a":"In active voice, the subject performs the action, as in 'The student wrote the essay.' In passive voice, the subject receives the action, as in 'The essay was written by the student.'",
+"w":"Active voice is direct and clear, while passive voice shifts focus to the action or object.",
+"s":0,
+"r":0
+},
+{
+"id":"c6faee217",
+"t":3,
+"q":"What is the difference between denotation and connotation?",
+"a":"Denotation is the literal, dictionary meaning of a word. Connotation is the emotional or cultural association a word carries, such as 'home' suggesting warmth and safety.",
+"w":"Writers choose words for their connotations to shape mood and tone.",
+"s":0,
+"r":0
+},
+{
+"id":"ccc285ec3",
+"t":3,
+"q":"What are synonyms and antonyms? Give examples.",
+"a":"Synonyms are words with the same or very similar meanings, such as 'begin' and 'start'. Antonyms are words with opposite meanings, such as 'hot' and 'cold'.",
+"w":"Synonyms and antonyms show how words relate to each other in meaning.",
+"s":0,
+"r":0
+},
+{
+"id":"c5fc1a826",
+"t":0,
+"q":"What are the three main genres of literature?",
+"a":"The three main genres of literature are prose, poetry, and drama. Prose tells stories in ordinary paragraphs, poetry uses verse and rhythm, and drama is written for performance.",
+"w":"Almost every literary work fits into one of these three broad categories.",
+"s":0,
+"r":0
+},
+{
+"id":"cf3091e28",
+"t":0,
+"q":"What is the difference between a protagonist and an antagonist?",
+"a":"The protagonist is the main character the story follows. The antagonist is the character or force that opposes the protagonist and creates conflict.",
+"w":"The clash between protagonist and antagonist drives the plot forward.",
+"s":0,
+"r":0
+},
+{
+"id":"c78c27831",
+"t":0,
+"q":"What is plot, and what are its main stages?",
+"a":"Plot is the sequence of connected events in a story. Its five main stages are exposition, rising action, climax, falling action, and resolution.",
+"w":"Plot is not just what happens, but how one event causes the next.",
+"s":0,
+"r":0
+},
+{
+"id":"c464e692e",
+"t":1,
+"q":"What is the difference between a simile and a metaphor?",
+"a":"A simile compares two different things using 'like' or 'as', such as 'brave as a lion'. A metaphor makes a direct comparison without those words, such as 'he is a lion in battle'.",
+"w":"Both create vivid imagery, but a metaphor states the comparison directly.",
+"s":0,
+"r":0
+},
+{
+"id":"c2822b251",
+"t":1,
+"q":"What is personification? Give an example.",
+"a":"Personification is a literary device that gives human qualities or actions to non-human things. An example is 'The wind whispered through the trees.'",
+"w":"Personification makes descriptions more lively and relatable.",
+"s":0,
+"r":0
+},
+{
+"id":"c51b22cd5",
+"t":1,
+"q":"What is irony in literature?",
+"a":"Irony is a contrast between what is expected and what actually happens, or between what is said and what is meant. For example, a fire station burning down is situational irony.",
+"w":"Writers use irony to create humor, suspense, or sharp social criticism.",
+"s":0,
+"r":0
+},
+{
+"id":"c60a9ffa0",
+"t":1,
+"q":"Name three major Nigerian authors and one work by each.",
+"a":"1. Chinua Achebe: Arrow of God. 2. Wole Soyinka: The Lion and the Jewel. 3. Chimamanda Ngozi Adichie: Purple Hibiscus.",
+"w":"These three writers are central to modern Nigerian and African literary studies.",
+"s":0,
+"r":0
+},
+{
+"id":"cf79a449c",
+"t":1,
+"q":"What is the main theme of Chinua Achebe's Things Fall Apart?",
+"a":"The main theme is the clash between traditional Igbo culture and British colonialism. It shows how outside control disrupts community life, religion, and personal identity.",
+"w":"Achebe wrote the novel to present African society with complexity and dignity.",
+"s":0,
+"r":0
+},
+{
+"id":"c50301730",
+"t":4,
+"q":"What is the difference between a dialect and an accent?",
+"a":"An accent refers only to differences in pronunciation. A dialect includes pronunciation as well as its own vocabulary and grammar rules.",
+"w":"Everyone speaks with an accent, while a dialect is a fuller regional or social variety.",
+"s":0,
+"r":0
+},
+{
+"id":"c6cebc692",
+"t":4,
+"q":"What is code-switching?",
+"a":"Code-switching is the practice of alternating between two or more languages or varieties within a single conversation. For example, a speaker in Lagos may mix English and Yoruba or Nigerian Pidgin in one sentence.",
+"w":"Multilingual speakers code-switch to express identity, clarify meaning, or fit the setting.",
+"s":0,
+"r":0
+},
+{
+"id":"ccedac78a",
+"t":4,
+"q":"What is a lingua franca? Give an example.",
+"a":"A lingua franca is a common language used for communication between people who do not share the same native language. English and Nigerian Pidgin both serve as lingua francas in Nigeria.",
+"w":"A lingua franca makes trade, education, and daily life possible across language groups.",
+"s":0,
+"r":0
+},
+{
+"id":"cf7d13679",
+"t":4,
+"q":"What is pragmatics in linguistics?",
+"a":"Pragmatics is the study of how context affects the meaning of language in real communication. For example, saying 'It is cold in here' can be a polite request to close the window.",
+"w":"While semantics studies literal meaning, pragmatics studies intended meaning in context.",
+"s":0,
+"r":0
+},
+{
+"id":"cf439550e",
+"t":5,
+"q":"A novel costs 4,000 naira and has a 25% discount. What is the new price?",
+"a":"25% of 4,000 is 1,000 naira. Subtract 1,000 from 4,000 to get 3,000 naira.",
+"w":"25% is the same as one quarter, so divide by 4 and subtract.",
+"s":1,
+"r":0
+},
+{
+"id":"c73a88bee",
+"t":5,
+"q":"A student scores 60, 70, 80, and 90 in four tests. What is the average score?",
+"a":"Add the scores: 60 + 70 + 80 + 90 = 300. Divide 300 by 4 to get 75.",
+"w":"The average is the total sum divided by the number of items.",
+"s":1,
+"r":0
+},
+{
+"id":"c76378b53",
+"t":5,
+"q":"A student reads 15 pages every day for 12 days. How many pages do they read in total?",
+"a":"Multiply 15 by 10 to get 150, and 15 by 2 to get 30. Add 150 + 30 to get 180 pages.",
+"w":"Splitting 12 into 10 + 2 makes mental multiplication fast and safe.",
+"s":1,
+"r":0
+},
+{
+"id":"cd7f71699",
+"t":5,
+"q":"A book has 240 pages. If you read 30 pages a day, how many days will it take to finish?",
+"a":"Divide 240 by 30. Drop one zero from each number to get 24 divided by 3, which is 8 days.",
+"w":"Canceling matching zeros simplifies division in your head.",
+"s":1,
+"r":0
+},
+{
+"id":"c956c7903",
+"t":5,
+"q":"A class has 40 students, and 3/5 of them study literature. How many students study literature?",
+"a":"Divide 40 by 5 to get 8 students per fifth. Multiply 8 by 3 to get 24 students.",
+"w":"To find a fraction of a number, divide by the bottom number and multiply by the top.",
+"s":1,
+"r":0
+},
+{
+"id":"c1056eaf7",
+"t":5,
+"q":"An essay has 6 paragraphs, and each paragraph has 85 words. How many words is the essay?",
+"a":"Multiply 6 by 80 to get 480, and 6 by 5 to get 30. Add 480 + 30 to get 510 words.",
+"w":"Breaking 85 into 80 + 5 avoids carrying errors on paper.",
+"s":1,
+"r":0
+},
+{
+"id":"cea79128d",
+"t":5,
+"q":"Library membership grew from 200 to 250 students. What is the percentage increase?",
+"a":"The increase is 250 - 200 = 50. Divide 50 by the original 200 to get 0.25, then multiply by 100 to get 25%.",
+"w":"Percentage increase always divides the change by the starting value.",
+"s":1,
+"r":0
+},
+{
+"id":"c00ab4810",
+"t":5,
+"q":"In a class, the ratio of boys to girls is 2 to 3. If there are 10 boys, how many girls are there?",
+"a":"Divide 10 by 2 to find that 1 part equals 5 students. Multiply 3 by 5 to get 15 girls.",
+"w":"Find the value of one ratio part first, then scale up.",
+"s":1,
+"r":0
+},
+{
+"id":"cd91dc890",
+"t":5,
+"q":"You buy 4 notebooks at 350 naira each and pay with 2,000 naira. How much change do you get?",
+"a":"4 times 350 is 1,400 naira. Subtract 1,400 from 2,000 to get 600 naira in change.",
+"w":"Calculate the total cost first before subtracting from the amount paid.",
+"s":1,
+"r":0
+},
+{
+"id":"c5d494b54",
+"t":5,
+"q":"A lecture starts at 9:15 AM and ends at 11:00 AM. How many minutes long is the lecture?",
+"a":"From 9:15 to 10:15 is 60 minutes, and from 10:15 to 11:00 is 45 minutes. Add 60 + 45 to get 105 minutes.",
+"w":"Counting full hours first and then remaining minutes prevents time errors.",
+"s":1,
+"r":0
+},
+{
+"id":"ca3b8ec24",
+"t":5,
+"q":"A bus travels 180 km in 3 hours. What is its average speed in km per hour?",
+"a":"Speed equals distance divided by time. Divide 180 by 3 to get 60 km per hour.",
+"w":"Remember the basic formula: speed = distance / time.",
+"s":1,
+"r":0
+},
+{
+"id":"c9cadd467",
+"t":5,
+"q":"You borrow 10,000 naira at 5% simple interest per year for 2 years. How much interest do you pay?",
+"a":"5% of 10,000 is 500 naira for one year. Multiply 500 by 2 years to get 1,000 naira.",
+"w":"Simple interest is Principal x Rate x Time.",
+"s":1,
+"r":0
+},
+{
+"id":"c1bb575ff",
+"t":5,
+"q":"In a test of 50 questions, a candidate answers 42 correctly. What percentage did they score?",
+"a":"Divide 42 by 50 and multiply by 100. Since 100 divided by 50 is 2, multiply 42 by 2 to get 84%.",
+"w":"When a test is out of 50, simply double the score to get the percentage.",
+"s":1,
+"r":0
+},
+{
+"id":"cc42f04a5",
+"t":5,
+"q":"Five friends share a meal bill of 12,500 naira equally. How much does each person pay?",
+"a":"Divide 12,500 by 5. Split it into 10,000 / 5 = 2,000 and 2,500 / 5 = 500, so each person pays 2,500 naira.",
+"w":"Splitting large numbers into round parts makes division easy without a calculator.",
+"s":1,
+"r":0
+}
+]
+}

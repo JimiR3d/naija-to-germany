@@ -1,0 +1,418 @@
+{
+"label":"Education",
+"topics":[
+"Learning Theories",
+"Curriculum & Lesson Planning",
+"Assessment & Testing",
+"Classroom Management",
+"Psychology & Inclusion",
+"Marks & Percentages"
+],
+"cards":[
+{
+"id":"cd5e2698f",
+"t":1,
+"q":"What is a lesson plan?",
+"a":"A lesson plan is a teacher's written guide for a single class. It lists the learning objectives, teaching steps, materials, and how to check if students understood.",
+"w":"Good planning keeps the class focused and ensures time is used well.",
+"s":0,
+"r":1
+},
+{
+"id":"ce88e2c6b",
+"t":0,
+"q":"What is constructivism in education theory?",
+"a":"Constructivism is the idea that learners build new knowledge actively rather than just receiving facts. Students connect new ideas to what they already know through experience and reflection.",
+"w":"It shifts the teacher's role from a lecturer to a guide who supports active discovery.",
+"s":0,
+"r":1
+},
+{
+"id":"c1b96b5cb",
+"t":2,
+"q":"What is formative and summative assessment?",
+"a":"Formative assessment happens during learning, like quizzes or class questions, to give feedback and improve teaching. Summative assessment happens at the end of a unit or term, like a final exam, to grade achievement.",
+"w":"Formative checks help students grow along the way, while summative checks measure the final result.",
+"s":0,
+"r":1
+},
+{
+"id":"c38c49ad4",
+"t":4,
+"q":"What is inclusive education?",
+"a":"Inclusive education means teaching all learners together in the same regular classrooms regardless of ability, background, or disability. Schools adapt their teaching methods and environments so every child can participate and succeed.",
+"w":"It ensures equal access to learning instead of separating students with special needs.",
+"s":0,
+"r":1
+},
+{
+"id":"c12cee31e",
+"t":0,
+"q":"What is behaviorism in learning?",
+"a":"Behaviorism views learning as a change in observable behavior caused by the environment. Teachers shape behavior through practice, rewards, and consequences.",
+"w":"It explains why clear routines, praise, and drills help build habits.",
+"s":0,
+"r":0
+},
+{
+"id":"c8f5bf32a",
+"t":0,
+"q":"What is cognitivism in education?",
+"a":"Cognitivism focuses on how the mind receives, organizes, stores, and retrieves information. It treats learners as active processors of knowledge rather than passive responders.",
+"w":"It guides teachers to use summaries, outlines, and chunking to help memory.",
+"s":0,
+"r":0
+},
+{
+"id":"cda21889c",
+"t":0,
+"q":"What is Vygotsky's Zone of Proximal Development (ZPD)?",
+"a":"The ZPD is the gap between what a learner can do alone and what they can do with help from a teacher or peer. Instruction works best when it targets skills inside this zone.",
+"w":"It shows why tasks should be challenging enough to stretch a student but not impossible.",
+"s":0,
+"r":0
+},
+{
+"id":"ceb33962c",
+"t":0,
+"q":"What is scaffolding in teaching?",
+"a":"Scaffolding is temporary support a teacher gives a student while learning a new skill, such as hints, models, or step-by-step guides. The teacher slowly removes this help as the student becomes independent.",
+"w":"It builds confidence and prevents learners from feeling overwhelmed by hard tasks.",
+"s":0,
+"r":0
+},
+{
+"id":"cdfc31b2a",
+"t":0,
+"q":"What are Piaget's four stages of cognitive development?",
+"a":"They are sensorimotor (birth to 2), preoperational (2 to 7), concrete operational (7 to 11), and formal operational (12 and up). Each stage reflects a new way children think and reason.",
+"w":"Knowing these stages helps teachers match lessons to a child's age and thinking level.",
+"s":0,
+"r":0
+},
+{
+"id":"c75574cd9",
+"t":0,
+"q":"What is Bloom's Taxonomy?",
+"a":"Bloom's Taxonomy ranks thinking skills from basic to advanced: remember, understand, apply, analyze, evaluate, and create. Teachers use it to write learning objectives and exam questions.",
+"w":"It ensures lessons push students beyond simple memorization toward deeper thinking.",
+"s":0,
+"r":0
+},
+{
+"id":"ce725ea53",
+"t":1,
+"q":"What is a curriculum?",
+"a":"A curriculum is the full set of subjects, learning goals, content, and experiences a school provides to students. It guides what teachers teach and what learners are expected to master.",
+"w":"It gives the whole school program structure and clear direction.",
+"s":0,
+"r":0
+},
+{
+"id":"cb58868df",
+"t":1,
+"q":"What is the difference between a curriculum and a syllabus?",
+"a":"A curriculum is the broad plan for an entire educational program or school. A syllabus is a narrower outline of topics, readings, and assessments for one specific subject or course.",
+"w":"The curriculum sets the big picture, while the syllabus maps out one class.",
+"s":0,
+"r":0
+},
+{
+"id":"cb3879c24",
+"t":1,
+"q":"What is the hidden curriculum?",
+"a":"The hidden curriculum refers to the unwritten values, norms, and attitudes students pick up at school. Examples include punctuality, respect for authority, and teamwork.",
+"w":"Students learn from school culture and teacher behavior even when it is not written in a textbook.",
+"s":0,
+"r":0
+},
+{
+"id":"c676e40f3",
+"t":1,
+"q":"What is a SMART learning objective?",
+"a":"A SMART objective is Specific, Measurable, Achievable, Relevant, and Time-bound. For example: by the end of the lesson, students will solve five fraction problems correctly.",
+"w":"Clear objectives make it easy to know whether students actually learned the lesson.",
+"s":0,
+"r":0
+},
+{
+"id":"c38b1a487",
+"t":1,
+"q":"What is a scheme of work?",
+"a":"A scheme of work breaks a syllabus into weekly or termly teaching units. It shows the order of topics, time allowed, and resources needed across a term.",
+"w":"It bridges the gap between the broad syllabus and daily lesson plans.",
+"s":0,
+"r":0
+},
+{
+"id":"cb2777cba",
+"t":1,
+"q":"What is student-centered teaching?",
+"a":"Student-centered teaching puts learners at the core of the class through group work, discussion, and problem solving. The teacher acts as a facilitator rather than talking the entire time.",
+"w":"Active participation helps students understand and remember material better than passive listening.",
+"s":0,
+"r":0
+},
+{
+"id":"cc3731257",
+"t":2,
+"q":"What is diagnostic assessment?",
+"a":"Diagnostic assessment is a check done before teaching a new topic to see what students already know and where they struggle. Examples include pre-tests and entry quizzes.",
+"w":"It helps teachers start at the right level instead of guessing.",
+"s":0,
+"r":0
+},
+{
+"id":"cc1421605",
+"t":2,
+"q":"What is validity in a test?",
+"a":"Validity means a test actually measures what it is supposed to measure. For example, a math test with overly hard English words has low validity because it tests reading instead of math.",
+"w":"A valid test gives fair and meaningful evidence of what a student learned.",
+"s":0,
+"r":0
+},
+{
+"id":"c539a25c2",
+"t":2,
+"q":"What is reliability in a test?",
+"a":"Reliability means a test produces consistent results if given again under similar conditions. Clear instructions and standard marking guides improve reliability.",
+"w":"Scores should reflect student skill, not luck or inconsistent grading.",
+"s":0,
+"r":0
+},
+{
+"id":"c85ca01f9",
+"t":2,
+"q":"What is a rubric?",
+"a":"A rubric is a scoring guide that lists the criteria for an assignment and describes different levels of quality. Teachers use it to grade essays, projects, and presentations fairly.",
+"w":"It tells students what is expected before they start and reduces bias in grading.",
+"s":0,
+"r":0
+},
+{
+"id":"ca76da451",
+"t":2,
+"q":"What is the difference between norm-referenced and criterion-referenced testing?",
+"a":"Norm-referenced tests compare a student's score to other students, like ranking a class. Criterion-referenced tests measure whether a student met a fixed learning standard, like scoring 70 percent to pass.",
+"w":"Criterion tests show what a student can do, while norm tests show where they stand against peers.",
+"s":0,
+"r":0
+},
+{
+"id":"cb4e9a81a",
+"t":3,
+"q":"What is classroom management?",
+"a":"Classroom management is the set of rules, routines, and actions a teacher uses to keep the class orderly, safe, and focused on learning. It prevents disruptions before they start.",
+"w":"Students cannot learn well in a noisy or disorganized environment.",
+"s":0,
+"r":0
+},
+{
+"id":"c4c5e8cb9",
+"t":3,
+"q":"What is positive reinforcement in the classroom?",
+"a":"Positive reinforcement means giving a reward, such as praise or extra points, right after a desired behavior to make it happen more often. For example, thanking a student for raising their hand.",
+"w":"Rewarding good behavior usually builds better habits than punishment alone.",
+"s":0,
+"r":0
+},
+{
+"id":"c03330764",
+"t":3,
+"q":"What is differentiated instruction?",
+"a":"Differentiated instruction means adjusting content, teaching methods, or tasks to match students' different readiness levels and learning needs. All students work toward the same core goal in ways that fit them.",
+"w":"One teaching approach rarely works equally well for every child in a mixed-ability class.",
+"s":0,
+"r":0
+},
+{
+"id":"c220f7930",
+"t":3,
+"q":"What is collaborative learning?",
+"a":"Collaborative learning is a teaching method where students work in small groups to solve a problem, complete a task, or discuss an idea. Each member contributes to the shared goal.",
+"w":"Working with peers builds communication skills and deepens understanding.",
+"s":0,
+"r":0
+},
+{
+"id":"c80ac22d3",
+"t":3,
+"q":"How should a teacher handle minor classroom disruption?",
+"a":"Use calm, low-key steps first, such as eye contact, moving closer to the student, or a quiet reminder of the rule. Avoid shouting or embarrassing the student in front of the class.",
+"w":"Quiet redirection keeps the lesson moving and preserves respect.",
+"s":0,
+"r":0
+},
+{
+"id":"c990b73ae",
+"t":4,
+"q":"What is the difference between intrinsic and extrinsic motivation?",
+"a":"Intrinsic motivation comes from inside the learner, such as curiosity or enjoyment of a subject. Extrinsic motivation comes from outside rewards or pressure, like grades, prizes, or avoiding punishment.",
+"w":"Intrinsic motivation usually leads to deeper, longer-lasting learning.",
+"s":0,
+"r":0
+},
+{
+"id":"c506a6e7b",
+"t":4,
+"q":"What is an Individualized Education Program (IEP)?",
+"a":"An IEP is a written plan created for a student with a disability or special educational need. It sets personal learning goals, classroom accommodations, and support services.",
+"w":"It ensures teachers, parents, and specialists follow one clear plan for the child.",
+"s":0,
+"r":0
+},
+{
+"id":"ca678f606",
+"t":4,
+"q":"What is Universal Design for Learning (UDL)?",
+"a":"UDL is a framework for designing lessons that work for all learners from the start. It offers multiple ways to present information, engage students, and let them show what they know.",
+"w":"Building flexibility into lessons reduces barriers before students struggle.",
+"s":0,
+"r":0
+},
+{
+"id":"c4ba88b2f",
+"t":4,
+"q":"What is Maslow's hierarchy of needs in education?",
+"a":"Maslow's theory states that basic needs like food, safety, and belonging must be met before higher needs like self-esteem and learning. A hungry or anxious child struggles to focus in class.",
+"w":"It reminds teachers that student wellbeing directly affects academic performance.",
+"s":0,
+"r":0
+},
+{
+"id":"c5c7da5e2",
+"t":4,
+"q":"What is metacognition?",
+"a":"Metacognition is thinking about one's own thinking and learning process. It includes planning how to study, checking understanding while reading, and fixing mistakes.",
+"w":"Students who monitor their own learning become independent and effective learners.",
+"s":0,
+"r":0
+},
+{
+"id":"cd12efcd9",
+"t":5,
+"q":"A student scores 60, 70, and 80 on three tests. What is the mean score?",
+"a":"Add the scores: 60 + 70 + 80 = 210. Divide by 3 tests: 210 / 3 = 70.",
+"w":"The mean is the total of all scores divided by the number of scores.",
+"s":1,
+"r":0
+},
+{
+"id":"c6a01d98c",
+"t":5,
+"q":"A pupil scores 18 out of 25 on a quiz. What is the percentage score?",
+"a":"Divide 18 by 25 and multiply by 100. Since 100 / 25 = 4, compute 18 x 4 = 72%.",
+"w":"Multiplying the fraction by 100 scales any test score to a standard out-of-100 mark.",
+"s":1,
+"r":0
+},
+{
+"id":"c088bbc5d",
+"t":5,
+"q":"A student gets 30 out of 40 marks on a science test. What is their percentage?",
+"a":"Simplify 30 / 40 to 3 / 4. Then multiply by 100: (3 / 4) x 100 = 75%.",
+"w":"Simplifying the fraction first makes mental percentage math much faster.",
+"s":1,
+"r":0
+},
+{
+"id":"c59a64453",
+"t":5,
+"q":"In a class of 50 students, 42 pass the exam. What is the pass rate in percent?",
+"a":"Divide 42 by 50 and multiply by 100. Since 100 / 50 = 2, compute 42 x 2 = 84%.",
+"w":"Pass rate compares the number of passing students to the whole class.",
+"s":1,
+"r":0
+},
+{
+"id":"cf288fdf2",
+"t":5,
+"q":"A class has 40 students and 15% are absent today. How many students are absent?",
+"a":"10% of 40 is 4, and 5% of 40 is 2. Add them: 4 + 2 = 6 students.",
+"w":"Breaking a percentage into 10% and 5% makes mental calculation easy.",
+"s":1,
+"r":0
+},
+{
+"id":"c094002da",
+"t":5,
+"q":"Continuous assessment is 40% of the final mark and the exam is 60%. A student scores 75 in continuous assessment and 80 in the exam. What is the final mark?",
+"a":"Find 40% of 75 = 30, and 60% of 80 = 48. Add them: 30 + 48 = 78.",
+"w":"Weighted averages multiply each component score by its share of the final grade.",
+"s":1,
+"r":0
+},
+{
+"id":"c5efffa34",
+"t":5,
+"q":"Coursework counts for 30% and the final exam counts for 70%. A student scores 80 in coursework and 60 in the exam. What is the total mark?",
+"a":"Find 30% of 80 = 24, and 70% of 60 = 42. Add them: 24 + 42 = 66.",
+"w":"Many university courses combine 30% continuous assessment with a 70% exam.",
+"s":1,
+"r":0
+},
+{
+"id":"c66dad07d",
+"t":5,
+"q":"Five students score 50, 65, 70, 75, and 90 on a test. What is the class average?",
+"a":"Add the scores: 50 + 65 + 70 + 75 + 90 = 350. Divide by 5: 350 / 5 = 70.",
+"w":"Grouping pairs like 65 + 75 = 140 speeds up addition on paper.",
+"s":1,
+"r":0
+},
+{
+"id":"c30932376",
+"t":5,
+"q":"A student has scores of 60 and 70 on two tests. What score is needed on the third test to get an average of 70?",
+"a":"An average of 70 across 3 tests requires 70 x 3 = 210 total marks. Subtract the first two scores: 210 - (60 + 70) = 210 - 130 = 80.",
+"w":"Multiply the target average by the total number of tests to find the needed sum.",
+"s":1,
+"r":0
+},
+{
+"id":"ca7941907",
+"t":5,
+"q":"Seven students score 45, 80, 60, 75, 50, 90, and 65. What is the median score?",
+"a":"Sort the scores from lowest to highest: 45, 50, 60, 65, 75, 80, 90. The middle (4th) value is 65.",
+"w":"The median is the middle score and is not pulled up or down by extreme marks.",
+"s":1,
+"r":0
+},
+{
+"id":"cc1fe24e1",
+"t":5,
+"q":"A student's mark rises from 50 to 65. What is the percentage increase?",
+"a":"Find the increase: 65 - 50 = 15. Divide by the original mark and multiply by 100: (15 / 50) x 100 = 30%.",
+"w":"Percentage change is always divided by the starting value, not the new value.",
+"s":1,
+"r":0
+},
+{
+"id":"c4c5a24ba",
+"t":5,
+"q":"A school has 360 students and 12 teachers. What is the average number of students per teacher?",
+"a":"Divide the total students by the number of teachers: 360 / 12 = 30 students per teacher.",
+"w":"Student-to-teacher ratio measures class load and helps schools plan staffing.",
+"s":1,
+"r":0
+},
+{
+"id":"c2111769c",
+"t":5,
+"q":"A term has 60 school days and a pupil attends 54 days. What is the pupil's attendance percentage?",
+"a":"Simplify 54 / 60 by dividing both by 6 to get 9 / 10. Multiply by 100: (9 / 10) x 100 = 90%.",
+"w":"Attendance rate is days attended divided by total school days times 100.",
+"s":1,
+"r":0
+},
+{
+"id":"c29786876",
+"t":5,
+"q":"In a class test, the highest mark is 92 and the lowest mark is 38. What is the range?",
+"a":"Subtract the lowest mark from the highest mark: 92 - 38 = 54.",
+"w":"The range shows how spread out the students' marks are from top to bottom.",
+"s":1,
+"r":0
+}
+]
+}

@@ -1,0 +1,417 @@
+{
+"label":"Mathematics and statistics",
+"topics":[
+"Arithmetic & Percentages",
+"Algebra & Functions",
+"Geometry & Trigonometry",
+"Calculus",
+"Matrices, Sets & Statistics"
+],
+"cards":[
+{
+"id":"c74dca426",
+"t":0,
+"q":"Calculate 800 - 233 without a calculator.",
+"a":"Subtract 200 from 800 to get 600, then subtract 30 to get 570, and subtract 3 to get 567.",
+"w":"Breaking a number into hundreds, tens, and ones makes mental subtraction fast and less error-prone.",
+"s":1,
+"r":1
+},
+{
+"id":"c132a2bdd",
+"t":0,
+"q":"What does BODMAS mean in mathematics?",
+"a":"BODMAS is the order of operations: Brackets, Orders (powers and roots), Division, Multiplication, Addition, and Subtraction. Work left to right for division and multiplication, and left to right for addition and subtraction.",
+"w":"Following a fixed order ensures everyone gets the same answer from the same expression.",
+"s":0,
+"r":1
+},
+{
+"id":"cceaef292",
+"t":0,
+"q":"What is 8% of 250?",
+"a":"Write 8% as 8/100 and multiply by 250. That gives (8 * 250) / 100 = 2000 / 100 = 20.",
+"w":"Percent means per hundred, so you multiply by the rate and divide by 100.",
+"s":1,
+"r":1
+},
+{
+"id":"c5961130a",
+"t":0,
+"q":"An apple costs $50 and you get a 10% discount. How much do you pay?",
+"a":"Find 10% of $50, which is $5. Subtract $5 from $50 to get the final price of $45.",
+"w":"A 10% discount means you pay 90% of the original price.",
+"s":1,
+"r":1
+},
+{
+"id":"cc404ea7e",
+"t":0,
+"q":"If rainfall drops from 1000 mm to 800 mm, what is the percentage reduction?",
+"a":"The reduction is 1000 - 800 = 200. Divide by the original value 1000 and multiply by 100: (200 / 1000) * 100 = 20%.",
+"w":"Percentage change is always measured against the original starting value, not the new value.",
+"s":1,
+"r":1
+},
+{
+"id":"ca806acb8",
+"t":0,
+"q":"If x rises from 20 to 25, what is the percentage increase?",
+"a":"The increase is 25 - 20 = 5. Divide by the original value 20 and multiply by 100: (5 / 20) * 100 = 25%.",
+"w":"Dividing the change by the starting value shows the growth as a fraction of where you began.",
+"s":1,
+"r":1
+},
+{
+"id":"c4b5400c0",
+"t":0,
+"q":"If x decreases from 10% to 8%, what is the percentage point change?",
+"a":"Subtract the two percentages directly: 8% - 10% = -2 percentage points (a decrease of 2 percentage points). This is different from the relative percentage drop, which is 20%.",
+"w":"Percentage points measure the simple difference between two percentages.",
+"s":0,
+"r":1
+},
+{
+"id":"cd244b72c",
+"t":0,
+"q":"Convert 2 hours to seconds.",
+"a":"One hour has 60 minutes and each minute has 60 seconds, so 1 hour = 3600 seconds. Multiply 2 * 3600 = 7200 seconds.",
+"w":"Converting to smaller units means multiplying by the number of smaller units in one larger unit.",
+"s":1,
+"r":1
+},
+{
+"id":"cd894dd3d",
+"t":0,
+"q":"Convert 75 km to meters.",
+"a":"One kilometer equals 1000 meters. Multiply 75 * 1000 = 75,000 meters.",
+"w":"The prefix kilo always means one thousand in the metric system.",
+"s":1,
+"r":1
+},
+{
+"id":"cfae04400",
+"t":0,
+"q":"What is the average speed if a car covers 120 km in 2 hours?",
+"a":"Average speed equals total distance divided by total time. Divide 120 km by 2 hours to get 60 km/h.",
+"w":"Speed tells you how much distance is covered in one unit of time.",
+"s":1,
+"r":1
+},
+{
+"id":"c81668a5a",
+"t":0,
+"q":"What is 15 in binary?",
+"a":"Divide 15 repeatedly by 2 and read the remainders from bottom to top, or write 15 = 8 + 4 + 2 + 1. In base 2, 15 is 1111.",
+"w":"Binary uses only powers of 2 (1, 2, 4, 8, 16) instead of powers of 10.",
+"s":0,
+"r":1
+},
+{
+"id":"cf70a036f",
+"t":0,
+"q":"Estimate the square root of 89 without a calculator.",
+"a":"Since 9^2 = 81 and 10^2 = 100, sqrt(89) lies between 9 and 10. Because 89 is 8/19 of the way from 81 to 100, 9 + 8/19 gives about 9.42 (the true value is about 9.43).",
+"w":"Bracketing between two nearby perfect squares gives a quick and accurate estimate by hand.",
+"s":0,
+"r":1
+},
+{
+"id":"c3900419a",
+"t":1,
+"q":"Solve -5x - 7 = 18 for x.",
+"a":"Add 7 to both sides to get -5x = 25. Divide both sides by -5 to get x = -5.",
+"w":"To isolate x, undo addition or subtraction first, then undo multiplication or division.",
+"s":1,
+"r":1
+},
+{
+"id":"ccb8e56ff",
+"t":1,
+"q":"Solve 2x + 5 = 15 for x.",
+"a":"Subtract 5 from both sides to get 2x = 10. Divide both sides by 2 to get x = 5.",
+"w":"Whatever operation you do to one side of an equation, you must do to the other side to keep it balanced.",
+"s":1,
+"r":1
+},
+{
+"id":"cd07e24f7",
+"t":1,
+"q":"Simplify 5x + 3x - 4.",
+"a":"Combine the like terms 5x and 3x to get 8x. Keep the constant -4 separate, giving 8x - 4.",
+"w":"Only terms with the same variable and power can be added or subtracted.",
+"s":0,
+"r":1
+},
+{
+"id":"c69f2cfcb",
+"t":1,
+"q":"Solve 2x^2 + 4x + 7 = 0 for x.",
+"a":"Use the quadratic formula with a = 2, b = 4, c = 7. The discriminant b^2 - 4ac = 16 - 56 = -40 is negative, so there are no real roots; the complex roots are x = (-4 +/- sqrt(-40)) / 4 = -1 +/- i*sqrt(10)/2.",
+"w":"Checking the discriminant b^2 - 4ac first immediately tells you whether roots are real or complex.",
+"s":0,
+"r":1
+},
+{
+"id":"c08ad42bd",
+"t":1,
+"q":"What is the domain of a function?",
+"a":"The domain is the set of all valid input values (x-values) for which the function produces a defined output. For example, for f(x) = 1/x, the domain is all real numbers except 0.",
+"w":"Knowing the domain prevents illegal operations like dividing by zero or taking the square root of a negative real number.",
+"s":0,
+"r":1
+},
+{
+"id":"cb966d596",
+"t":1,
+"q":"What is a function of a function (composite function)?",
+"a":"A composite function applies one function to the output of another, written as (f o g)(x) = f(g(x)). You compute the inner function g(x) first, then plug that result into f.",
+"w":"Composite functions let you chain simple operations into more complex mathematical models.",
+"s":0,
+"r":1
+},
+{
+"id":"ce6cd1aca",
+"t":2,
+"q":"Find the area of a rectangle with length 8 m and width 3 m.",
+"a":"Area of a rectangle = length * width. Multiply 8 m * 3 m = 24 m^2.",
+"w":"Area counts how many unit squares fit inside a flat shape.",
+"s":1,
+"r":1
+},
+{
+"id":"cb7a652fa",
+"t":2,
+"q":"Find the area of a triangle with base 5 cm and height 6 cm.",
+"a":"Area of a triangle = (1/2) * base * height. Substitute the values: 0.5 * 5 * 6 = 15 cm^2.",
+"w":"A triangle is exactly half of a rectangle or parallelogram with the same base and height.",
+"s":1,
+"r":1
+},
+{
+"id":"c16657075",
+"t":2,
+"q":"Find the area of a circle with radius 7 units (use pi = 22/7).",
+"a":"Area = pi * r^2. Substitute r = 7 and pi = 22/7: (22/7) * 7 * 7 = 22 * 7 = 154 square units.",
+"w":"Using 22/7 for pi makes hand calculations easy whenever the radius is a multiple of 7.",
+"s":1,
+"r":1
+},
+{
+"id":"cf943a8e2",
+"t":2,
+"q":"What is the radius of a circle?",
+"a":"The radius is the straight-line distance from the center of a circle to any point on its edge (circumference). It is always half of the diameter (r = d / 2).",
+"w":"Every point on a circle is defined by being at the same radius distance from the center.",
+"s":0,
+"r":1
+},
+{
+"id":"c726a0f32",
+"t":2,
+"q":"What is pi (π)?",
+"a":"Pi is the constant ratio of any circle's circumference to its diameter (C / d). It is an irrational number approximately equal to 3.14159 or 22/7.",
+"w":"Pi is the same for every circle regardless of size, which is why it appears in all circle and sphere formulas.",
+"s":0,
+"r":1
+},
+{
+"id":"cbba23d4a",
+"t":2,
+"q":"What is the sum of the interior angles of a triangle?",
+"a":"The three interior angles of any flat (Euclidean) triangle always add up to 180 degrees, or pi radians.",
+"w":"This rule lets you find the third angle immediately whenever you know the other two.",
+"s":0,
+"r":1
+},
+{
+"id":"cf56ab934",
+"t":2,
+"q":"What are angles of 45 degrees and 90 degrees called?",
+"a":"A 45-degree angle is an acute angle because it is greater than 0 and less than 90 degrees. A 90-degree angle is a right angle.",
+"w":"Angles are classified by size: acute (< 90), right (90), obtuse (90 to 180), and straight (180).",
+"s":0,
+"r":1
+},
+{
+"id":"cfba2bfe8",
+"t":2,
+"q":"What is the formula for the volume of a rectangular box?",
+"a":"Volume = length * width * height (V = l * w * h). It is measured in cubic units such as cm^3 or m^3.",
+"w":"Volume multiplies the base area by how tall the box is.",
+"s":0,
+"r":1
+},
+{
+"id":"c22dde469",
+"t":2,
+"q":"What is the total surface area of a right circular cone?",
+"a":"Total surface area = pi*r^2 + pi*r*l = pi*r(r + l), where r is the base radius and l is the slant height. It adds the circular base area to the curved side area.",
+"w":"Slant height l is found from the vertical height h and radius r using l = sqrt(r^2 + h^2).",
+"s":0,
+"r":1
+},
+{
+"id":"c63663956",
+"t":3,
+"q":"Briefly explain what the derivative of a function is.",
+"a":"The derivative measures the instantaneous rate of change of a function with respect to its input variable. Geometrically, it is the slope of the tangent line to the curve at a point.",
+"w":"Derivatives tell you how fast something is rising, falling, or staying flat at any exact moment.",
+"s":0,
+"r":1
+},
+{
+"id":"c7b7ce482",
+"t":3,
+"q":"Find the derivative of 3x^2 + 5x + 6.",
+"a":"Use the power rule d/dx(x^n) = n*x^(n-1) on each term. The derivative of 3x^2 is 6x, the derivative of 5x is 5, and the derivative of the constant 6 is 0, giving 6x + 5.",
+"w":"A constant does not change, so its rate of change (derivative) is always zero.",
+"s":0,
+"r":1
+},
+{
+"id":"c77b08198",
+"t":3,
+"q":"Find the derivative of f(x) = 3x^2 and the indefinite integral of 4x dx.",
+"a":"By the power rule, the derivative of 3x^2 is 6x. Integrating 4x dx raises the power by 1 and divides by the new power, giving 2x^2 + C.",
+"w":"Differentiation and integration are opposite operations, and every indefinite integral needs a constant C.",
+"s":0,
+"r":1
+},
+{
+"id":"c0742577a",
+"t":1,
+"q":"State the basic laws of exponents and logarithms.",
+"a":"For exponents: a^m * a^n = a^(m+n), a^m / a^n = a^(m-n), and (a^m)^n = a^(mn). For logarithms: log(xy) = log(x) + log(y), log(x/y) = log(x) - log(y), and log(x^k) = k*log(x).",
+"w":"Logarithms are the inverse of exponents and turn multiplication into simpler addition.",
+"s":0,
+"r":0
+},
+{
+"id":"c5ff52ffa",
+"t":2,
+"q":"State the Pythagorean theorem and when it applies.",
+"a":"In a right-angled triangle, a^2 + b^2 = c^2, where c is the hypotenuse (the side opposite the 90-degree angle) and a and b are the other two sides.",
+"w":"It is the foundation for finding distances in geometry and coordinates.",
+"s":0,
+"r":0
+},
+{
+"id":"c66320f18",
+"t":2,
+"q":"Define sine, cosine, and tangent in a right triangle, and state the main identity.",
+"a":"Using SOH-CAH-TOA: sin = Opposite/Hypotenuse, cos = Adjacent/Hypotenuse, and tan = Opposite/Adjacent. The fundamental identity is sin^2(x) + cos^2(x) = 1.",
+"w":"Trigonometric ratios link the angles of a right triangle to the lengths of its sides.",
+"s":0,
+"r":0
+},
+{
+"id":"c5df400ad",
+"t":3,
+"q":"State the product rule and the chain rule in differentiation.",
+"a":"The product rule says (uv)' = u'v + uv'. The chain rule says the derivative of f(g(x)) is f'(g(x)) * g'(x).",
+"w":"These two rules let you differentiate multiplied expressions and nested functions.",
+"s":0,
+"r":0
+},
+{
+"id":"cdb64dee8",
+"t":3,
+"q":"What is the difference between an indefinite integral and a definite integral?",
+"a":"An indefinite integral gives a family of antiderivative functions plus a constant C. A definite integral is evaluated between two limits a and b, giving a number that represents the net signed area under the curve.",
+"w":"By the Fundamental Theorem of Calculus, you compute a definite integral by subtracting the antiderivative at a from its value at b.",
+"s":0,
+"r":0
+},
+{
+"id":"c16c2bf80",
+"t":3,
+"q":"How do you find local maxima and minima of a smooth function f(x)?",
+"a":"First solve f'(x) = 0 to find critical points. Then check the second derivative: if f''(x) < 0 it is a local maximum, and if f''(x) > 0 it is a local minimum.",
+"w":"At a peak or valley the slope is momentarily flat (zero), and curvature tells you which way the curve bends.",
+"s":0,
+"r":0
+},
+{
+"id":"c7b0237a6",
+"t":4,
+"q":"Find the determinant of the 2x2 matrix [[3, 2], [1, 4]].",
+"a":"For a 2x2 matrix [[a, b], [c, d]], the determinant is ad - bc. Compute (3 * 4) - (2 * 1) = 12 - 2 = 10.",
+"w":"The determinant tells you whether a matrix is invertible and how much it scales area.",
+"s":1,
+"r":0
+},
+{
+"id":"c59579fbe",
+"t":4,
+"q":"When can two matrices be multiplied, and what is the identity matrix?",
+"a":"Matrix A (m x n) can multiply matrix B (n x p) only when the number of columns in A equals the number of rows in B, giving an m x p result. The identity matrix I is a square matrix with 1s on the main diagonal and 0s elsewhere, such that AI = IA = A.",
+"w":"Matrix multiplication is generally not commutative, meaning AB does not usually equal BA.",
+"s":0,
+"r":0
+},
+{
+"id":"cc5ce05e5",
+"t":4,
+"q":"What is a singular matrix, and when does a matrix have an inverse?",
+"a":"A square matrix is singular when its determinant is 0, which means it has no inverse. A matrix has an inverse A^(-1) (where A * A^(-1) = I) if and only if its determinant is non-zero.",
+"w":"Just as you cannot divide by zero in arithmetic, you cannot invert a matrix with determinant zero.",
+"s":0,
+"r":0
+},
+{
+"id":"cb70caee4",
+"t":4,
+"q":"In set theory, what are union, intersection, and complement?",
+"a":"The union A U B contains elements in A, in B, or in both. The intersection A ∩ B contains only elements in both A and B. The complement A' contains all elements in the universal set that are not in A.",
+"w":"Set operations formalize how groups of data or outcomes overlap and combine.",
+"s":0,
+"r":0
+},
+{
+"id":"cd68ef14a",
+"t":4,
+"q":"What is the difference between independent events and mutually exclusive events in probability?",
+"a":"Two events are independent if one happening does not affect the probability of the other, so P(A and B) = P(A) * P(B). They are mutually exclusive if they cannot happen at the same time, so P(A and B) = 0.",
+"w":"Two mutually exclusive events with non-zero probabilities cannot be independent because if one occurs, the other has zero chance.",
+"s":0,
+"r":0
+},
+{
+"id":"cc1ac6ddb",
+"t":4,
+"q":"State the formula for conditional probability and Bayes' theorem.",
+"a":"Conditional probability is P(A|B) = P(A and B) / P(B), provided P(B) > 0. Bayes' theorem reverses the condition: P(A|B) = P(B|A) * P(A) / P(B).",
+"w":"Bayes' theorem lets you update the probability of a hypothesis after observing new evidence.",
+"s":0,
+"r":0
+},
+{
+"id":"c4e825776",
+"t":4,
+"q":"Explain the difference between mean, median, and mode.",
+"a":"The mean is the arithmetic average of all values, the median is the middle value when data are sorted, and the mode is the most frequent value. Use the median instead of the mean when extreme outliers skew the data.",
+"w":"All three measure the center of a dataset, but they react differently to skewed numbers.",
+"s":0,
+"r":0
+},
+{
+"id":"c6d08bb2f",
+"t":4,
+"q":"Find the mean of the numbers 4, 7, 9, 10, and 15.",
+"a":"Add all five numbers: 4 + 7 + 9 + 10 + 15 = 45. Divide the sum by the count of numbers (5): 45 / 5 = 9.",
+"w":"The mean balances the total sum evenly across all observations.",
+"s":1,
+"r":0
+},
+{
+"id":"c5e19b583",
+"t":4,
+"q":"What do variance and standard deviation measure in statistics?",
+"a":"Variance is the average squared distance of data points from the mean, and standard deviation is the square root of the variance. Both measure how spread out the data are around the mean.",
+"w":"Standard deviation is easier to interpret than variance because it is in the same units as the original data.",
+"s":0,
+"r":0
+}
+]
+}

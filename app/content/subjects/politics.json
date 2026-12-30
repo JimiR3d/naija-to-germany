@@ -1,0 +1,417 @@
+{
+"label":"Political science, public administration and international relations",
+"topics":[
+"State & Government",
+"Democracy & Politics",
+"Public Administration",
+"International Relations",
+"Quick Calculations"
+],
+"cards":[
+{
+"id":"c92a67b84",
+"t":0,
+"q":"Explain the concept of autocracy.",
+"a":"Autocracy is a system of government where one person holds absolute and unchecked power. The ruler makes decisions without legal limits, elections, or input from citizens.",
+"w":"The Greek root 'auto' (self) and 'kratos' (power) means rule by a single person.",
+"s":0,
+"r":1
+},
+{
+"id":"c3df16724",
+"t":0,
+"q":"Explain the different branches of government.",
+"a":"Government has three branches: the legislature makes laws, the executive implements and enforces laws, and the judiciary interprets laws and settles disputes. Dividing power among them prevents abuse.",
+"w":"This separation of powers stops any single arm from controlling the whole state.",
+"s":0,
+"r":1
+},
+{
+"id":"ca2a8ae20",
+"t":1,
+"q":"Explain the role of political parties in a democratic system.",
+"a":"Political parties group citizens with shared views, nominate candidates for elections, and offer voters clear policy choices. They form the government when they win and act as an opposition to hold leaders accountable when they lose.",
+"w":"Without parties, voters would face unorganized individual candidates with no clear program.",
+"s":0,
+"r":1
+},
+{
+"id":"c26710215",
+"t":3,
+"q":"Name one international organization that plays a role in the sovereignty of a state and explain how.",
+"a":"The United Nations (UN) protects state sovereignty under Article 2 of its Charter, which recognizes the sovereign equality of all members and forbids the use of force against any state's borders. Through the Security Council and the International Court of Justice, it also settles border and sovereignty disputes peacefully.",
+"w":"Joining the UN is the main way a state's independence is recognized by the world.",
+"s":0,
+"r":1
+},
+{
+"id":"cb1bb7521",
+"t":1,
+"q":"Tell us about German politics.",
+"a":"Germany is a federal parliamentary republic made up of 16 states (Länder) governed under a constitution called the Basic Law. Citizens elect the federal parliament (Bundestag), which chooses the Chancellor, and governments are usually formed by multi-party coalitions.",
+"w":"Germany's system was designed after 1945 to share power and prevent dictatorship.",
+"s":0,
+"r":1
+},
+{
+"id":"c49aa3a6b",
+"t":0,
+"q":"What are the functions of the legislative arm of government?",
+"a":"The legislature makes, amends, and repeals laws for the country. It also represents the people, approves the national budget, and oversees the executive branch.",
+"w":"Lawmaking and budget approval give the legislature power to check the president or prime minister.",
+"s":0,
+"r":1
+},
+{
+"id":"c2f05b1b1",
+"t":0,
+"q":"What is authoritarianism?",
+"a":"Authoritarianism is a political system where power is concentrated in a leader or small group not accountable to the people. Citizens have limited political freedoms, weak or banned opposition, and no free and fair elections.",
+"w":"Unlike democracy, authoritarian rule demands obedience rather than consent from citizens.",
+"s":0,
+"r":1
+},
+{
+"id":"c80c7a113",
+"t":2,
+"q":"What is bureaucracy?",
+"a":"Bureaucracy is a formal system of administration run by non-elected officials who follow written rules, clear hierarchy, and division of labor. Max Weber described it as the main way modern states carry out public tasks consistently.",
+"w":"Standard rules make government work predictable, though too many rules can cause delays.",
+"s":0,
+"r":1
+},
+{
+"id":"c700748ba",
+"t":1,
+"q":"What is civil society?",
+"a":"Civil society is the space of voluntary groups outside the government and profit-making businesses, such as NGOs, labor unions, community groups, and religious organizations. These groups represent public interests and hold the government accountable.",
+"w":"A strong civil society gives ordinary citizens a voice between elections.",
+"s":0,
+"r":1
+},
+{
+"id":"cfc9acc6d",
+"t":1,
+"q":"Who are the political heads in Germany?",
+"a":"Germany has two political heads: the Federal President (Bundespräsident) is the Head of State with mainly ceremonial and constitutional duties, and the Federal Chancellor (Bundeskanzler) is the Head of Government who leads policy and the cabinet.",
+"w":"Splitting the ceremonial head from the working head of government is typical in parliamentary republics.",
+"s":0,
+"r":1
+},
+{
+"id":"cdd74eb9b",
+"t":4,
+"q":"If a program requires 3GB to run and you have available space of 12GB, how many programs can be run in the available space?",
+"a":"Divide the available space by the space needed per program: 12 / 3 = 4. You can run 4 programs.",
+"w":"Simple division tells you how many equal units fit into a total capacity.",
+"s":1,
+"r":1
+},
+{
+"id":"c264fd29c",
+"t":0,
+"q":"What is sovereignty?",
+"a":"Sovereignty is the supreme and independent authority of a state to govern itself within its territory without outside interference. It has an internal side (control over citizens and laws) and an external side (independence from other states).",
+"w":"Sovereignty is what separates an independent country from a colony or local province.",
+"s":0,
+"r":1
+},
+{
+"id":"cca8037bf",
+"t":1,
+"q":"What is political ideology?",
+"a":"A political ideology is a structured set of beliefs and values about how society and government should be organized. Examples include liberalism, conservatism, socialism, and nationalism.",
+"w":"Ideologies guide political parties and voters on what goals the state should pursue.",
+"s":0,
+"r":1
+},
+{
+"id":"ce06cbbd0",
+"t":2,
+"q":"What is public administration?",
+"a":"Public administration is the planning, organization, and execution of government policies and public services by state agencies and civil servants. It turns laws passed by politicians into daily services like roads, schools, and healthcare.",
+"w":"Politics decides what the state should do, and public administration gets it done.",
+"s":0,
+"r":1
+},
+{
+"id":"c96c17d77",
+"t":2,
+"q":"What is the difference between a noun and a verb?",
+"a":"A noun names a person, place, thing, or idea (such as 'voter', 'Lagos', or 'policy'). A verb expresses an action or state of being (such as 'vote', 'govern', or 'is').",
+"w":"Clear writing in exams and administration starts with knowing basic parts of speech.",
+"s":0,
+"r":1
+},
+{
+"id":"c272d81cd",
+"t":3,
+"q":"What is the difference between bilateral and multilateral diplomacy?",
+"a":"Bilateral diplomacy takes place between two states directly, such as a trade deal between Nigeria and Germany. Multilateral diplomacy involves three or more states working together, often inside organizations like the UN, AU, or ECOWAS.",
+"w":"'Bi' means two and 'multi' means many.",
+"s":0,
+"r":1
+},
+{
+"id":"c8b58e577",
+"t":1,
+"q":"What is the difference between classism and capitalism in society?",
+"a":"Capitalism is an economic system based on private ownership of businesses, free markets, and profit. Classism is social prejudice or discrimination against people based on their economic or social class.",
+"w":"Capitalism describes how an economy runs, while classism describes unfair treatment between social groups.",
+"s":0,
+"r":1
+},
+{
+"id":"c01572e21",
+"t":1,
+"q":"What is the difference between democracy and autocracy?",
+"a":"In a democracy, power belongs to the people, who choose leaders through free elections and enjoy protected rights. In an autocracy, one ruler holds absolute power without free elections or real checks on authority.",
+"w":"The core difference is whether citizens can freely choose and remove their leaders.",
+"s":0,
+"r":1
+},
+{
+"id":"c26032fc2",
+"t":2,
+"q":"What is the difference between public administration and private administration?",
+"a":"Public administration is run by the government to serve the public interest, funded by taxes, and accountable to citizens and laws. Private administration is run by businesses to make a profit and is accountable to owners or shareholders.",
+"w":"Public agencies aim for public welfare, while private firms aim for profit.",
+"s":0,
+"r":1
+},
+{
+"id":"ca1a944e5",
+"t":3,
+"q":"What is the difference between realism and liberalism in international relations theory?",
+"a":"Realism sees world politics as a constant struggle for power and survival among self-interested states in an anarchic world. Liberalism argues that states can cooperate for mutual gain through international law, trade, democracy, and institutions like the UN.",
+"w":"Realism focuses on competition and security, while liberalism focuses on cooperation and rules.",
+"s":0,
+"r":1
+},
+{
+"id":"c1b8a28f0",
+"t":3,
+"q":"What is the job of the U.N. towards promoting international peace in regards to boundary and trading?",
+"a":"On boundaries, the UN settles border disputes peacefully through the International Court of Justice (ICJ), mediation, and peacekeeping missions. On trade, UN bodies like UNCTAD promote fair trade and development, while the Security Council can use trade sanctions to stop aggression.",
+"w":"Peaceful borders and fair trade reduce the main reasons countries go to war.",
+"s":0,
+"r":1
+},
+{
+"id":"cea22c79e",
+"t":3,
+"q":"What is the purpose of the United Nations in international relations?",
+"a":"The United Nations exists to maintain international peace and security, build friendly relations among nations, and promote human rights and economic development. It gives states a forum to solve global problems through diplomacy instead of war.",
+"w":"Founded in 1945 after World War II, the UN aims to prevent another global conflict.",
+"s":0,
+"r":1
+},
+{
+"id":"c299bc3af",
+"t":1,
+"q":"What is voter turnout and why is it important?",
+"a":"Voter turnout is the percentage of eligible or registered voters who actually cast a ballot in an election. It is important because high turnout gives the elected government stronger legitimacy and ensures policies reflect the wider public.",
+"w":"When few people vote, a small group ends up deciding leadership for everyone.",
+"s":0,
+"r":1
+},
+{
+"id":"caf473227",
+"t":0,
+"q":"What is a constitution, and how does a written constitution differ from an unwritten one?",
+"a":"A constitution is the supreme set of fundamental laws that defines how a state is governed and protects citizens' rights. A written constitution is collected in one single document (like Nigeria's 1999 Constitution), while an unwritten one comes from traditions, court rulings, and separate statutes (like in the UK).",
+"w":"Every other law in a country must agree with the constitution to be valid.",
+"s":0,
+"r":0
+},
+{
+"id":"cc944a658",
+"t":0,
+"q":"What is federalism, and why does Nigeria use a federal system?",
+"a":"Federalism is a system where constitutional power is shared between a central government and regional or state governments. Nigeria uses federalism to manage its large population and ethnic, religious, and cultural diversity while keeping the country united.",
+"w":"Federalism lets local states handle local needs while the center handles national defense and foreign policy.",
+"s":0,
+"r":0
+},
+{
+"id":"cd0a47dd5",
+"t":0,
+"q":"What is the rule of law?",
+"a":"The rule of law means that the law is supreme, applies equally to every person including leaders, and protects basic human rights. No one can be punished except for a clear breach of law proven in a fair court.",
+"w":"It ensures a country is governed by fair laws rather than the personal wishes of rulers.",
+"s":0,
+"r":0
+},
+{
+"id":"c8c80c15f",
+"t":0,
+"q":"What are checks and balances in government?",
+"a":"Checks and balances is a system where each branch of government can limit or review the actions of the other branches. For example, the president can veto a bill, the legislature can override the veto, and courts can strike down unconstitutional laws.",
+"w":"Separation of powers divides jobs, while checks and balances keeps each branch honest.",
+"s":0,
+"r":0
+},
+{
+"id":"c9d050568",
+"t":1,
+"q":"How is Nigeria's government structured under the 1999 Constitution?",
+"a":"Nigeria is a federal presidential republic with three tiers of government: federal, 36 states (plus the FCT), and 774 local governments. At the center, an elected President leads the executive, a bicameral National Assembly (Senate and House of Representatives) makes laws, and the Supreme Court heads the judiciary.",
+"w":"Knowing your home country's structure is a standard question in political science exams.",
+"s":0,
+"r":0
+},
+{
+"id":"c1460e605",
+"t":2,
+"q":"What are the main characteristics of the civil service?",
+"a":"The civil service is marked by permanence, political neutrality, anonymity, and merit-based recruitment. Civil servants stay in office when governments change and serve any elected administration impartially.",
+"w":"Neutrality and permanence keep essential public services running smoothly across elections.",
+"s":0,
+"r":0
+},
+{
+"id":"cd2993ed0",
+"t":2,
+"q":"What is public policy, and what are the main stages of the policy cycle?",
+"a":"Public policy is a government's chosen course of action to solve a public problem. Its main stages are agenda setting, policy formulation, adoption, implementation, and evaluation.",
+"w":"Viewing policy as a cycle shows that governments must test and improve policies after passing them.",
+"s":0,
+"r":0
+},
+{
+"id":"cb5aba2cb",
+"t":2,
+"q":"What is the difference between centralization and decentralization in public administration?",
+"a":"Centralization concentrates decision-making authority at the top or national headquarters. Decentralization transfers authority and resources to lower or local units so decisions are made closer to the people.",
+"w":"Centralization ensures uniform standards, while decentralization speeds up local service delivery.",
+"s":0,
+"r":0
+},
+{
+"id":"c437e4cf1",
+"t":3,
+"q":"What are the roles of the African Union (AU) and ECOWAS?",
+"a":"The African Union promotes unity, peace, democracy, and economic integration across all African states. ECOWAS focuses on West Africa, supporting free movement of people, regional trade, and peacekeeping in member states.",
+"w":"Regional organizations help neighboring countries solve shared security and trade problems faster.",
+"s":0,
+"r":0
+},
+{
+"id":"cb86e9211",
+"t":3,
+"q":"What is foreign policy, and what is national interest?",
+"a":"Foreign policy is the set of strategies and actions a state uses when dealing with other countries and international bodies. National interest is the core goal driving that policy, mainly protecting sovereignty, security, and economic prosperity.",
+"w":"Foreign policy is the tool, and national interest is the goal it serves.",
+"s":0,
+"r":0
+},
+{
+"id":"c504b2606",
+"t":4,
+"q":"A constituency has 2,000 registered voters and 1,200 people vote. What is the voter turnout percentage?",
+"a":"Divide votes cast by registered voters and multiply by 100: (1,200 / 2,000) x 100 = 0.6 x 100 = 60%. Voter turnout is 60%.",
+"w":"Turnout percentage always puts actual voters on top and registered voters on the bottom.",
+"s":1,
+"r":0
+},
+{
+"id":"cf53d71f0",
+"t":4,
+"q":"A town has 5,000 registered voters. If voter turnout is 40%, how many people voted?",
+"a":"Multiply 40% by 5,000: (40 / 100) x 5,000 = 40 x 50 = 2,000. So 2,000 people voted.",
+"w":"To find a percentage of a round number, divide by 100 first to keep the math small.",
+"s":1,
+"r":0
+},
+{
+"id":"cd82c0aff",
+"t":4,
+"q":"In an election, 800 valid votes are cast and Candidate A receives 320 votes. What percentage of the vote did Candidate A win?",
+"a":"Divide 320 by 800 and multiply by 100: (320 / 800) x 100 = 320 / 8 = 40%. Candidate A won 40% of the vote.",
+"w":"Canceling the two zeros from 800 and 100 turns the sum into a simple division by 8.",
+"s":1,
+"r":0
+},
+{
+"id":"c27e15771",
+"t":4,
+"q":"Out of 500 ballots cast in a polling unit, 25 are invalid. What percentage of the ballots are invalid?",
+"a":"Divide invalid ballots by total ballots and multiply by 100: (25 / 500) x 100 = 25 / 5 = 5%. So 5% of ballots are invalid.",
+"w":"Electoral agencies track invalid ballot rates to see if voters need better education.",
+"s":1,
+"r":0
+},
+{
+"id":"cf7a0e564",
+"t":4,
+"q":"A legislature has 120 seats. How many votes are needed for a two-thirds majority to amend the constitution?",
+"a":"Multiply 120 by 2/3: 120 / 3 = 40, then 40 x 2 = 80. At least 80 votes are needed.",
+"w":"Constitutional amendments usually require a two-thirds supermajority so changes have broad support.",
+"s":1,
+"r":0
+},
+{
+"id":"cf717d23e",
+"t":4,
+"q":"A parliament has 150 members present and voting. What is the minimum number of votes needed for a simple majority?",
+"a":"Divide 150 by 2 to get 75, then add 1: 75 + 1 = 76. A simple majority requires at least 76 votes.",
+"w":"Half is a tie, so a simple majority is always more than 50% (half plus one for an even total).",
+"s":1,
+"r":0
+},
+{
+"id":"c1d63b544",
+"t":4,
+"q":"In a 200-seat parliament using proportional representation, a party wins 35% of the vote. How many seats does it get?",
+"a":"Find 35% of 200: (35 / 100) x 200 = 35 x 2 = 70. The party gets 70 seats.",
+"w":"Under proportional representation, a party's share of seats matches its share of the national vote.",
+"s":1,
+"r":0
+},
+{
+"id":"ccabb0f04",
+"t":4,
+"q":"A local government has an annual budget of 80 million naira and spends 25% on education. How many million naira go to education?",
+"a":"25% is one quarter, so divide 80 by 4: 80 / 4 = 20. Education receives 20 million naira.",
+"w":"Recognizing that 25% equals 1/4 makes budget math fast without a calculator.",
+"s":1,
+"r":0
+},
+{
+"id":"c3134a008",
+"t":4,
+"q":"A ministry's budget rises from 40 million to 50 million. What is the percentage increase?",
+"a":"Find the increase: 50 - 40 = 10 million. Divide by the original 40 million and multiply by 100: (10 / 40) x 100 = 25%.",
+"w":"Percentage change is always divided by the starting (old) value, not the new value.",
+"s":1,
+"r":0
+},
+{
+"id":"c9cbc15c9",
+"t":4,
+"q":"Voter turnout in a ward fell from 800 voters in 2019 to 600 voters in 2023. What is the percentage decrease in turnout?",
+"a":"Find the drop: 800 - 600 = 200 voters. Divide by the original 800 and multiply by 100: (200 / 800) x 100 = 25% decrease.",
+"w":"Comparing the drop to the earlier number shows the true size of the decline.",
+"s":1,
+"r":0
+},
+{
+"id":"c30678677",
+"t":4,
+"q":"An international fund has a budget of 600 million dollars. If one member state pays 15%, how many million dollars does it contribute?",
+"a":"Find 10% of 600, which is 60, and 5%, which is half of 60 (30). Add them together: 60 + 30 = 90 million dollars.",
+"w":"Breaking 15% into 10% plus 5% is an easy mental math trick.",
+"s":1,
+"r":0
+},
+{
+"id":"c94a9db49",
+"t":4,
+"q":"A public agency has 360 staff split in a 2:1 ratio between field officers and office staff. How many field officers are there?",
+"a":"Add the ratio parts: 2 + 1 = 3. Divide 360 by 3 to get 120 per part, then multiply by 2: 2 x 120 = 240 field officers.",
+"w":"Ratio problems always start by finding the value of one single part.",
+"s":1,
+"r":0
+}
+]
+}

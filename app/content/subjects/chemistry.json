@@ -1,0 +1,418 @@
+{
+"label":"Chemistry and industrial chemistry",
+"topics":[
+"Atoms and Periodic Table",
+"Bonding and Formulas",
+"Moles and Calculations",
+"Acids, Bases and Redox",
+"Gases, Rates and Equilibrium",
+"Organic and Industrial Chemistry"
+],
+"cards":[
+{
+"id":"c02ecb4ea",
+"t":0,
+"q":"What is atomic number?",
+"a":"Atomic number is the number of protons in the nucleus of an atom. In a neutral atom, it is also equal to the number of electrons. It identifies which element an atom belongs to.",
+"w":"Every element has its own unique proton count, so atomic number defines the element.",
+"s":0,
+"r":1
+},
+{
+"id":"c0bb51582",
+"t":0,
+"q":"Why are atomic shells named K, L, M instead of A, B, C?",
+"a":"Physicist Charles Barkla first named the X-ray emission series K and L after discovering two inner shells. He skipped A to J so earlier letters would be free if deeper shells were ever found closer to the nucleus.",
+"w":"Leaving earlier letters open avoided renaming the whole system if inner shells were discovered later.",
+"s":0,
+"r":1
+},
+{
+"id":"c46883143",
+"t":0,
+"q":"What is the difference between Na and Na+?",
+"a":"Na is a neutral sodium atom with 11 protons and 11 electrons. Na+ is a positively charged sodium ion that has lost 1 outer electron, leaving 11 protons and 10 electrons.",
+"w":"Losing one negatively charged electron gives sodium a +1 charge and a stable full outer shell.",
+"s":0,
+"r":1
+},
+{
+"id":"c6b414d32",
+"t":0,
+"q":"What is the periodic table used for?",
+"a":"The periodic table arranges all known elements by increasing atomic number so elements with similar chemical properties fall in the same vertical group. Chemists use it to predict bonding, reactivity, atomic mass, and trends across elements.",
+"w":"Position on the table immediately tells you an element's electron setup and likely reactions.",
+"s":0,
+"r":1
+},
+{
+"id":"c974034aa",
+"t":1,
+"q":"What is the difference between an element and a compound?",
+"a":"An element is a pure substance made of only one kind of atom, such as oxygen (O2) or iron (Fe). A compound is made of two or more different elements chemically bonded in a fixed ratio, such as water (H2O).",
+"w":"Elements cannot be broken down chemically into simpler substances, while compounds can.",
+"s":0,
+"r":1
+},
+{
+"id":"cf0bc9f3b",
+"t":1,
+"q":"Write the chemical formula of water and one other common compound.",
+"a":"The chemical formula of water is H2O. Another common compound is carbon dioxide, CO2 (or table salt, NaCl).",
+"w":"Formulas show the exact ratio of atoms bonded together in a compound.",
+"s":0,
+"r":1
+},
+{
+"id":"c88a3e42e",
+"t":1,
+"q":"What are the main types of chemical bonds?",
+"a":"The three main primary chemical bonds are ionic, covalent, and metallic bonds. Weaker intermolecular forces, such as hydrogen bonds and van der Waals forces, also act between molecules.",
+"w":"Different ways of sharing or transferring electrons create very different physical properties.",
+"s":0,
+"r":1
+},
+{
+"id":"c3571eb46",
+"t":1,
+"q":"What is the difference between an ionic bond and a covalent bond?",
+"a":"An ionic bond forms when one atom transfers electrons to another, creating opposite charges that attract, usually between a metal and a nonmetal like NaCl. A covalent bond forms when two nonmetal atoms share pairs of electrons, as in H2O.",
+"w":"Electrons are transferred in ionic bonds and shared in covalent bonds.",
+"s":0,
+"r":1
+},
+{
+"id":"c18d03865",
+"t":2,
+"q":"Calculate the molarity of a solution made by dissolving 2 moles of NaCl in enough water to make 0.5 litres of solution.",
+"a":"Molarity = moles / volume in litres. Molarity = 2 / 0.5 = 4 M (4 mol/L).",
+"w":"Dividing by 0.5 is the same as multiplying by 2.",
+"s":1,
+"r":1
+},
+{
+"id":"c74a40c35",
+"t":2,
+"q":"How many moles of HCl are in 250 mL of a 2 M HCl solution?",
+"a":"First convert 250 mL to 0.25 L. Moles = molarity x volume = 2 x 0.25 = 0.5 moles.",
+"w":"Always convert volume to litres before multiplying by molarity.",
+"s":1,
+"r":1
+},
+{
+"id":"ce7c6c85c",
+"t":2,
+"q":"What volume in litres does 0.5 moles of oxygen gas occupy at STP (1 mole = 22.4 L)?",
+"a":"Volume = moles x molar volume. Volume = 0.5 x 22.4 = 11.2 litres.",
+"w":"At standard temperature and pressure, one mole of any ideal gas fills 22.4 litres.",
+"s":1,
+"r":1
+},
+{
+"id":"c1215e152",
+"t":2,
+"q":"How many moles are in 80 g of NaOH? (Molar mass of NaOH = 40 g/mol)",
+"a":"Moles = mass / molar mass. Moles = 80 / 40 = 2 moles.",
+"w":"Dividing mass in grams by molar mass converts weight into mole count.",
+"s":1,
+"r":1
+},
+{
+"id":"cec4b4bf1",
+"t":2,
+"q":"How do you calculate percentage yield?",
+"a":"Divide the actual yield obtained in the lab by the theoretical yield calculated from the balanced equation, then multiply by 100. Formula: Percentage yield = (actual yield / theoretical yield) x 100.",
+"w":"It measures how efficiently a reaction or industrial process produces the desired product.",
+"s":0,
+"r":1
+},
+{
+"id":"c83ad4b7f",
+"t":3,
+"q":"What is pH, and what does the pH scale do?",
+"a":"pH is a measure of hydrogen ion concentration in a solution, defined as pH = -log[H+]. The pH scale runs from 0 to 14 to show how acidic or basic a solution is: below 7 is acidic, 7 is neutral, and above 7 is basic.",
+"w":"Each step of 1 on the pH scale represents a tenfold change in acidity.",
+"s":0,
+"r":1
+},
+{
+"id":"c98eaece4",
+"t":3,
+"q":"What is oxidation and reduction?",
+"a":"Oxidation is the loss of electrons (or gain of oxygen, or increase in oxidation number). Reduction is the gain of electrons (or loss of oxygen, or decrease in oxidation number).",
+"w":"Use OIL RIG to remember: Oxidation Is Loss, Reduction Is Gain of electrons.",
+"s":0,
+"r":1
+},
+{
+"id":"c4de2d8cc",
+"t":4,
+"q":"How does an ideal gas behave, and when do real gases behave ideally?",
+"a":"An ideal gas obeys PV = nRT because its molecules have negligible volume, do not attract or repel each other, and collide elastically. Real gases behave most like an ideal gas at high temperature and low pressure.",
+"w":"High temperature and low pressure keep molecules far apart and moving fast, reducing attractions.",
+"s":0,
+"r":1
+},
+{
+"id":"c29b45861",
+"t":5,
+"q":"List the four major macromolecules found in living organisms.",
+"a":"The four major biological macromolecules are carbohydrates, lipids, proteins, and nucleic acids.",
+"w":"These four classes make up cell structures, store energy, run reactions, and carry genetic information.",
+"s":0,
+"r":1
+},
+{
+"id":"cb77a1317",
+"t":5,
+"q":"What is the primary structure of a protein?",
+"a":"The primary structure of a protein is the exact linear sequence of amino acids linked together by peptide bonds in a polypeptide chain.",
+"w":"This sequence determines how the protein folds into its final 3D shape and function.",
+"s":0,
+"r":1
+},
+{
+"id":"cc83b927d",
+"t":5,
+"q":"What is the denaturation of a protein?",
+"a":"Denaturation is the loss of a protein's natural 3D shape caused by heat, extreme pH, or harsh chemicals breaking weak bonds like hydrogen bonds. The peptide bonds stay intact, but the protein loses its biological function.",
+"w":"A protein needs its folded shape to work, like boiling an egg permanently changing egg white.",
+"s":0,
+"r":1
+},
+{
+"id":"cb854b0d2",
+"t":0,
+"q":"What are isotopes?",
+"a":"Isotopes are atoms of the same element that have the same number of protons but different numbers of neutrons. Because of this, they have the same atomic number but different mass numbers, such as carbon-12 and carbon-14.",
+"w":"Same proton count means isotopes have almost identical chemical behavior.",
+"s":0,
+"r":0
+},
+{
+"id":"c48f85760",
+"t":0,
+"q":"What is the difference between a group and a period in the periodic table?",
+"a":"A group is a vertical column of elements with the same number of outer (valence) electrons and similar chemical properties. A period is a horizontal row of elements that have the same number of electron shells.",
+"w":"Groups show valence electrons; periods show the number of shells.",
+"s":0,
+"r":0
+},
+{
+"id":"cf8018f46",
+"t":0,
+"q":"What is electronegativity, and how does it change across the periodic table?",
+"a":"Electronegativity is an atom's ability to attract shared electrons in a chemical bond. It increases from left to right across a period and decreases down a group, making fluorine the most electronegative element.",
+"w":"Smaller atoms with more protons pull bonding electrons closer to the nucleus.",
+"s":0,
+"r":0
+},
+{
+"id":"c1cbbe5f6",
+"t":1,
+"q":"What is hydrogen bonding, and why does water have a high boiling point?",
+"a":"A hydrogen bond is a strong attraction between a hydrogen atom bonded to N, O, or F and a lone pair on another N, O, or F atom. Water molecules form a network of hydrogen bonds that takes extra heat energy to break.",
+"w":"Without hydrogen bonding, water would be a gas at room temperature.",
+"s":0,
+"r":0
+},
+{
+"id":"c120655c4",
+"t":1,
+"q":"What is the difference between an empirical formula and a molecular formula?",
+"a":"An empirical formula shows the simplest whole-number ratio of atoms in a compound, while a molecular formula shows the actual number of each atom in one molecule. For glucose, the molecular formula is C6H12O6 and the empirical formula is CH2O.",
+"w":"Multiple different molecules can share the same simplest ratio.",
+"s":0,
+"r":0
+},
+{
+"id":"cbb459bb2",
+"t":2,
+"q":"What is a mole in chemistry?",
+"a":"A mole is the amount of a substance that contains Avogadro's number (6.02 x 10^23) of particles, such as atoms, molecules, or ions. One mole of any substance has a mass in grams equal to its atomic or molar mass.",
+"w":"The mole links the microscopic world of atoms to grams you can weigh on a balance.",
+"s":0,
+"r":0
+},
+{
+"id":"ce70374d7",
+"t":2,
+"q":"What is the mass of 3 moles of water, H2O? (H = 1, O = 16)",
+"a":"Molar mass of H2O = (2 x 1) + 16 = 18 g/mol. Mass = moles x molar mass = 3 x 18 = 54 g.",
+"w":"Find the molar mass of one mole first, then multiply by the number of moles.",
+"s":1,
+"r":0
+},
+{
+"id":"c4713c62b",
+"t":2,
+"q":"Find the molarity of 20 g of NaOH dissolved in enough water to make 0.5 L of solution. (Molar mass of NaOH = 40 g/mol)",
+"a":"Moles of NaOH = 20 / 40 = 0.5 mol. Molarity = moles / volume = 0.5 / 0.5 = 1 M.",
+"w":"Convert grams to moles first, then divide by the volume in litres.",
+"s":1,
+"r":0
+},
+{
+"id":"c4d6803f1",
+"t":2,
+"q":"You dilute 100 mL of 4 M HCl to a final volume of 400 mL. What is the new molarity?",
+"a":"Use the dilution formula C1V1 = C2V2: 4 x 100 = C2 x 400. So C2 = 400 / 400 = 1 M.",
+"w":"Adding water does not change the moles of solute, so increasing volume 4 times cuts molarity by 4.",
+"s":1,
+"r":0
+},
+{
+"id":"c85a9fd95",
+"t":2,
+"q":"A reaction should produce 25 g of product, but only 20 g is collected. Calculate the percentage yield.",
+"a":"Percentage yield = (actual yield / theoretical yield) x 100. Yield = (20 / 25) x 100 = 80%.",
+"w":"20 out of 25 is four-fifths, which equals 80 percent.",
+"s":1,
+"r":0
+},
+{
+"id":"c0562a5f5",
+"t":2,
+"q":"Calculate the percentage of oxygen by mass in CaCO3. (Ca = 40, C = 12, O = 16)",
+"a":"Molar mass of CaCO3 = 40 + 12 + (3 x 16) = 100 g/mol. Oxygen mass is 3 x 16 = 48 g, so percentage of oxygen = (48 / 100) x 100 = 48%.",
+"w":"When the molar mass is 100 g/mol, each element's mass directly gives its percentage.",
+"s":1,
+"r":0
+},
+{
+"id":"cc3653b05",
+"t":2,
+"q":"In 2H2 + O2 -> 2H2O, how many moles of water form from 3 moles of O2 with excess H2?",
+"a":"From the balanced equation, 1 mole of O2 produces 2 moles of H2O. So 3 moles of O2 produce 3 x 2 = 6 moles of H2O.",
+"w":"Balanced coefficients give the exact mole ratio between reactants and products.",
+"s":1,
+"r":0
+},
+{
+"id":"c1a124536",
+"t":3,
+"q":"What is an acid and a base according to Bronsted-Lowry theory?",
+"a":"A Bronsted-Lowry acid is a proton (H+) donor, and a Bronsted-Lowry base is a proton (H+) acceptor. For example, HCl donates a proton to water, so HCl is the acid and H2O acts as the base.",
+"w":"This definition works even in reactions that do not contain hydroxide ions (OH-).",
+"s":0,
+"r":0
+},
+{
+"id":"cfbb9db6c",
+"t":3,
+"q":"What is the difference between a strong acid and a weak acid?",
+"a":"A strong acid, like HCl or HNO3, ionizes completely in water. A weak acid, like acetic acid (CH3COOH), only partially ionizes in water.",
+"w":"Strength depends on how completely the acid breaks apart, not on how concentrated it is.",
+"s":0,
+"r":0
+},
+{
+"id":"c0d2dea11",
+"t":3,
+"q":"What is the difference between an oxidizing agent and a reducing agent?",
+"a":"An oxidizing agent causes another substance to be oxidized by accepting electrons, so it gets reduced itself. A reducing agent donates electrons to another substance, so it gets oxidized itself.",
+"w":"Think of an agent as what it does to the other chemical in the reaction.",
+"s":0,
+"r":0
+},
+{
+"id":"cc8aa865d",
+"t":3,
+"q":"What is the pH of a 0.001 M NaOH solution at 25 C?",
+"a":"NaOH is a strong base, so [OH-] = 0.001 = 10^-3 M and pOH = 3. Since pH + pOH = 14, pH = 14 - 3 = 11.",
+"w":"For strong bases, find pOH first and subtract it from 14.",
+"s":1,
+"r":0
+},
+{
+"id":"c794498b3",
+"t":3,
+"q":"What is the H+ concentration in mol/L for a solution with a pH of 3?",
+"a":"Use [H+] = 10^-pH. So [H+] = 10^-3 = 0.001 mol/L.",
+"w":"A pH of n means the hydrogen ion concentration is 10 to the power of minus n.",
+"s":1,
+"r":0
+},
+{
+"id":"c60cf6ffb",
+"t":3,
+"q":"20 mL of 1 M NaOH neutralizes 40 mL of HCl. What is the molarity of the HCl?",
+"a":"NaOH and HCl react in a 1:1 ratio, so C1V1 = C2V2. C(HCl) = (1 x 20) / 40 = 0.5 M.",
+"w":"Since twice the volume of HCl was needed, the HCl must be half as concentrated.",
+"s":1,
+"r":0
+},
+{
+"id":"cbc485617",
+"t":4,
+"q":"Write the ideal gas law and name each symbol.",
+"a":"The ideal gas law is PV = nRT. P is pressure, V is volume, n is the number of moles, R is the universal gas constant, and T is absolute temperature in Kelvin.",
+"w":"Always use Kelvin (C + 273) for temperature in gas law calculations.",
+"s":0,
+"r":0
+},
+{
+"id":"c2a22fd7c",
+"t":4,
+"q":"A gas has a volume of 6 L at 2 atm. What is its volume at 3 atm if temperature stays constant?",
+"a":"By Boyle's law, P1V1 = P2V2. So 2 x 6 = 3 x V2, which gives V2 = 12 / 3 = 4 L.",
+"w":"At constant temperature, pressure and volume vary inversely: higher pressure squeezes the gas smaller.",
+"s":1,
+"r":0
+},
+{
+"id":"ccfb98244",
+"t":4,
+"q":"What four main factors affect the rate of a chemical reaction?",
+"a":"The four main factors are temperature, concentration (or pressure for gases), surface area of solids, and the presence of a catalyst.",
+"w":"Raising any of these increases how often particles collide with enough energy to react.",
+"s":0,
+"r":0
+},
+{
+"id":"ce302dec6",
+"t":4,
+"q":"What is a catalyst, and how does it work?",
+"a":"A catalyst is a substance that speeds up a chemical reaction without being used up. It works by providing an alternative reaction pathway with a lower activation energy.",
+"w":"A catalyst lowers the energy barrier, so more collisions lead to products, without shifting equilibrium.",
+"s":0,
+"r":0
+},
+{
+"id":"c17ccc29e",
+"t":4,
+"q":"What is Le Chatelier's principle?",
+"a":"Le Chatelier's principle states that if a system at equilibrium is disturbed by a change in concentration, pressure, or temperature, the equilibrium shifts in the direction that opposes the change.",
+"w":"Industrial chemists use this rule to choose pressure and temperature that maximize product yield.",
+"s":0,
+"r":0
+},
+{
+"id":"cbeedff53",
+"t":5,
+"q":"What is the difference between alkanes, alkenes, and alkynes?",
+"a":"Open-chain alkanes are saturated hydrocarbons with only C-C single bonds (CnH2n+2). Alkenes have at least one C=C double bond (CnH2n for an open chain with one double bond), and alkynes have at least one carbon-carbon triple bond (CnH2n-2 for an open chain with one triple bond).",
+"w":"Multiple bonds make alkenes and alkynes unsaturated and more reactive than alkanes.",
+"s":0,
+"r":0
+},
+{
+"id":"ccaca3557",
+"t":5,
+"q":"Name three common organic functional groups and give one example of each.",
+"a":"Alcohols contain -OH (ethanol), carboxylic acids contain -COOH (acetic acid), and esters contain -COO- (ethyl acetate).",
+"w":"The functional group is the reactive part of an organic molecule that decides its chemistry.",
+"s":0,
+"r":0
+},
+{
+"id":"cfc3b77f4",
+"t":5,
+"q":"What is the Haber process, and why is it important in industrial chemistry?",
+"a":"The Haber process synthesizes ammonia (NH3) from nitrogen and hydrogen gas (N2 + 3H2 <-> 2NH3) using an iron catalyst at high pressure and about 450 C. Ammonia is essential for making nitrogen fertilizers that support global food production.",
+"w":"It balances reaction speed and equilibrium yield to make ammonia economically on a massive scale.",
+"s":0,
+"r":0
+}
+]
+}

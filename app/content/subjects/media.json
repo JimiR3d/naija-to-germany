@@ -1,0 +1,418 @@
+{
+"label":"Mass communication and media",
+"topics":[
+"Communication & Theory",
+"Journalism & News",
+"Broadcasting & Digital",
+"PR & Advertising",
+"Media Ethics & Law",
+"Audience & Budgets"
+],
+"cards":[
+{
+"id":"cf7e1df50",
+"t":0,
+"q":"What are the main elements of the communication process?",
+"a":"The main elements are the sender, message, channel, receiver, and feedback. Noise is any interference that distorts the message along the way.",
+"w":"Every communication model builds on how these basic parts work together.",
+"s":0,
+"r":0
+},
+{
+"id":"c95f87280",
+"t":0,
+"q":"What is the Shannon-Weaver model of communication?",
+"a":"It is a linear model where a sender encodes a message and sends it through a channel to a receiver. It is best known for showing how noise can disrupt a signal.",
+"w":"It explains technical and physical barriers that stop a message from arriving clearly.",
+"s":0,
+"r":0
+},
+{
+"id":"c910301ae",
+"t":0,
+"q":"What is the difference between interpersonal and mass communication?",
+"a":"Interpersonal communication happens directly between a few people with instant feedback. Mass communication uses media channels to reach a large, scattered audience with delayed feedback.",
+"w":"Knowing the channel and feedback speed helps you classify any media situation.",
+"s":0,
+"r":0
+},
+{
+"id":"cef328f8d",
+"t":0,
+"q":"What is Agenda-Setting theory?",
+"a":"It states that the media do not tell people what to think, but they strongly shape what topics people think about. Stories placed on front pages or top bulletins feel more important to the public.",
+"w":"It explains why news coverage can make one public issue dominate national debate.",
+"s":0,
+"r":0
+},
+{
+"id":"ce6cdb16a",
+"t":0,
+"q":"What is Uses and Gratifications theory?",
+"a":"It views audiences as active users who choose specific media to meet personal needs. Common needs include getting information, entertainment, and social connection.",
+"w":"It shifts focus from what media do to people to what people do with media.",
+"s":0,
+"r":0
+},
+{
+"id":"cc8ad0c18",
+"t":0,
+"q":"What is the Hypodermic Needle (Magic Bullet) theory?",
+"a":"It is an early theory claiming that media messages inject ideas directly into a passive audience and cause immediate, uniform effects. Later research showed audiences are much more critical and selective.",
+"w":"It is a classic starting point for understanding how media effect theories evolved.",
+"s":0,
+"r":0
+},
+{
+"id":"cceff3f5e",
+"t":0,
+"q":"What is gatekeeping in mass communication?",
+"a":"Gatekeeping is the process by which editors, journalists, and platforms filter information and decide what reaches the public. Anything left out never becomes part of the news cycle.",
+"w":"Limited airtime, page space, and editorial policies make selection unavoidable.",
+"s":0,
+"r":0
+},
+{
+"id":"c6d81ad03",
+"t":1,
+"q":"What are the 5Ws and 1H of journalism?",
+"a":"They are Who, What, When, Where, Why, and How. A complete news report answers these six basic questions clearly and early.",
+"w":"They act as a quick checklist so reporters do not leave out essential facts.",
+"s":0,
+"r":0
+},
+{
+"id":"c8d681385",
+"t":1,
+"q":"What is the inverted pyramid style of news writing?",
+"a":"It is a structure that places the most important facts in the opening paragraph and puts background details lower down. Readers get the key news even if they stop reading early.",
+"w":"It also lets editors trim a story from the bottom without cutting vital facts.",
+"s":0,
+"r":0
+},
+{
+"id":"c3138303c",
+"t":1,
+"q":"What is a lead in a news story?",
+"a":"The lead is the opening sentence or paragraph of a news article. It summarizes the main point of the story and encourages the reader to continue.",
+"w":"Most readers decide whether to read an article based on its first few lines.",
+"s":0,
+"r":0
+},
+{
+"id":"c5eeb4a4b",
+"t":1,
+"q":"Name four news values that make an event newsworthy.",
+"a":"Four main news values are timeliness, proximity, prominence, and impact. Editors also look for conflict and human interest.",
+"w":"News values explain why some events make the headlines while others do not.",
+"s":0,
+"r":0
+},
+{
+"id":"c1168d1c9",
+"t":1,
+"q":"What is the difference between hard news and soft news?",
+"a":"Hard news covers urgent, serious events such as politics, crime, or disasters. Soft news covers human interest, lifestyle, and entertainment topics that are less time-sensitive.",
+"w":"The two styles use different tones, structures, and deadlines in a newsroom.",
+"s":0,
+"r":0
+},
+{
+"id":"c4c15762f",
+"t":1,
+"q":"What is a feature story?",
+"a":"A feature story is an in-depth, creative article that explores a person, place, or issue with rich background and storytelling. Unlike hard news, it does not have to use the inverted pyramid.",
+"w":"Features give readers deeper context and human detail beyond breaking facts.",
+"s":0,
+"r":0
+},
+{
+"id":"c84861bb8",
+"t":1,
+"q":"What is a beat in journalism?",
+"a":"A beat is a specific topic area or institution, such as courts, health, business, or sports, assigned to one reporter to cover regularly.",
+"w":"Covering one beat helps a reporter build reliable sources and spot stories early.",
+"s":0,
+"r":0
+},
+{
+"id":"c2192d624",
+"t":1,
+"q":"What is an editorial in a newspaper?",
+"a":"An editorial is an unsigned opinion article that presents the official view of the newspaper's management or editorial board on a public issue.",
+"w":"Separating editorials from news pages keeps opinion distinct from factual reporting.",
+"s":0,
+"r":0
+},
+{
+"id":"cda81bd32",
+"t":2,
+"q":"What is the main difference between AM and FM radio?",
+"a":"AM changes the strength of the radio wave and travels farther, especially at night. FM changes the frequency and gives clearer sound with less static, though over a shorter range.",
+"w":"That is why talk stations often use AM while music stations prefer FM.",
+"s":0,
+"r":0
+},
+{
+"id":"cc192f20e",
+"t":2,
+"q":"What is prime time in television broadcasting?",
+"a":"Prime time is the evening period when the largest number of viewers watch television. Because audiences peak then, networks put their top shows in this slot and charge the highest ad rates.",
+"w":"Viewership patterns directly control TV scheduling and ad pricing.",
+"s":0,
+"r":0
+},
+{
+"id":"c88cdae56",
+"t":2,
+"q":"What is media convergence?",
+"a":"Media convergence is the merging of traditional media like print, radio, and TV with digital platforms. One newsroom now publishes text, audio, and video across websites, apps, and broadcasts.",
+"w":"Smartphones and the internet removed the old walls between separate media industries.",
+"s":0,
+"r":0
+},
+{
+"id":"c9564a02e",
+"t":2,
+"q":"What is citizen journalism?",
+"a":"Citizen journalism is news gathering and reporting done by ordinary members of the public rather than professional journalists. It often happens through smartphones and social media during breaking events.",
+"w":"It increases eyewitness coverage, though facts still need careful verification.",
+"s":0,
+"r":0
+},
+{
+"id":"cbcfde0de",
+"t":2,
+"q":"What is a podcast?",
+"a":"A podcast is a digital audio series distributed over the internet that listeners can stream or download on demand. Listeners choose what to hear and when to hear it.",
+"w":"Unlike live radio, podcasts are not tied to a fixed broadcast schedule.",
+"s":0,
+"r":0
+},
+{
+"id":"cce0db283",
+"t":2,
+"q":"What is an algorithm in digital media?",
+"a":"An algorithm is a set of rules a platform uses to rank and recommend content to each user. It looks at signals like past clicks, watch time, likes, and shares.",
+"w":"Algorithms act as automated gatekeepers that decide what appears in your feed.",
+"s":0,
+"r":0
+},
+{
+"id":"c212feac8",
+"t":3,
+"q":"What is the main difference between public relations and advertising?",
+"a":"Advertising uses paid media space to promote a product or service with full message control. Public relations builds goodwill and earns unpaid media coverage through trust and relationships.",
+"w":"Earned coverage often feels more credible to the public than a paid ad.",
+"s":0,
+"r":0
+},
+{
+"id":"cc34367e9",
+"t":3,
+"q":"What is a press release?",
+"a":"A press release is a short, official written statement sent by an organization to journalists to announce news. It is written in news style so reporters can quickly check the facts.",
+"w":"Organizations use press releases to share accurate details about launches, events, or policies.",
+"s":0,
+"r":0
+},
+{
+"id":"c3117bb9f",
+"t":3,
+"q":"What is a target audience?",
+"a":"A target audience is the specific group of people a campaign, show, or product is designed to reach. It is defined by traits such as age, location, income, or interests.",
+"w":"Knowing the target audience prevents wasted budget and helps tailor the message.",
+"s":0,
+"r":0
+},
+{
+"id":"c17d72c7a",
+"t":3,
+"q":"What is crisis communication in public relations?",
+"a":"Crisis communication is the fast, honest communication an organization uses during an emergency or scandal. Its goal is to inform the public clearly and protect both safety and reputation.",
+"w":"Silence or false statements during a crisis usually make public backlash worse.",
+"s":0,
+"r":0
+},
+{
+"id":"c657ec9ef",
+"t":3,
+"q":"What is the AIDA model in advertising?",
+"a":"AIDA stands for Attention, Interest, Desire, and Action. It describes the four steps an effective advertisement uses to guide a person toward buying or responding.",
+"w":"It gives copywriters a simple structure for turning viewers into customers.",
+"s":0,
+"r":0
+},
+{
+"id":"cff646b20",
+"t":4,
+"q":"What is defamation, and how do libel and slander differ?",
+"a":"Defamation is a false statement that harms a person's reputation. Libel is defamation in a permanent form such as print, broadcast, or online posts, while slander is spoken.",
+"w":"Media workers must verify claims because defamation can lead to serious lawsuits.",
+"s":0,
+"r":0
+},
+{
+"id":"cf1c72161",
+"t":4,
+"q":"What is copyright in media?",
+"a":"Copyright is the legal right that gives creators control over how their original text, photos, music, or videos are copied and shared. Others usually need permission or a license to use the work.",
+"w":"It protects creators' income and stops media outlets from stealing content.",
+"s":0,
+"r":0
+},
+{
+"id":"cf2d4c8c1",
+"t":4,
+"q":"What is plagiarism in journalism?",
+"a":"Plagiarism is presenting another person's words, ideas, or reporting as your own without giving credit. It is a serious breach of journalism ethics.",
+"w":"Proper attribution protects credibility and shows readers where facts come from.",
+"s":0,
+"r":0
+},
+{
+"id":"ce01eee62",
+"t":4,
+"q":"What does objectivity mean in journalism?",
+"a":"Objectivity means reporting facts fairly and accurately without letting personal bias distort the story. Reporters verify evidence and give relevant sides a fair hearing.",
+"w":"Public trust in news depends on fairness rather than personal opinion.",
+"s":0,
+"r":0
+},
+{
+"id":"ce4ece463",
+"t":4,
+"q":"What is the right of reply?",
+"a":"The right of reply is the principle that a person or group criticized in a media report should get a fair chance to respond. It helps ensure accuracy and balance.",
+"w":"Giving the accused party a voice prevents one-sided reporting and legal trouble.",
+"s":0,
+"r":0
+},
+{
+"id":"cb79907f6",
+"t":5,
+"q":"A TV show is watched in 150,000 households in a city with 1,000,000 TV households. What is the show's rating percentage?",
+"a":"Rating = (150,000 / 1,000,000) x 100 = 0.15 x 100 = 15%.",
+"w":"Rating measures households watching a show as a percentage of all TV households, whether their TVs are on or off.",
+"s":1,
+"r":0
+},
+{
+"id":"c5846717c",
+"t":5,
+"q":"At 8 pm, 400,000 people are watching TV and 100,000 of them watch Channel A. What is Channel A's audience share percentage?",
+"a":"Share = (100,000 / 400,000) x 100 = 0.25 x 100 = 25%.",
+"w":"Audience share compares a channel's viewers only against people currently watching TV.",
+"s":1,
+"r":0
+},
+{
+"id":"ce8a26ca9",
+"t":5,
+"q":"An online ad costs 600 euros and gets 200,000 impressions. What is the CPM (cost per 1,000 impressions) in euros?",
+"a":"First find thousands of impressions: 200,000 / 1,000 = 200. Then divide cost: 600 / 200 = 3 euros.",
+"w":"CPM lets advertisers compare the cost of reaching 1,000 views across different platforms.",
+"s":1,
+"r":0
+},
+{
+"id":"c3a1ea619",
+"t":5,
+"q":"A banner ad is shown 50,000 times and receives 1,000 clicks. What is its click-through rate (CTR) in percent?",
+"a":"CTR = (1,000 / 50,000) x 100 = (1 / 50) x 100 = 2%.",
+"w":"CTR shows what share of people who saw an online ad actually clicked it.",
+"s":1,
+"r":0
+},
+{
+"id":"ca36fb341",
+"t":5,
+"q":"A social media campaign spends 450 euros and brings 900 clicks. What is the cost per click (CPC) in euros?",
+"a":"CPC = 450 / 900 = 0.50 euros (50 cents per click).",
+"w":"CPC tells a marketer how much each website visit from an ad costs.",
+"s":1,
+"r":0
+},
+{
+"id":"cef055a96",
+"t":5,
+"q":"A newspaper charges 250 euros per quarter-page ad. How much does a company pay for 6 ads after a 10% discount?",
+"a":"Full price = 6 x 250 = 1,500 euros. Discount = 10% of 1,500 = 150 euros. Final cost = 1,500 - 150 = 1,350 euros.",
+"w":"Media outlets often give volume discounts when clients book several ads at once.",
+"s":1,
+"r":0
+},
+{
+"id":"cea94641d",
+"t":5,
+"q":"A radio station allows 12 minutes of ads per hour. How many 30-second commercials can fit into 2 hours?",
+"a":"Each minute holds two 30-second ads, so 12 minutes hold 12 x 2 = 24 ads per hour. In 2 hours, 24 x 2 = 48 commercials.",
+"w":"Broadcast stations sell airtime in fixed second slots, so converting minutes to slots is routine.",
+"s":1,
+"r":0
+},
+{
+"id":"cf9018995",
+"t":5,
+"q":"A post reaches 20,000 users and gets 600 likes, 150 comments, and 50 shares. What is the engagement rate in percent?",
+"a":"Total engagements = 600 + 150 + 50 = 800. Engagement rate = (800 / 20,000) x 100 = 4%.",
+"w":"Engagement rate shows how strongly an audience interacts with content, not just how many saw it.",
+"s":1,
+"r":0
+},
+{
+"id":"c1185889a",
+"t":5,
+"q":"A news newsletter grows from 4,000 subscribers to 5,000 subscribers in one month. What is the percentage increase?",
+"a":"Increase = 5,000 - 4,000 = 1,000. Percentage increase = (1,000 / 4,000) x 100 = 25%.",
+"w":"Always divide the change by the starting number to find percentage growth.",
+"s":1,
+"r":0
+},
+{
+"id":"cc1c7d512",
+"t":5,
+"q":"An ad agency buys 40,000 euros of TV airtime for a client and charges a 15% commission. How much is the agency's commission in euros?",
+"a":"10% of 40,000 is 4,000, and 5% is 2,000. Total commission = 4,000 + 2,000 = 6,000 euros.",
+"w":"Breaking 15% into 10% plus 5% makes percentage calculations quick without a calculator.",
+"s":1,
+"r":0
+},
+{
+"id":"c07bfa3b9",
+"t":5,
+"q":"A PR campaign has a 20,000 euro budget. It spends 45% on events, 30% on digital media, and the rest on print. How many euros go to print?",
+"a":"Events and digital take 45% + 30% = 75%, leaving 25% for print. 25% of 20,000 = 5,000 euros.",
+"w":"Budget shares must add up to 100%, so subtract known parts before multiplying.",
+"s":1,
+"r":0
+},
+{
+"id":"ca6e25d13",
+"t":5,
+"q":"A daily news bulletin had 80,000 viewers on Monday, 90,000 on Tuesday, 100,000 on Wednesday, and 130,000 on Thursday. What was the average daily viewership?",
+"a":"Total viewers = 80,000 + 90,000 + 100,000 + 130,000 = 400,000. Average = 400,000 / 4 = 100,000 viewers.",
+"w":"Averages smooth out daily ups and downs so broadcasters can track normal performance.",
+"s":1,
+"r":0
+},
+{
+"id":"c02e8c323",
+"t":5,
+"q":"A magazine sells 12,000 copies and each copy is read by an average of 4 people. What is the total readership?",
+"a":"Total readership = 12,000 x 4 = 48,000 readers.",
+"w":"Readership is higher than circulation because one printed copy is often passed along to others.",
+"s":1,
+"r":0
+},
+{
+"id":"c25cf8bab",
+"t":5,
+"q":"Out of 2,500 visitors who click a podcast ad link, 100 sign up for a free trial. What is the conversion rate in percent?",
+"a":"Conversion rate = (100 / 2,500) x 100 = 100 / 25 = 4%.",
+"w":"Conversion rate measures how well a campaign turns clicks into real actions like sign-ups or sales.",
+"s":1,
+"r":0
+}
+]
+}

@@ -1,0 +1,13 @@
+name: The consulate wrote to me
+description: Two dates that keep the timeline up to date
+labels: [timeline]
+body:
+  - type: input
+    attributes: { label: The day you registered on the portal, placeholder: 10 March 2026 }
+    validations: { required: true }
+  - type: input
+    attributes: { label: The day their email came, placeholder: 18 December 2026 }
+    validations: { required: true }
+  - type: dropdown
+    attributes: { label: Which category?, options: [Regular study visa, "PhD, scholarship or recent first class", Not sure] }
+    validations: { required: true }

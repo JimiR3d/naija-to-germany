@@ -1,0 +1,898 @@
+{
+"1": {
+"title": "Bits, bytes and number bases",
+"read": [
+"A bit is a single 0 or 1. A byte is 8 bits.",
+"n bits can hold 2^n different values. 8 bits hold 256 values (0 to 255). 2^10 = 1024.",
+"Binary is base 2. Each place is a power of 2: 128, 64, 32, 16, 8, 4, 2, 1. So 1011 = 8 + 2 + 1 = 11.",
+"Hexadecimal is base 16 with digits 0 to 9 and A to F. One hex digit is 4 bits. FF = 255.",
+"1 KB is 1024 bytes in the binary convention (what the visa test expects), or 1000 in the decimal one.",
+"Questions members got: bits in 64 bytes (64 x 8 = 512) and 50% of 1024 (512)."
+],
+"try": "Convert 13 to binary, then hex 1F to decimal. (Answers: 1101 and 31.)",
+"quiz": [
+{
+"q": "How many bits are in 64 bytes?",
+"o": [
+"256",
+"512",
+"640",
+"1024"
+],
+"a": 1,
+"x": "64 x 8 = 512."
+},
+{
+"q": "What is binary 1011 in decimal?",
+"o": [
+"9",
+"10",
+"11",
+"13"
+],
+"a": 2,
+"x": "8 + 0 + 2 + 1 = 11."
+},
+{
+"q": "How many different values can 8 bits hold?",
+"o": [
+"8",
+"128",
+"255",
+"256"
+],
+"a": 3,
+"x": "2^8 = 256 values, from 0 to 255."
+},
+{
+"q": "What is hex FF in decimal?",
+"o": [
+"15",
+"255",
+"256",
+"16"
+],
+"a": 1,
+"x": "F = 15, so 15 x 16 + 15 = 255."
+},
+{
+"q": "What is 2^10?",
+"o": [
+"1000",
+"512",
+"1024",
+"2048"
+],
+"a": 2,
+"x": "2^10 = 1024, which is why 1 KB is often 1024 bytes."
+}
+]
+},
+"2": {
+"title": "Big-O and logarithms",
+"read": [
+"Big-O describes how the work grows as the input size n grows. Constants are ignored.",
+"O(1): same time whatever n is, like reading arr[7].",
+"O(log n): halves the problem each step, like binary search. O(n): one pass over the list.",
+"O(n log n): good sorting such as merge sort. O(n^2): a loop inside a loop, like bubble sort.",
+"log2(n) is how many times you can halve n to reach 1. log2(32) = 5, log2(1024) = 10.",
+"Binary search only works on a sorted list."
+],
+"try": "How many steps does binary search need, at most, to find a name in a sorted list of 1,024 names? (About 10.)",
+"quiz": [
+{
+"q": "A function runs in O(log n). About how many steps for n = 32?",
+"o": [
+"5",
+"6",
+"16",
+"32"
+],
+"a": 0,
+"x": "log2(32) = 5. Members got exactly this question."
+},
+{
+"q": "Two nested loops over n items is usually:",
+"o": [
+"O(n)",
+"O(n log n)",
+"O(n^2)",
+"O(log n)"
+],
+"a": 2,
+"x": "n times n = n^2."
+},
+{
+"q": "Reading arr[7] from an array is:",
+"o": [
+"O(1)",
+"O(n)",
+"O(log n)",
+"O(n^2)"
+],
+"a": 0,
+"x": "Arrays jump straight to an index."
+},
+{
+"q": "Binary search needs:",
+"o": [
+"a sorted list",
+"a linked list",
+"a hash table",
+"no duplicates"
+],
+"a": 0,
+"x": "It compares with the middle and throws away half, which only works if sorted."
+},
+{
+"q": "Merge sort runs in:",
+"o": [
+"O(n)",
+"O(n log n)",
+"O(n^2)",
+"O(1)"
+],
+"a": 1,
+"x": "It splits log n times and merges n items each level."
+}
+]
+},
+"3": {
+"title": "Arrays, linked lists, stacks, queues, trees",
+"read": [
+"Array: items side by side in memory. Reading by index is O(1); inserting in the middle is O(n).",
+"Linked list: each node points to the next. Inserting at a known node is O(1); finding position k is O(n).",
+"Stack: LIFO, last in first out. push and pop. Used for undo and for function calls (the call stack).",
+"Queue: FIFO, first in first out. Used for print jobs, task scheduling and breadth-first search.",
+"Binary search tree: left child smaller, right child bigger. Search is O(log n) when the tree is balanced."
+],
+"try": "Push A, B, C onto a stack and pop twice. What is left? (A.) Do the same with a queue. (C.)",
+"quiz": [
+{
+"q": "A stack works in which order?",
+"o": [
+"FIFO",
+"LIFO",
+"random",
+"sorted"
+],
+"a": 1,
+"x": "Last in, first out, like a pile of plates."
+},
+{
+"q": "Push 1, 2, 3 onto a stack, then pop once. What comes out?",
+"o": [
+"1",
+"2",
+"3",
+"nothing"
+],
+"a": 2,
+"x": "The last item pushed comes out first."
+},
+{
+"q": "Best structure for a printer's waiting jobs:",
+"o": [
+"stack",
+"queue",
+"hash table",
+"tree"
+],
+"a": 1,
+"x": "First job sent is printed first."
+},
+{
+"q": "Reading the 500th item is fastest in:",
+"o": [
+"an array",
+"a linked list",
+"both the same",
+"a queue"
+],
+"a": 0,
+"x": "Arrays index directly; a linked list walks 500 nodes."
+},
+{
+"q": "Search in a balanced binary search tree takes about:",
+"o": [
+"O(1)",
+"O(log n)",
+"O(n)",
+"O(n^2)"
+],
+"a": 1,
+"x": "Each step goes left or right, halving what is left."
+}
+]
+},
+"4": {
+"title": "Hashing and hash tables",
+"read": [
+"A hash function maps input of any size to a fixed-size value. The same input always gives the same output.",
+"Uses: hash tables for fast lookup, checksums for file integrity, password storage, Git commit IDs.",
+"Hash table: key goes through the hash to pick a slot. Insert and lookup are O(1) on average.",
+"Collision: two keys land in the same slot. Fixed by chaining (a small list per slot) or open addressing (try the next slot).",
+"Load factor = elements / slots. 75 elements in 100 slots = 0.75. When it gets high, the table resizes.",
+"Cryptographic hashes like SHA-256 are one-way: you cannot get the input back from the hash."
+],
+"try": "A table has 200 slots and 50 items. What is the load factor? (0.25.)",
+"quiz": [
+{
+"q": "100 slots, 75 elements. What is the load factor?",
+"o": [
+"0.25",
+"0.75",
+"1.33",
+"75"
+],
+"a": 1,
+"x": "75 / 100 = 0.75. Members got this one."
+},
+{
+"q": "The same input to a hash function always gives:",
+"o": [
+"a random output",
+"the same output",
+"a longer output",
+"an error"
+],
+"a": 1,
+"x": "That is what makes lookups work."
+},
+{
+"q": "Two keys landing in the same slot is a:",
+"o": [
+"overflow",
+"collision",
+"recursion",
+"deadlock"
+],
+"a": 1,
+"x": "Handled by chaining or open addressing."
+},
+{
+"q": "Average lookup time in a hash table:",
+"o": [
+"O(1)",
+"O(log n)",
+"O(n)",
+"O(n^2)"
+],
+"a": 0,
+"x": "Go straight to the slot."
+},
+{
+"q": "Why store password hashes, not passwords?",
+"o": [
+"Login is faster",
+"If the database leaks, real passwords are not exposed",
+"It saves space",
+"HTTP requires it"
+],
+"a": 1,
+"x": "A good hash is one-way."
+}
+]
+},
+"5": {
+"title": "Procedural, object-oriented and functional programming",
+"read": [
+"Procedural: the program is a sequence of steps that change shared variables. C and Pascal.",
+"Object-oriented: data and behaviour live together in objects. Java, C#, Python.",
+"The four OOP pillars: encapsulation (hide internal state), abstraction (show only what is needed), inheritance (reuse a parent class), polymorphism (same method name, different behaviour per type).",
+"A class is the blueprint; an object is one thing built from it.",
+"Functional: build programs from functions that return values and avoid changing state (no side effects). Haskell; parts of JavaScript and Python.",
+"Members were asked the difference between procedural and functional. Say it in two sentences."
+],
+"try": "Say out loud, to each other, the difference between procedural and functional programming in under 30 seconds.",
+"quiz": [
+{
+"q": "A class is to an object as:",
+"o": [
+"a blueprint is to a house",
+"a house is to a blueprint",
+"a loop is to a variable",
+"a file is to a folder"
+],
+"a": 0,
+"x": "The class describes; the object is built."
+},
+{
+"q": "Hiding an object's data behind methods is:",
+"o": [
+"inheritance",
+"encapsulation",
+"polymorphism",
+"recursion"
+],
+"a": 1,
+"x": "Outside code uses methods, not the raw data."
+},
+{
+"q": "A Dog class reusing code from an Animal class is:",
+"o": [
+"inheritance",
+"abstraction",
+"compilation",
+"hashing"
+],
+"a": 0,
+"x": "Dog inherits from Animal."
+},
+{
+"q": "Functional programming tries to avoid:",
+"o": [
+"functions",
+"side effects",
+"variable names",
+"loops written in English"
+],
+"a": 1,
+"x": "Functions return values instead of changing shared state."
+},
+{
+"q": "C is mainly:",
+"o": [
+"functional",
+"procedural",
+"purely object-oriented",
+"a markup language"
+],
+"a": 1,
+"x": "C programs are step-by-step procedures."
+}
+]
+},
+"6": {
+"title": "Review: week 1 mixed quiz",
+"read": [
+"No new topic today. Skim days 1 to 5, then take the mixed quiz.",
+"The visa test also has quick arithmetic. Practise without a calculator: 15 x 6, 64 + 8, percentages of 1024."
+],
+"try": "Each of you writes three questions for the other from this week's topics.",
+"quiz": [
+{
+"q": "15 x 6 =",
+"o": [
+"80",
+"90",
+"96",
+"106"
+],
+"a": 1,
+"x": "Members got this one."
+},
+{
+"q": "64 + 8 =",
+"o": [
+"70",
+"72",
+"74",
+"78"
+],
+"a": 1,
+"x": "Members got this one."
+},
+{
+"q": "2 MB downloads in 5 seconds. How much in 10 seconds?",
+"o": [
+"2 MB",
+"4 MB",
+"5 MB",
+"10 MB"
+],
+"a": 1,
+"x": "Double the time, double the data."
+},
+{
+"q": "Queue order:",
+"o": [
+"LIFO",
+"FIFO",
+"random",
+"sorted"
+],
+"a": 1,
+"x": "First in, first out."
+},
+{
+"q": "Binary 1111 =",
+"o": [
+"14",
+"15",
+"16",
+"17"
+],
+"a": 1,
+"x": "8 + 4 + 2 + 1."
+},
+{
+"q": "Hash table average lookup:",
+"o": [
+"O(1)",
+"O(n)",
+"O(log n)",
+"O(n^2)"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Bubble sort, worst case:",
+"o": [
+"O(n)",
+"O(n log n)",
+"O(n^2)",
+"O(1)"
+],
+"a": 2,
+"x": "A loop inside a loop."
+},
+{
+"q": "Polymorphism means:",
+"o": [
+"one method name behaving differently per type",
+"hiding data",
+"copying a class",
+"running two threads"
+],
+"a": 0,
+"x": ""
+}
+]
+},
+"8": {
+"title": "Version control and Git",
+"read": [
+"Version control records changes to files over time, so you can see history, go back, work on branches and merge work from several people.",
+"Git is distributed: every copy has the full history. GitHub and GitLab host repositories online.",
+"Commit: a saved snapshot with a message. Branch: a separate line of work. Merge: bring a branch back in.",
+"Pull request: ask for your branch to be reviewed and merged.",
+"Merge conflict: two people changed the same lines, so a person must choose the result.",
+"Everyday commands: git clone, git status, git add, git commit -m, git log, git switch, git merge, git pull, git push."
+],
+"try": "Answer the member question 'What is version control, and what is it used for?' in two sentences.",
+"quiz": [
+{
+"q": "Version control is mainly for:",
+"o": [
+"tracking changes and working together",
+"compiling code",
+"storing passwords",
+"speeding up the internet"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "A saved snapshot of changes with a message is a:",
+"o": [
+"branch",
+"commit",
+"clone",
+"fork"
+],
+"a": 1,
+"x": ""
+},
+{
+"q": "Copying a remote repository to your computer:",
+"o": [
+"git clone",
+"git commit",
+"git merge",
+"git init"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Two people edited the same line and Git can't decide:",
+"o": [
+"merge conflict",
+"deadlock",
+"collision",
+"stack overflow"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Asking for your branch to be reviewed and merged on GitHub:",
+"o": [
+"pull request",
+"push request",
+"commit request",
+"issue"
+],
+"a": 0,
+"x": ""
+}
+]
+},
+"9": {
+"title": "Processes, threads and concurrency",
+"read": [
+"Process: a running program with its own memory. Thread: a smaller unit inside a process; threads share the process's memory.",
+"Concurrency: handling several tasks in overlapping time, for example by switching between them.",
+"Parallelism: tasks running at the same instant on several CPU cores.",
+"Race condition: the result depends on timing when threads touch shared data. Fix it with a lock (mutex).",
+"Deadlock: two threads each hold something the other needs, so both wait forever.",
+"async and await let one thread juggle many waiting tasks, such as network calls."
+],
+"try": "Explain concurrency vs parallelism with a kitchen example: one cook switching pots vs two cooks.",
+"quiz": [
+{
+"q": "Threads in the same process share:",
+"o": [
+"memory",
+"nothing",
+"clock speed",
+"their own copy of everything"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Running at the same instant on many cores is:",
+"o": [
+"concurrency",
+"parallelism",
+"recursion",
+"polling"
+],
+"a": 1,
+"x": ""
+},
+{
+"q": "Two threads each waiting for a lock the other holds:",
+"o": [
+"race condition",
+"deadlock",
+"overflow",
+"garbage collection"
+],
+"a": 1,
+"x": ""
+},
+{
+"q": "A common fix for a race condition:",
+"o": [
+"a lock (mutex)",
+"more RAM",
+"a bigger disk",
+"recursion"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "A running program with its own memory space:",
+"o": [
+"thread",
+"process",
+"function",
+"compiler"
+],
+"a": 1,
+"x": ""
+}
+]
+},
+"10": {
+"title": "Databases and SQL",
+"read": [
+"A relational database stores data in tables of rows and columns. SQL reads and changes it: SELECT, INSERT, UPDATE, DELETE.",
+"Primary key: a unique ID for each row. Foreign key: a column pointing to another table's primary key.",
+"JOIN combines rows from two tables on a related column.",
+"Normalisation splits data into tables so nothing is repeated.",
+"ACID: Atomicity (all or nothing), Consistency, Isolation, Durability.",
+"An index makes lookups faster but takes space and slows writes a little."
+],
+"try": "Write the SQL to get every student's name from a table called students. (SELECT name FROM students;)",
+"quiz": [
+{
+"q": "SQL keyword to read data:",
+"o": [
+"SELECT",
+"INSERT",
+"UPDATE",
+"DROP"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "A column that uniquely identifies each row:",
+"o": [
+"foreign key",
+"primary key",
+"index",
+"view"
+],
+"a": 1,
+"x": ""
+},
+{
+"q": "The A in ACID stands for:",
+"o": [
+"Availability",
+"Atomicity",
+"Accuracy",
+"Authentication"
+],
+"a": 1,
+"x": ""
+},
+{
+"q": "Combining rows from two tables on a related column:",
+"o": [
+"JOIN",
+"MERGE",
+"SPLIT",
+"SORT"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "An index mainly makes:",
+"o": [
+"lookups faster",
+"tables smaller",
+"writes faster",
+"backups unnecessary"
+],
+"a": 0,
+"x": ""
+}
+]
+},
+"11": {
+"title": "Networks and the web",
+"read": [
+"An IP address identifies a device. IPv4 is 32 bits (like 192.168.1.1); IPv6 is 128 bits.",
+"DNS turns names like goethe.de into IP addresses.",
+"TCP: reliable and in order (web, email). UDP: faster, no guarantee (video calls, games).",
+"HTTP is the web's request and response protocol. HTTPS adds TLS encryption.",
+"Status codes: 200 OK, 301 moved, 404 not found, 500 server error.",
+"OSI has 7 layers. IP is the network layer; TCP and UDP are the transport layer."
+],
+"try": "Trace what happens when you type goethe.de into a browser, in five steps.",
+"quiz": [
+{
+"q": "DNS:",
+"o": [
+"turns domain names into IP addresses",
+"encrypts traffic",
+"stores files",
+"assigns MAC addresses"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Reliable, ordered delivery:",
+"o": [
+"TCP",
+"UDP",
+"DNS",
+"HTML"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "HTTP 404 means:",
+"o": [
+"OK",
+"Not found",
+"Server error",
+"Redirect"
+],
+"a": 1,
+"x": ""
+},
+{
+"q": "An IPv4 address is:",
+"o": [
+"32 bits",
+"64 bits",
+"128 bits",
+"8 bits"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "HTTPS adds to HTTP:",
+"o": [
+"encryption (TLS)",
+"speed",
+"UDP",
+"no need for a domain"
+],
+"a": 0,
+"x": ""
+}
+]
+},
+"12": {
+"title": "Operating systems, memory and compilers",
+"read": [
+"The operating system manages processes, memory, files and hardware.",
+"RAM is fast and temporary (lost at power off). SSDs and disks are slower and permanent. CPU cache is the smallest and fastest.",
+"Virtual memory uses the disk to extend RAM, in pages.",
+"A compiler turns the whole program into machine code before it runs (C, Go). An interpreter runs it step by step (Python).",
+"Stack memory holds function calls and local variables. Recursion with no base case ends in a stack overflow.",
+"Garbage collection frees memory nobody uses any more (Java, Python, JavaScript)."
+],
+"try": "Rank from fastest to slowest: RAM, SSD, CPU cache, hard disk.",
+"quiz": [
+{
+"q": "Lost when the power goes off:",
+"o": [
+"RAM",
+"SSD",
+"hard disk",
+"USB drive"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Translates the whole program before it runs:",
+"o": [
+"compiler",
+"interpreter",
+"debugger",
+"browser"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Recursion with no base case usually ends in:",
+"o": [
+"stack overflow",
+"deadlock",
+"404",
+"merge conflict"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Freeing memory nobody uses any more, automatically:",
+"o": [
+"garbage collection",
+"paging",
+"caching",
+"hashing"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Fastest memory:",
+"o": [
+"CPU cache",
+"RAM",
+"SSD",
+"hard disk"
+],
+"a": 0,
+"x": ""
+}
+]
+},
+"13": {
+"title": "Mock visa test",
+"read": [
+"Nine questions, the kind members reported. Answer each in your head first, then pick.",
+"Not in the quiz but asked in real tests: 'Name one course from your bachelor's and the lecturer who taught it.' Write yours on the Visa test page, with a second one just in case, and learn it by heart."
+],
+"try": "Time yourself: 9 questions in 10 minutes. Then say your course and lecturer out loud.",
+"quiz": [
+{
+"q": "Procedural vs functional programming:",
+"o": [
+"Procedural changes shared state step by step; functional uses functions that return values without side effects",
+"They are the same",
+"Functional has no functions",
+"Procedural is only for websites"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "A hash function:",
+"o": [
+"maps any input to a fixed-size value, same input same output",
+"sorts a list",
+"encrypts and decrypts",
+"compresses images"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Concurrency is:",
+"o": [
+"making progress on several tasks in overlapping time",
+"one task at a time, never switching",
+"only possible with 2 CPUs",
+"a database lock"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Version control is used to:",
+"o": [
+"track changes and collaborate",
+"speed up code",
+"test hardware",
+"store backups only"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "100 slots, 75 elements. Load factor?",
+"o": [
+"0.75",
+"0.25",
+"1.33",
+"7.5"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "Bits in 64 bytes?",
+"o": [
+"512",
+"256",
+"640",
+"128"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "O(log n), n = 32. About how many steps?",
+"o": [
+"5",
+"32",
+"16",
+"6"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "50% of 1024?",
+"o": [
+"512",
+"502",
+"524",
+"256"
+],
+"a": 0,
+"x": ""
+},
+{
+"q": "2 MB in 5 seconds. How much in 10 seconds?",
+"o": [
+"4 MB",
+"2 MB",
+"10 MB",
+"5 MB"
+],
+"a": 0,
+"x": ""
+}
+]
+}
+}

@@ -1,0 +1,417 @@
+{
+"label":"Civil engineering, building and architecture",
+"topics":[
+"Mechanics and Loads",
+"Foundations and Soil",
+"Concrete and Structures",
+"Surveying and Drawings",
+"Roads and Water Supply"
+],
+"cards":[
+{
+"id":"c9e087af1",
+"t":1,
+"q":"What are the main types of foundation and their definitions?",
+"a":"Foundations are grouped into shallow and deep foundations. Shallow foundations (strip, pad, and raft) spread building loads to strong soil near the surface. Deep foundations (piles and piers) carry loads through weak upper soil down to a strong layer or bedrock.",
+"w":"Soil strength and building weight decide whether loads can rest near the surface or must go deep.",
+"s":0,
+"r":1
+},
+{
+"id":"cf5bd2e39",
+"t":2,
+"q":"Why is steel reinforcement added to concrete?",
+"a":"Concrete is strong in compression (squeezing) but very weak in tension (pulling). Steel bars are added to carry the tensile forces and stop the concrete from cracking or snapping under load.",
+"w":"Steel and concrete also expand at nearly the same rate when heated, so they stay bonded together.",
+"s":0,
+"r":1
+},
+{
+"id":"c0745ec59",
+"t":0,
+"q":"What is centrifugal force?",
+"a":"Centrifugal force is the apparent outward force felt by a body moving in a curved or circular path. It pushes away from the center of the curve, as felt by a car turning a sharp bend.",
+"w":"Highway engineers bank curved roads to counter this outward push and keep vehicles from skidding.",
+"s":0,
+"r":1
+},
+{
+"id":"c602b508a",
+"t":0,
+"q":"Define stress and strain, and state how they differ.",
+"a":"Stress is the internal force per unit area inside a material (Stress = Force / Area, in N/m^2 or Pa). Strain is the change in length divided by the original length (Strain = dL / L). Stress has units of pressure, while strain is a pure ratio with no units.",
+"w":"Stress measures how hard a material is loaded, while strain measures how much it stretches or shortens.",
+"s":0,
+"r":1
+},
+{
+"id":"ce24a638b",
+"t":0,
+"q":"What is the difference between dead load and live load?",
+"a":"Dead load is the permanent, fixed weight of the structure itself, such as walls, slabs, beams, and roofs. Live load is the temporary, moving weight on the structure, such as people, furniture, and vehicles.",
+"w":"Engineers separate them because live loads change over time and need higher safety factors in design.",
+"s":0,
+"r":1
+},
+{
+"id":"c2cb56e95",
+"t":0,
+"q":"What is force?",
+"a":"Force is a push or pull acting on a body that changes or tends to change its state of rest or motion. It is a vector quantity with both size and direction, measured in newtons (N).",
+"w":"Every structural design starts by finding all forces acting on a building so it stays in balance.",
+"s":0,
+"r":1
+},
+{
+"id":"c87e8c004",
+"t":0,
+"q":"State the formula for force and define each term.",
+"a":"The formula is F = m x a, where F is force in newtons (N), m is mass in kilograms (kg), and a is acceleration in m/s^2. It comes from Newton's second law of motion.",
+"w":"Using W = m x g with gravity converts a building's mass into downward weight force.",
+"s":0,
+"r":1
+},
+{
+"id":"cff9f5e75",
+"t":0,
+"q":"A pressure of 50 N/m^2 acts on a floor area of 4 m^2. Find the force.",
+"a":"Force = Pressure x Area = 50 x 4 = 200 N.",
+"w":"Since pressure is force spread over an area, multiplying by area gives back the total force.",
+"s":1,
+"r":1
+},
+{
+"id":"c0872dcb2",
+"t":0,
+"q":"A steel rod of original length 200 cm stretches by 2 cm under load. Find the strain.",
+"a":"Strain = Increase in length / Original length = 2 / 200 = 0.01 (no unit).",
+"w":"Both lengths must be in the same unit so the units cancel out cleanly.",
+"s":1,
+"r":1
+},
+{
+"id":"c9b622c71",
+"t":0,
+"q":"A force of 120 N pushes a loaded wheelbarrow 5 m along level ground. Find the work done.",
+"a":"Work done = Force x Distance = 120 x 5 = 600 J (joules).",
+"w":"Work is only done when a force moves an object in the direction of the force.",
+"s":1,
+"r":1
+},
+{
+"id":"cb80b1a98",
+"t":0,
+"q":"A column carries a load of 400 kN on a cross-sectional area of 0.2 m^2. Find the stress in kN/m^2.",
+"a":"Stress = Force / Area = 400 / 0.2 = 2000 kN/m^2.",
+"w":"A smaller cross-sectional area concentrates the same load into a much higher stress.",
+"s":1,
+"r":0
+},
+{
+"id":"ce70a8001",
+"t":0,
+"q":"A steel bar has a stress of 200 N/mm^2 and a strain of 0.001. Find Young's modulus in N/mm^2.",
+"a":"Young's modulus E = Stress / Strain = 200 / 0.001 = 200000 N/mm^2.",
+"w":"Young's modulus measures stiffness: a higher value means less stretching under the same load.",
+"s":1,
+"r":0
+},
+{
+"id":"c53377340",
+"t":0,
+"q":"A concrete block of mass 25 kg accelerates at 4 m/s^2. Find the force acting on it.",
+"a":"Force = Mass x Acceleration = 25 x 4 = 100 N.",
+"w":"Multiplying kilograms by m/s^2 gives force directly in newtons.",
+"s":1,
+"r":0
+},
+{
+"id":"c3656721e",
+"t":0,
+"q":"A simply supported beam of length 6 m carries a 40 kN point load at its midpoint. Find each support reaction.",
+"a":"Because the load is at the center, each support takes half: 40 / 2 = 20 kN.",
+"w":"A symmetric load on a symmetric beam splits equally between the two supports.",
+"s":1,
+"r":0
+},
+{
+"id":"cbfb051fc",
+"t":1,
+"q":"A column load of 600 kN rests on soil with a safe bearing capacity of 150 kN/m^2. Find the minimum footing area.",
+"a":"Minimum area = Load / Bearing capacity = 600 / 150 = 4 m^2 (for example, a 2 m by 2 m pad).",
+"w":"Spreading the column load over a wider footing keeps ground pressure within safe limits.",
+"s":1,
+"r":0
+},
+{
+"id":"c7722a4db",
+"t":2,
+"q":"A rectangular concrete slab is 5 m long, 4 m wide, and 0.2 m thick. Find its volume in m^3.",
+"a":"Volume = Length x Width x Thickness = 5 x 4 x 0.2 = 4 m^3.",
+"w":"Always convert thickness from millimeters to meters before multiplying to get cubic meters.",
+"s":1,
+"r":0
+},
+{
+"id":"cee2c6dc0",
+"t":2,
+"q":"A 1:2:4 concrete mix (cement:sand:aggregate) has a total dry volume of 14 m^3. Find the volume of cement needed.",
+"a":"Total ratio parts = 1 + 2 + 4 = 7. Cement volume = (1 / 7) x 14 = 2 m^3.",
+"w":"Divide the total volume by the sum of the ratio parts, then multiply by the part for each material.",
+"s":1,
+"r":0
+},
+{
+"id":"c13dd209f",
+"t":2,
+"q":"A concrete mix uses a water-cement ratio of 0.5 with 50 kg of cement. How many kilograms of water are needed?",
+"a":"Water = Water-cement ratio x Cement mass = 0.5 x 50 = 25 kg (which equals 25 liters of water).",
+"w":"Because 1 liter of water weighs 1 kg, the mass in kg directly gives the liters to measure on site.",
+"s":1,
+"r":0
+},
+{
+"id":"cc22109c0",
+"t":3,
+"q":"On a 1:100 architectural floor plan, a room measures 6 cm long. What is the real length in meters?",
+"a":"Real length = 6 cm x 100 = 600 cm. Divide by 100 to convert to meters: 600 / 100 = 6 m.",
+"w":"At a 1:100 scale, every 1 cm on the drawing equals 1 m on site.",
+"s":1,
+"r":0
+},
+{
+"id":"c8a41157b",
+"t":3,
+"q":"A rectangular building plot is 30 m long and 15 m wide. Find its area in m^2.",
+"a":"Area = Length x Width = 30 x 15 = 450 m^2.",
+"w":"Plot area is needed to check building coverage, setbacks, and site clearing costs.",
+"s":1,
+"r":0
+},
+{
+"id":"c430a303e",
+"t":4,
+"q":"A road rises by 6 m over a horizontal distance of 200 m. Find its gradient as a percentage.",
+"a":"Gradient = (Rise / Run) x 100 = (6 / 200) x 100 = 3%.",
+"w":"Road gradients are kept gentle so heavy trucks can climb safely and rainwater drains without erosion.",
+"s":1,
+"r":0
+},
+{
+"id":"c980670a5",
+"t":0,
+"q":"What is Hooke's law?",
+"a":"Hooke's law states that within the elastic limit, stress is directly proportional to strain (and extension is proportional to load). When the load is removed, the material returns to its original shape.",
+"w":"Normal building structures are designed to stay in this elastic range so they do not bend permanently.",
+"s":0,
+"r":0
+},
+{
+"id":"cb8b2e57e",
+"t":0,
+"q":"What is the difference between shear force and bending moment in a beam?",
+"a":"Shear force is the internal force that tries to slice a beam straight across. Bending moment is the internal turning effect that tries to bend or sag the beam.",
+"w":"Main longitudinal steel bars resist bending, while stirrups (links) resist shear.",
+"s":0,
+"r":0
+},
+{
+"id":"c2b025182",
+"t":1,
+"q":"What is the bearing capacity of soil?",
+"a":"Bearing capacity is the maximum load per unit area that soil can safely support without failing or sinking too much. It is usually measured in kN/m^2.",
+"w":"If foundation pressure exceeds soil bearing capacity, the building can tilt, crack, or collapse.",
+"s":0,
+"r":0
+},
+{
+"id":"c3c738e0a",
+"t":1,
+"q":"When is a raft (mat) foundation used?",
+"a":"A raft foundation is one large reinforced concrete slab under the entire building footprint. It is used when soil is weak or column loads are so close and heavy that individual footings would overlap.",
+"w":"Supporting the whole building on one slab reduces uneven settlement between columns.",
+"s":0,
+"r":0
+},
+{
+"id":"cd1deadb0",
+"t":1,
+"q":"What is soil compaction and why is it done?",
+"a":"Soil compaction is pressing soil with rollers or rammers to push out air and pack particles tightly together. It increases soil strength and reduces future sinking under roads and buildings.",
+"w":"Loose fill settles over time and cracks slabs or pavements built on top of it.",
+"s":0,
+"r":0
+},
+{
+"id":"c22235188",
+"t":1,
+"q":"What is the difference between compaction and consolidation of soil?",
+"a":"Compaction is the fast removal of air from soil using mechanical force. Consolidation is the slow squeezing out of water from saturated clay under a steady load over months or years.",
+"w":"Buildings on clay can keep settling long after construction because water leaves tiny clay pores slowly.",
+"s":0,
+"r":0
+},
+{
+"id":"c08064f35",
+"t":1,
+"q":"What is the difference between cohesive and cohesionless soils?",
+"a":"Cohesive soils, like clay, have very fine particles that stick together when wet and hold water. Cohesionless soils, like sand and gravel, have coarse grains that do not stick together and drain water quickly.",
+"w":"Sand settles quickly and drains well, while clay can shrink, swell, and settle slowly.",
+"s":0,
+"r":0
+},
+{
+"id":"c5052d587",
+"t":1,
+"q":"What is a geotechnical soil investigation?",
+"a":"A soil investigation tests soil layers and groundwater level on a site using boreholes, trial pits, and lab tests before design starts. It tells the engineer the bearing capacity and the safest foundation type.",
+"w":"Skipping soil tests is one of the main causes of wall cracks and building collapse.",
+"s":0,
+"r":0
+},
+{
+"id":"c3103ca60",
+"t":2,
+"q":"What are the main ingredients of concrete and their roles?",
+"a":"Concrete is made of cement, fine aggregate (sand), coarse aggregate (gravel or crushed stone), and water. Cement and water form a paste that hardens and binds the sand and stone into a solid rock-like mass.",
+"w":"Aggregates give bulk and strength while keeping the mix affordable and reducing shrinkage.",
+"s":0,
+"r":0
+},
+{
+"id":"cfec04538",
+"t":2,
+"q":"What is curing of concrete and why is it important?",
+"a":"Curing is keeping freshly cast concrete moist and at a suitable temperature for at least 7 to 14 days so cement hydration can continue. Proper curing builds full strength and prevents surface cracks.",
+"w":"If concrete dries out too fast in hot sun, the chemical reaction stops and the concrete stays weak.",
+"s":0,
+"r":0
+},
+{
+"id":"c1b6f22c0",
+"t":2,
+"q":"What is the slump test used for?",
+"a":"The slump test measures the workability and consistency of fresh concrete on site using a standard metal cone. When the cone is lifted, the drop in height shows how wet or stiff the mix is.",
+"w":"A quick slump check ensures the mix can flow around steel bars without having too much water.",
+"s":0,
+"r":0
+},
+{
+"id":"cf2ca0ad8",
+"t":2,
+"q":"What is concrete cover and why is it needed?",
+"a":"Concrete cover is the thickness of concrete between the outer surface and the nearest steel bar. It protects the steel from rusting and from heat during a fire.",
+"w":"Rusted steel expands and cracks the surrounding concrete, which weakens the structure.",
+"s":0,
+"r":0
+},
+{
+"id":"ce3388fa4",
+"t":2,
+"q":"What is the difference between a slab, a beam, and a column?",
+"a":"A slab is a flat horizontal element forming floors and roofs. A beam is a horizontal member that carries slab loads across a span, and a column is a vertical member that carries beam loads down to the foundation.",
+"w":"This load path from slab to beam to column to foundation is how most framed buildings stand.",
+"s":0,
+"r":0
+},
+{
+"id":"caf7127fd",
+"t":2,
+"q":"What is formwork (shuttering) in construction?",
+"a":"Formwork is the temporary mold made of timber, plywood, or steel that holds fresh concrete in shape until it hardens. It is removed only after the concrete has gained enough strength to support itself.",
+"w":"Well-braced formwork stops wet concrete from bulging or collapsing during pouring.",
+"s":0,
+"r":0
+},
+{
+"id":"c964522c8",
+"t":2,
+"q":"What is the difference between a load-bearing wall and a partition wall?",
+"a":"A load-bearing wall supports the weight of floors or roofs above it and transfers that load to the foundation. A partition wall only divides interior spaces and carries only its own weight.",
+"w":"You can remove a partition wall during renovation, but removing a load-bearing wall can collapse the floor above.",
+"s":0,
+"r":0
+},
+{
+"id":"cf5c3ad51",
+"t":3,
+"q":"What is leveling in surveying and what is a benchmark?",
+"a":"Leveling is measuring height differences between points on the ground using a level instrument and a leveling staff. A benchmark is a fixed reference point with a known height above sea level.",
+"w":"Accurate levels make sure floors are flat and drains slope in the right direction.",
+"s":0,
+"r":0
+},
+{
+"id":"c0c2cbe43",
+"t":3,
+"q":"What is a contour line on a topographic map?",
+"a":"A contour line joins points of equal elevation above sea level on a map. Closely spaced contours show a steep slope, while widely spaced contours show flat or gentle ground.",
+"w":"Engineers use contours to pick road routes, plan drainage, and estimate cut and fill earthworks.",
+"s":0,
+"r":0
+},
+{
+"id":"c042899ae",
+"t":3,
+"q":"What is the difference between a floor plan, an elevation, and a section drawing?",
+"a":"A floor plan is a horizontal cut view looking down to show room layouts and walls. An elevation shows the flat outside face of a building, and a section shows a vertical cut through the building to reveal heights and internal layers.",
+"w":"Together, these three drawings give builders all the horizontal and vertical dimensions needed on site.",
+"s":0,
+"r":0
+},
+{
+"id":"ccf0cae8b",
+"t":3,
+"q":"What is a bill of quantities (BOQ)?",
+"a":"A bill of quantities is a detailed list of all materials, labor, and work items needed for a project, along with their measured quantities. Contractors put unit prices on each item to prepare a tender bid.",
+"w":"A BOQ lets clients compare contractor bids fairly on the exact same scope of work.",
+"s":0,
+"r":0
+},
+{
+"id":"cc4543c46",
+"t":4,
+"q":"What is the difference between flexible and rigid pavements?",
+"a":"A flexible pavement uses asphalt (bitumen) over compacted gravel layers and spreads wheel loads downward through the layers. A rigid pavement uses a concrete slab that carries wheel loads across a wider area by slab bending.",
+"w":"Asphalt is cheaper to build and patch, while concrete lasts longer under very heavy traffic.",
+"s":0,
+"r":0
+},
+{
+"id":"c369b1e2f",
+"t":4,
+"q":"What is camber (crossfall) on a road and why is it provided?",
+"a":"Camber is the slight upward slope from the edges of a road toward its center crown. It drains rainwater quickly off the road surface into side gutters.",
+"w":"Standing water weakens road layers, causes potholes, and makes vehicles skid.",
+"s":0,
+"r":0
+},
+{
+"id":"c4c8d1e4d",
+"t":4,
+"q":"What is superelevation on a highway curve?",
+"a":"Superelevation is raising the outer edge of a curved road higher than the inner edge. It tilts vehicles slightly inward to counter outward centrifugal force and prevent skidding.",
+"w":"Banking the curve lets vehicles turn safely at normal highway speeds.",
+"s":0,
+"r":0
+},
+{
+"id":"cb8b6ce59",
+"t":4,
+"q":"What are the main stages of conventional drinking water treatment?",
+"a":"The main stages are screening, coagulation and flocculation, sedimentation, filtration, and disinfection (usually with chlorine). Together they remove debris, cloudiness, and harmful germs.",
+"w":"Each stage removes smaller impurities until the water is clear and safe to drink.",
+"s":0,
+"r":0
+},
+{
+"id":"c4c9bf62b",
+"t":4,
+"q":"What is the difference between a storm drain and a sanitary sewer?",
+"a":"A storm drain carries rainwater runoff from roofs and streets to rivers or drainage channels. A sanitary sewer carries wastewater from toilets, sinks, and kitchens to a treatment plant or septic tank.",
+"w":"Keeping them separate stops heavy rain from flooding sewage systems and causing untreated overflows.",
+"s":0,
+"r":0
+}
+]
+}

@@ -1,0 +1,417 @@
+{
+"label":"Business, management and marketing",
+"topics":[
+"Management & Leadership",
+"Strategy & Planning",
+"Marketing",
+"Finance & Ratios",
+"Operations & HR"
+],
+"cards":[
+{
+"id":"ce91de225",
+"t":0,
+"q":"What is management, and what is macro management?",
+"a":"Management is planning, organising, leading, and controlling people and resources to reach a goal. Macro management is a hands-off style where a manager sets big targets and lets staff decide how to do the daily work.",
+"w":"It connects general management to a big-picture, trust-based style of managing staff.",
+"s":0,
+"r":1
+},
+{
+"id":"ca6128637",
+"t":3,
+"q":"How does budgeting help an organisation?",
+"a":"Budgeting plans how money will be earned and spent over a set period. It helps managers allocate resources, control costs, and compare actual results with planned targets.",
+"w":"A budget turns company plans into clear financial limits.",
+"s":0,
+"r":1
+},
+{
+"id":"cced1f3d2",
+"t":1,
+"q":"What is SWOT analysis?",
+"a":"SWOT analysis is a planning tool that lists internal Strengths and Weaknesses alongside external Opportunities and Threats. Managers use it to match company abilities to market conditions before setting a strategy.",
+"w":"It puts inside factors and outside factors on one simple grid.",
+"s":0,
+"r":1
+},
+{
+"id":"c64068f3d",
+"t":3,
+"q":"What is return on investment (ROI)?",
+"a":"Return on investment measures how much profit an investment makes compared to its cost, expressed as a percentage. The formula is (Net Profit / Cost of Investment) x 100.",
+"w":"ROI lets managers compare different projects on the same percentage scale.",
+"s":0,
+"r":1
+},
+{
+"id":"c2b9c90ee",
+"t":4,
+"q":"What is a supply chain?",
+"a":"A supply chain is the full network of suppliers, factories, warehouses, transport, and retailers that turns raw materials into finished goods for customers. It covers the flow of goods, money, and information.",
+"w":"Any delay or extra cost in the chain affects final price and delivery speed.",
+"s":0,
+"r":1
+},
+{
+"id":"c97af7de3",
+"t":0,
+"q":"What is the difference between leadership and management?",
+"a":"Management focuses on planning, organising, and keeping daily work on track through budgets and processes. Leadership focuses on setting a vision, inspiring people, and guiding change.",
+"w":"Managers run systems and tasks, while leaders align and motivate people.",
+"s":0,
+"r":1
+},
+{
+"id":"ca2afcad9",
+"t":3,
+"q":"What is the difference between profit and revenue?",
+"a":"Revenue is the total money a business earns from sales before subtracting any costs. Profit is the money left over after all expenses are deducted from revenue.",
+"w":"High sales revenue does not guarantee profit if costs are even higher.",
+"s":0,
+"r":1
+},
+{
+"id":"cf5dc3ab7",
+"t":3,
+"q":"A firm has current assets of 80,000 and current liabilities of 50,000. What is its working capital?",
+"a":"Working Capital = Current Assets - Current Liabilities. 80,000 - 50,000 = 30,000.",
+"w":"Positive working capital shows the firm can pay its short-term bills.",
+"s":1,
+"r":1
+},
+{
+"id":"c9330e821",
+"t":4,
+"q":"What are economies of scale?",
+"a":"Economies of scale occur when the average cost per unit falls as a business produces more output. Fixed costs are spread over more units, and bulk buying lowers input prices.",
+"w":"Larger production runs make each individual unit cheaper to produce.",
+"s":0,
+"r":1
+},
+{
+"id":"ceede3880",
+"t":3,
+"q":"What is working capital?",
+"a":"Working capital is the money available to run a business day to day. It equals current assets minus current liabilities and measures short-term liquidity.",
+"w":"Without enough working capital, even a profitable business can run out of cash.",
+"s":0,
+"r":1
+},
+{
+"id":"cdc65d855",
+"t":2,
+"q":"What is market segmentation?",
+"a":"Market segmentation is dividing a broad market into smaller groups of buyers with shared traits or needs, such as age, income, location, or buying habits. It helps firms tailor products and promotions to each group.",
+"w":"Targeting one clear group works better than sending one generic message to everyone.",
+"s":0,
+"r":1
+},
+{
+"id":"ccccc7168",
+"t":0,
+"q":"What are the four main functions of management?",
+"a":"The four functions are planning, organising, leading, and controlling (POLC). Managers set goals, arrange resources, guide staff, and check performance against targets.",
+"w":"POLC is the standard framework for describing what managers do every day.",
+"s":0,
+"r":0
+},
+{
+"id":"c71c83e65",
+"t":0,
+"q":"What is span of control?",
+"a":"Span of control is the number of subordinates who report directly to one manager. A wide span means a flatter structure with more independence, while a narrow span allows closer supervision.",
+"w":"It shapes how tall an organisation is and how fast decisions move.",
+"s":0,
+"r":0
+},
+{
+"id":"ca8281def",
+"t":0,
+"q":"What is delegation in management?",
+"a":"Delegation is assigning a task and the authority to complete it to a subordinate. The manager still keeps final accountability for the outcome.",
+"w":"Good delegation frees managers for strategic work and builds staff skills.",
+"s":0,
+"r":0
+},
+{
+"id":"caf7e923c",
+"t":0,
+"q":"What are the three classic leadership styles?",
+"a":"Autocratic leaders make decisions alone, democratic leaders involve the team, and laissez-faire leaders let staff work with minimal direction. Each style fits different situations and team skill levels.",
+"w":"Strong leaders match their style to urgency and team experience.",
+"s":0,
+"r":0
+},
+{
+"id":"c97f5a044",
+"t":0,
+"q":"What is Maslow's hierarchy of needs?",
+"a":"Maslow's theory states that people are motivated by five levels of needs: physiological, safety, social, esteem, and self-actualisation. Lower basic needs must mostly be met before higher needs drive behaviour.",
+"w":"Managers use it to see that pay alone is not enough once basic needs are met.",
+"s":0,
+"r":0
+},
+{
+"id":"c0998c511",
+"t":1,
+"q":"What is PESTLE analysis?",
+"a":"PESTLE analysis examines six external factors affecting a business: Political, Economic, Social, Technological, Legal, and Environmental. Firms use it to spot macro risks and opportunities.",
+"w":"It helps managers scan the wider environment outside the company's control.",
+"s":0,
+"r":0
+},
+{
+"id":"cfb49e5da",
+"t":1,
+"q":"What are SMART objectives?",
+"a":"SMART stands for Specific, Measurable, Achievable, Relevant, and Time-bound. Writing goals this way makes progress easy to track and evaluate.",
+"w":"Clear targets prevent vague plans that teams cannot measure.",
+"s":0,
+"r":0
+},
+{
+"id":"c2df6e8e0",
+"t":1,
+"q":"What is Porter's Five Forces model?",
+"a":"Porter's Five Forces analyses industry competition using five pressures: rivalry among firms, threat of new entrants, threat of substitutes, buyer power, and supplier power. It shows how profitable an industry is likely to be.",
+"w":"Stronger forces push prices down or costs up, squeezing industry profits.",
+"s":0,
+"r":0
+},
+{
+"id":"c07cb7fc5",
+"t":1,
+"q":"What is competitive advantage?",
+"a":"Competitive advantage is a factor that lets a firm outperform rivals, usually through lower costs (cost leadership) or unique value (differentiation). It helps the firm win customers and earn higher profits.",
+"w":"Without an advantage, a business has to compete on price alone.",
+"s":0,
+"r":0
+},
+{
+"id":"c24c63a89",
+"t":1,
+"q":"What is an entrepreneur?",
+"a":"An entrepreneur is a person who spots a market opportunity, brings together resources, and starts a new business while taking on financial risk. They aim to create value and earn a profit.",
+"w":"Entrepreneurs drive innovation and job creation by turning ideas into businesses.",
+"s":0,
+"r":0
+},
+{
+"id":"c5102d018",
+"t":1,
+"q":"What is the purpose of a business plan?",
+"a":"A business plan is a written document that sets out a firm's goals, market, operations, and financial forecasts. It guides management decisions and helps persuade banks or investors to provide funding.",
+"w":"Planning on paper helps spot cash shortfalls and weak assumptions early.",
+"s":0,
+"r":0
+},
+{
+"id":"cbf70dd50",
+"t":1,
+"q":"What is Corporate Social Responsibility (CSR)?",
+"a":"CSR is a company's commitment to act ethically and consider its impact on society, employees, and the environment, not just shareholders. Examples include fair wages and reducing pollution.",
+"w":"Responsible behaviour builds trust and lowers legal and reputational risk.",
+"s":0,
+"r":0
+},
+{
+"id":"cc5d5c86b",
+"t":2,
+"q":"What are the 4 Ps of the marketing mix?",
+"a":"The 4 Ps are Product, Price, Place, and Promotion. Together they are the main controllable tools a business uses to attract customers and make sales.",
+"w":"All four elements must match so the offer makes sense to the target buyer.",
+"s":0,
+"r":0
+},
+{
+"id":"ccfdce238",
+"t":2,
+"q":"What are the extra 3 Ps in the 7 Ps of services marketing?",
+"a":"For services, the 4 Ps expand with People, Process, and Physical evidence. These cover staff behaviour, how the service is delivered, and visible cues like a clean shop or website.",
+"w":"Services are intangible, so customers judge quality by people and delivery.",
+"s":0,
+"r":0
+},
+{
+"id":"c3eeba494",
+"t":2,
+"q":"What are the stages of the Product Life Cycle?",
+"a":"The four stages are introduction, growth, maturity, and decline. Sales and profits change at each stage, so firms adjust pricing and promotion over time.",
+"w":"Knowing a product's stage helps managers decide when to invest or replace it.",
+"s":0,
+"r":0
+},
+{
+"id":"ceda7a866",
+"t":2,
+"q":"What is the difference between primary and secondary market research?",
+"a":"Primary research collects new data directly from customers through surveys, interviews, or observation. Secondary research uses existing data such as government reports, trade journals, or company records.",
+"w":"Secondary data is faster and cheaper, while primary data answers specific questions.",
+"s":0,
+"r":0
+},
+{
+"id":"c9825953f",
+"t":2,
+"q":"What is a Unique Selling Proposition (USP)?",
+"a":"A USP is the clear feature or benefit that makes a product different from and better than rival offers. It gives customers a specific reason to buy from this brand.",
+"w":"A strong USP makes marketing messages focused and memorable.",
+"s":0,
+"r":0
+},
+{
+"id":"cbe46f086",
+"t":3,
+"q":"What is the break-even point?",
+"a":"The break-even point is the level of sales where total revenue equals total costs, so profit is zero. Selling above this point produces profit, while selling below it causes a loss.",
+"w":"It tells a business the minimum sales volume needed to survive.",
+"s":0,
+"r":0
+},
+{
+"id":"cbc2a020d",
+"t":4,
+"q":"What is the difference between recruitment and selection in HR?",
+"a":"Recruitment is attracting a pool of suitable candidates to apply for a job. Selection is screening and interviewing those applicants to choose the best person to hire.",
+"w":"Recruitment brings candidates in, and selection picks the right fit.",
+"s":0,
+"r":0
+},
+{
+"id":"c731972e6",
+"t":4,
+"q":"What is performance appraisal?",
+"a":"Performance appraisal is a regular, formal review of an employee's job performance against set goals. Managers use it to give feedback, plan training, and guide pay or promotion decisions.",
+"w":"Regular reviews keep staff aligned with company goals and support growth.",
+"s":0,
+"r":0
+},
+{
+"id":"ca2cc8b05",
+"t":4,
+"q":"What is Just-in-Time (JIT) inventory management?",
+"a":"JIT is an operations method where materials arrive only as they are needed in production, keeping stock levels very low. It cuts storage costs and waste, though it relies heavily on dependable suppliers.",
+"w":"Holding less stock frees up cash, but any supplier delay can stop production.",
+"s":0,
+"r":0
+},
+{
+"id":"c8f38ec03",
+"t":3,
+"q":"You invest 50,000 in a project and earn a net profit of 15,000. What is the ROI in percent?",
+"a":"ROI = (Net Profit / Cost) x 100. (15,000 / 50,000) x 100 = 0.3 x 100 = 30%.",
+"w":"Dividing profit by cost shows how much return each unit of money earned.",
+"s":1,
+"r":0
+},
+{
+"id":"cb05d4eae",
+"t":3,
+"q":"Fixed costs are 40,000, selling price is 50 per unit, and variable cost is 30 per unit. What is the break-even point in units?",
+"a":"Contribution per unit = 50 - 30 = 20. Break-even units = Fixed Costs / Contribution = 40,000 / 20 = 2,000 units.",
+"w":"Each unit sold contributes 20 toward paying off the 40,000 fixed cost.",
+"s":1,
+"r":0
+},
+{
+"id":"c54262e2c",
+"t":3,
+"q":"A shop has sales revenue of 120,000 and cost of goods sold of 75,000. What is the gross profit?",
+"a":"Gross Profit = Revenue - Cost of Goods Sold. 120,000 - 75,000 = 45,000.",
+"w":"Gross profit shows how much money is left to cover overhead expenses.",
+"s":1,
+"r":0
+},
+{
+"id":"c1d39b48a",
+"t":3,
+"q":"A company has revenue of 200,000 and net profit of 30,000. What is its net profit margin in percent?",
+"a":"Net Profit Margin = (Net Profit / Revenue) x 100. (30,000 / 200,000) x 100 = 15%.",
+"w":"It shows how much net profit the firm keeps from every 100 units of sales revenue.",
+"s":1,
+"r":0
+},
+{
+"id":"c343c6c4b",
+"t":3,
+"q":"A business has current assets of 90,000 and current liabilities of 45,000. What is its current ratio?",
+"a":"Current Ratio = Current Assets / Current Liabilities. 90,000 / 45,000 = 2 (or 2:1).",
+"w":"A ratio of 2:1 means the firm has twice as many short-term assets as short-term debts.",
+"s":1,
+"r":0
+},
+{
+"id":"cc6a113ab",
+"t":3,
+"q":"A machine costs 60,000 and generates 15,000 in net cash inflow each year. What is the payback period in years?",
+"a":"Payback Period = Initial Cost / Annual Cash Inflow. 60,000 / 15,000 = 4 years.",
+"w":"A shorter payback period means the firm recovers its cash faster with less risk.",
+"s":1,
+"r":0
+},
+{
+"id":"c9398e938",
+"t":3,
+"q":"Fixed costs are 10,000, variable cost is 20 per unit, and selling price is 35 per unit. What is the profit on 1,000 units?",
+"a":"Revenue = 1,000 x 35 = 35,000. Total Cost = 10,000 + (1,000 x 20) = 30,000. Profit = 35,000 - 30,000 = 5,000.",
+"w":"Profit equals total revenue minus both fixed and variable costs.",
+"s":1,
+"r":0
+},
+{
+"id":"cd192e34b",
+"t":2,
+"q":"A firm sells 25,000 in a market with total sales of 250,000. What is its market share in percent?",
+"a":"Market Share = (Firm Sales / Total Market Sales) x 100. (25,000 / 250,000) x 100 = 10%.",
+"w":"Market share measures a company's size relative to the whole industry.",
+"s":1,
+"r":0
+},
+{
+"id":"cf1906c02",
+"t":2,
+"q":"A product costs 40 to make and the firm adds a 25% markup. What is the selling price?",
+"a":"Markup = 25% of 40 = 10. Selling Price = 40 + 10 = 50.",
+"w":"Cost-plus pricing ensures the price covers direct cost plus a target profit.",
+"s":1,
+"r":0
+},
+{
+"id":"ca6855df1",
+"t":2,
+"q":"Sales grew from 80,000 last year to 100,000 this year. What is the percentage sales growth?",
+"a":"Sales Growth = ((100,000 - 80,000) / 80,000) x 100 = (20,000 / 80,000) x 100 = 25%.",
+"w":"Percentage growth always divides the change by the original starting figure.",
+"s":1,
+"r":0
+},
+{
+"id":"c04a9508a",
+"t":4,
+"q":"A factory makes 1,200 units in one day using 40 workers. What is the labour productivity per worker?",
+"a":"Labour Productivity = Total Output / Number of Workers. 1,200 / 40 = 30 units per worker.",
+"w":"Higher output per worker lowers labour cost for every unit made.",
+"s":1,
+"r":0
+},
+{
+"id":"c21138823",
+"t":4,
+"q":"A company with 50 employees had 5 staff leave in one year. What is the staff turnover rate in percent?",
+"a":"Staff Turnover = (Leavers / Average Staff) x 100. (5 / 50) x 100 = 10%.",
+"w":"High turnover raises hiring and training costs and can signal low morale.",
+"s":1,
+"r":0
+},
+{
+"id":"c4a2db791",
+"t":4,
+"q":"A bakery can make 500 loaves a day and currently makes 400. What is its capacity utilisation in percent?",
+"a":"Capacity Utilisation = (Actual Output / Maximum Output) x 100. (400 / 500) x 100 = 80%.",
+"w":"Running near full capacity spreads fixed costs better, while leaving room for rush orders.",
+"s":1,
+"r":0
+}
+]
+}

@@ -1,0 +1,418 @@
+{
+"label":"Accounting and finance",
+"topics":[
+"Accounting Basics",
+"Financial Statements",
+"Costing and Budgeting",
+"Depreciation and Assets",
+"Ratios and Finance",
+"Auditing and Tax"
+],
+"cards":[
+{
+"id":"c96afd82d",
+"t":0,
+"q":"A business has total assets of 50,000 and equity of 32,000. What are its total liabilities?",
+"a":"Total liabilities are 18,000. Using the accounting equation, Liabilities = Assets - Equity = 50,000 - 32,000 = 18,000.",
+"w":"The accounting equation (Assets = Liabilities + Equity) must always balance.",
+"s":1,
+"r":1
+},
+{
+"id":"cf785581e",
+"t":3,
+"q":"A machine costs 10,000, has a salvage value of 2,000, and a useful life of 4 years. What is the annual straight-line depreciation?",
+"a":"Annual depreciation is 2,000. Using the straight-line formula, (Cost - Salvage Value) / Useful Life = (10,000 - 2,000) / 4 = 8,000 / 4 = 2,000.",
+"w":"Straight-line depreciation spreads the cost of an asset evenly across every year of its useful life.",
+"s":1,
+"r":1
+},
+{
+"id":"cbae501f5",
+"t":0,
+"q":"A company has total assets of 80,000 and total liabilities of 30,000. What is its equity?",
+"a":"Equity is 50,000. Equity = Total Assets - Total Liabilities = 80,000 - 30,000 = 50,000.",
+"w":"Equity is the owners' residual claim on the business after all debts are subtracted.",
+"s":1,
+"r":1
+},
+{
+"id":"c4d2fef9b",
+"t":1,
+"q":"A shop earns 45,000 in sales revenue and has total expenses of 33,000. What is the net profit?",
+"a":"Net profit is 12,000. Net Profit = Total Revenue - Total Expenses = 45,000 - 33,000 = 12,000.",
+"w":"When expenses are higher than revenue, the business records a net loss instead of a net profit.",
+"s":1,
+"r":1
+},
+{
+"id":"c525d8951",
+"t":0,
+"q":"What is a liability?",
+"a":"A liability is a present financial obligation or debt that a business owes to outside parties. It is settled in the future by paying cash, goods, or services. Examples include bank loans and accounts payable.",
+"w":"Liabilities are grouped as current (due within one year) or non-current (due after one year).",
+"s":0,
+"r":1
+},
+{
+"id":"c01f157b3",
+"t":0,
+"q":"What is an asset?",
+"a":"An asset is a resource owned or controlled by a business that is expected to bring future economic benefits. Examples include cash, inventory, buildings, and equipment.",
+"w":"Assets are split into current assets used within a year and non-current assets used long term.",
+"s":0,
+"r":1
+},
+{
+"id":"c1377093e",
+"t":1,
+"q":"What is an income statement?",
+"a":"An income statement (also called a profit and loss statement) reports a company's revenues, expenses, and net profit or loss over a specific period. It shows how well the business performed financially during that time.",
+"w":"Unlike a balance sheet, an income statement covers a period such as a month, quarter, or year.",
+"s":0,
+"r":1
+},
+{
+"id":"c5c4a9951",
+"t":3,
+"q":"What is depreciation?",
+"a":"Depreciation is the systematic reduction in the recorded value of a tangible non-current asset over its useful life. It reflects wear and tear, usage, or age, and matches the asset's cost to the periods it helps earn revenue.",
+"w":"Depreciation is a non-cash expense, so it lowers reported profit without reducing cash.",
+"s":0,
+"r":1
+},
+{
+"id":"c580a2828",
+"t":2,
+"q":"How does budgeting help in an organisation?",
+"a":"Budgeting helps an organisation plan future income and spending, allocate resources wisely, and control costs. It also lets managers compare actual results with targets to spot problems early.",
+"w":"A budget turns business goals into clear financial targets for each department.",
+"s":0,
+"r":1
+},
+{
+"id":"c003cc946",
+"t":4,
+"q":"What is return on investment (ROI)?",
+"a":"Return on investment (ROI) is a performance ratio that measures the profit or loss made on an investment relative to its cost. It is calculated as (Net Profit / Cost of Investment) x 100%.",
+"w":"A higher ROI means the investment earned more profit for each unit of money put in.",
+"s":0,
+"r":1
+},
+{
+"id":"c6ae3c3bd",
+"t":2,
+"q":"What is the average cost (AC) if total cost (TC) is 2,000 for 100 units?",
+"a":"Average cost is 20 per unit. AC = Total Cost / Number of Units = 2,000 / 100 = 20.",
+"w":"Average cost divides total cost by output quantity (visa reports sometimes say unit price when they mean units).",
+"s":1,
+"r":1
+},
+{
+"id":"c712ab0c0",
+"t":1,
+"q":"What is the difference between profit and revenue?",
+"a":"Revenue is the total money a business earns from selling goods or services before deducting any costs. Profit is what remains after subtracting all business expenses from revenue.",
+"w":"A company can have high revenue and still make a loss if its costs are even higher.",
+"s":0,
+"r":1
+},
+{
+"id":"c63446098",
+"t":2,
+"q":"What is the difference between variable cost and fixed cost?",
+"a":"Fixed costs stay the same regardless of output level, such as factory rent or permanent staff salaries. Variable costs change directly with the level of production, such as raw materials and packaging.",
+"w":"Separating fixed and variable costs is essential for pricing and break-even analysis.",
+"s":0,
+"r":1
+},
+{
+"id":"c574cf2f4",
+"t":1,
+"q":"A company has current assets of 65,000 and current liabilities of 40,000. What is its working capital?",
+"a":"Working capital is 25,000. Working Capital = Current Assets - Current Liabilities = 65,000 - 40,000 = 25,000.",
+"w":"Positive working capital shows the firm can cover its short-term bills on time.",
+"s":1,
+"r":1
+},
+{
+"id":"c6e25b63f",
+"t":1,
+"q":"A trader sells 100 units at 70 per unit, and the total cost of goods sold is 5,000. What is the gross profit?",
+"a":"Gross profit is 2,000. Sales Revenue = 100 x 70 = 7,000. Gross Profit = Sales Revenue - Cost of Goods Sold = 7,000 - 5,000 = 2,000.",
+"w":"Gross profit measures profit from core trading before deducting operating expenses.",
+"s":1,
+"r":1
+},
+{
+"id":"cbdd1a201",
+"t":2,
+"q":"Total output is 400 units sold at 40 per unit. What is the total revenue?",
+"a":"Total revenue is 16,000. Total Revenue = Quantity x Price per Unit = 400 x 40 = 16,000.",
+"w":"Total revenue is the top-line figure on the income statement before any costs are deducted.",
+"s":1,
+"r":1
+},
+{
+"id":"c6bd1df3f",
+"t":1,
+"q":"What is a balance sheet?",
+"a":"A balance sheet (statement of financial position) shows a company's assets, liabilities, and equity at a single point in time. Total assets must always equal total liabilities plus equity.",
+"w":"It gives a snapshot of what the business owns and owes on a specific date.",
+"s":0,
+"r":1
+},
+{
+"id":"cc15d415b",
+"t":1,
+"q":"What is working capital?",
+"a":"Working capital is the difference between a company's current assets and current liabilities. It measures the short-term funds available to run day-to-day operations.",
+"w":"Too little working capital can cause cash shortages even for a profitable business.",
+"s":0,
+"r":1
+},
+{
+"id":"c2509b7be",
+"t":0,
+"q":"What is double-entry bookkeeping?",
+"a":"Double-entry bookkeeping is a system where every financial transaction affects at least two accounts, with equal debit and credit entries. Because total debits always equal total credits, the accounting equation stays in balance.",
+"w":"It reduces recording errors and makes it possible to prepare complete financial statements.",
+"s":0,
+"r":0
+},
+{
+"id":"cdd430204",
+"t":0,
+"q":"How do debits and credits affect assets and liabilities?",
+"a":"A debit increases an asset account and decreases a liability account. A credit decreases an asset account and increases a liability account.",
+"w":"Remembering this rule makes journal entries and ledger posting much faster.",
+"s":0,
+"r":0
+},
+{
+"id":"c22410c67",
+"t":0,
+"q":"What is a general ledger?",
+"a":"A general ledger is the main book of accounts that holds all of a business's financial transactions grouped by account, such as cash, sales, rent, and loans. It is used to prepare the trial balance and financial statements.",
+"w":"While journals record transactions by date, the ledger organizes them by account.",
+"s":0,
+"r":0
+},
+{
+"id":"c0e532d4c",
+"t":0,
+"q":"What is the purpose of a trial balance?",
+"a":"A trial balance lists the closing debit and credit balances of all ledger accounts at a given date to check that total debits equal total credits. It helps catch arithmetic and posting errors before financial statements are prepared.",
+"w":"A balanced trial balance proves arithmetic accuracy, though it cannot catch omitted transactions.",
+"s":0,
+"r":0
+},
+{
+"id":"ccdfa5c8f",
+"t":0,
+"q":"What is the difference between accrual accounting and cash accounting?",
+"a":"Accrual accounting records revenues when earned and expenses when incurred, even if cash has not changed hands yet. Cash accounting records revenues and expenses only when cash is actually received or paid.",
+"w":"Accrual accounting gives a fairer picture of financial performance and is required by IFRS.",
+"s":0,
+"r":0
+},
+{
+"id":"c06b4ab9b",
+"t":0,
+"q":"What is the matching principle in accounting?",
+"a":"The matching principle requires expenses to be recorded in the same accounting period as the revenues they helped generate. For example, the cost of goods sold is recorded in the same period as the sale.",
+"w":"This stops a business from overstating profit in one period and understating it in the next.",
+"s":0,
+"r":0
+},
+{
+"id":"cb78984e4",
+"t":0,
+"q":"What is the going concern concept?",
+"a":"The going concern concept assumes that a business will continue operating for the foreseeable future and has no need or plan to liquidate. Because of this, assets are recorded at historical cost rather than liquidation value.",
+"w":"If a firm is about to close down, its accounts must be prepared on a break-up basis instead.",
+"s":0,
+"r":0
+},
+{
+"id":"c4bb92cda",
+"t":1,
+"q":"What is a cash flow statement and what are its three main sections?",
+"a":"A cash flow statement shows the actual inflows and outflows of cash during a period. Its three main sections are operating activities, investing activities, and financing activities.",
+"w":"It shows whether a company is generating real cash, not just paper profit.",
+"s":0,
+"r":0
+},
+{
+"id":"c04e406ed",
+"t":1,
+"q":"What is the difference between accounts receivable and accounts payable?",
+"a":"Accounts receivable is money owed to the business by customers who bought on credit, so it is a current asset. Accounts payable is money the business owes to suppliers for credit purchases, so it is a current liability.",
+"w":"Receivable means cash coming in soon; payable means cash going out soon.",
+"s":0,
+"r":0
+},
+{
+"id":"c60207bc2",
+"t":1,
+"q":"What are retained earnings?",
+"a":"Retained earnings are the accumulated net profits that a company keeps inside the business instead of paying out as dividends to shareholders. They appear in the equity section of the balance sheet.",
+"w":"Businesses use retained earnings to fund growth, buy assets, or pay down debt.",
+"s":0,
+"r":0
+},
+{
+"id":"c52f185b3",
+"t":3,
+"q":"What is the reducing balance method of depreciation?",
+"a":"The reducing balance method charges a fixed percentage of depreciation each year on the asset's remaining net book value rather than its original cost. This means depreciation is higher in the early years and smaller in later years.",
+"w":"It suits assets like vehicles and computers that lose value quickly when new.",
+"s":0,
+"r":0
+},
+{
+"id":"c9af45635",
+"t":3,
+"q":"What is the net book value of an asset?",
+"a":"Net book value (carrying amount) is the original cost of a non-current asset minus its accumulated depreciation to date. It is the value at which the asset is reported on the balance sheet.",
+"w":"Net book value is an accounting figure and may differ from the asset's current market price.",
+"s":0,
+"r":0
+},
+{
+"id":"c679540b7",
+"t":3,
+"q":"What is the difference between capital expenditure and revenue expenditure?",
+"a":"Capital expenditure is spending on long-term assets that bring benefits for more than one year, such as buying machinery, and it is recorded on the balance sheet. Revenue expenditure is spending on day-to-day running costs, such as repairs and wages, and it is charged to the income statement immediately.",
+"w":"Mixing them up distorts both profit and total assets.",
+"s":0,
+"r":0
+},
+{
+"id":"ce160a6e4",
+"t":3,
+"q":"What is the difference between FIFO and LIFO inventory valuation?",
+"a":"FIFO (First-In, First-Out) assumes the oldest inventory items are sold first, leaving the newest costs in closing stock. LIFO (Last-In, First-Out) assumes the newest items are sold first, though LIFO is not permitted under IFRS.",
+"w":"When prices are rising, FIFO reports higher closing inventory and higher profit than LIFO.",
+"s":0,
+"r":0
+},
+{
+"id":"cc02135c0",
+"t":2,
+"q":"A firm has fixed costs of 10,000, a selling price of 50 per unit, and a variable cost of 30 per unit. What is the break-even point in units?",
+"a":"The break-even point is 500 units. Contribution per unit = 50 - 30 = 20. Break-Even Units = Fixed Costs / Contribution per Unit = 10,000 / 20 = 500.",
+"w":"At the break-even point, total revenue equals total cost so profit is zero.",
+"s":1,
+"r":0
+},
+{
+"id":"c6a28e814",
+"t":2,
+"q":"What is contribution margin?",
+"a":"Contribution margin is sales revenue minus variable costs. It shows how much money is left over to cover fixed costs and then generate profit.",
+"w":"Once total contribution exceeds fixed costs, every extra unit sold adds directly to profit.",
+"s":0,
+"r":0
+},
+{
+"id":"c96512c19",
+"t":2,
+"q":"What is the difference between direct costs and indirect costs?",
+"a":"Direct costs can be traced easily to a specific product or service, such as raw materials and factory labour. Indirect costs (overheads) cannot be traced to one single product, such as factory rent, electricity, and supervisor salaries.",
+"w":"Indirect costs must be shared across products using an overhead absorption rate.",
+"s":0,
+"r":0
+},
+{
+"id":"c1178e296",
+"t":4,
+"q":"A company has current assets of 60,000 and current liabilities of 30,000. What is its current ratio?",
+"a":"The current ratio is 2 (or 2:1). Current Ratio = Current Assets / Current Liabilities = 60,000 / 30,000 = 2.",
+"w":"A current ratio of 2:1 means the business has twice as many short-term assets as short-term debts.",
+"s":1,
+"r":0
+},
+{
+"id":"cdd5b3347",
+"t":4,
+"q":"What is the quick ratio (acid-test ratio)?",
+"a":"The quick ratio measures a company's ability to pay its short-term debts using only its most liquid assets. It is calculated as (Current Assets - Inventory) / Current Liabilities.",
+"w":"Inventory is excluded because it can take time to sell and turn into cash.",
+"s":0,
+"r":0
+},
+{
+"id":"ca791ebb8",
+"t":4,
+"q":"An investor puts 50,000 into a project and earns a net profit of 10,000. What is the ROI in percent?",
+"a":"The ROI is 20%. ROI = (Net Profit / Cost of Investment) x 100 = (10,000 / 50,000) x 100 = 0.2 x 100 = 20%.",
+"w":"Expressing ROI as a percentage makes it easy to compare projects of different sizes.",
+"s":1,
+"r":0
+},
+{
+"id":"c13d557da",
+"t":4,
+"q":"What is the time value of money?",
+"a":"The time value of money is the idea that money available today is worth more than the same amount in the future. This is because money held today can be invested to earn interest and loses buying power over time due to inflation.",
+"w":"It is the foundation of discounting, compounding, and investment appraisal.",
+"s":0,
+"r":0
+},
+{
+"id":"cc01cd383",
+"t":4,
+"q":"You deposit 20,000 at 10% simple interest per year for 3 years. How much interest do you earn?",
+"a":"You earn 6,000 in interest. Simple Interest = Principal x Rate x Time = 20,000 x (10 / 100) x 3 = 2,000 x 3 = 6,000.",
+"w":"Simple interest is calculated only on the original principal each year.",
+"s":1,
+"r":0
+},
+{
+"id":"cf22aa40f",
+"t":4,
+"q":"You invest 10,000 at 10% interest compounded annually for 2 years. What is the final amount?",
+"a":"The final amount is 12,100. Year 1 interest is 10% of 10,000 = 1,000, giving 11,000. Year 2 interest is 10% of 11,000 = 1,100, so the final amount is 10,000 + 1,000 + 1,100 = 12,100.",
+"w":"Compound interest earns interest on both the original principal and the interest already earned.",
+"s":1,
+"r":0
+},
+{
+"id":"cf6c3d0b0",
+"t":4,
+"q":"What is Net Present Value (NPV)?",
+"a":"Net Present Value (NPV) is the present value of all expected future cash inflows from a project minus the initial investment cost. A project with a positive NPV adds value and should generally be accepted.",
+"w":"NPV uses a discount rate to account for both the time value of money and risk.",
+"s":0,
+"r":0
+},
+{
+"id":"c28d4868c",
+"t":5,
+"q":"What is the difference between an internal audit and an external audit?",
+"a":"An internal audit is carried out by employees or an internal team to check internal controls, risk management, and efficiency for management. An external audit is done by an independent firm to give shareholders an opinion on whether the financial statements show a true and fair view.",
+"w":"External auditors must be independent of the company so investors can trust their report.",
+"s":0,
+"r":0
+},
+{
+"id":"cabb7ad09",
+"t":5,
+"q":"What is the difference between direct tax and indirect tax?",
+"a":"A direct tax is paid straight to the government by the person or company on whom it is imposed, such as personal income tax or corporate income tax. An indirect tax is levied on goods and services and passed on to the final buyer, such as Value Added Tax (VAT).",
+"w":"Direct taxes cannot be shifted to someone else, while indirect taxes are collected by sellers from customers.",
+"s":0,
+"r":0
+},
+{
+"id":"c6c684596",
+"t":5,
+"q":"A product costs 20,000 before tax and VAT is 10%. What is the VAT amount?",
+"a":"The VAT amount is 2,000. VAT = Pre-tax Price x VAT Rate = 20,000 x (10 / 100) = 2,000.",
+"w":"The customer pays the pre-tax price plus VAT (22,000 total), and the seller remits the VAT to the tax authority.",
+"s":1,
+"r":0
+}
+]
+}

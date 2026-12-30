@@ -1,0 +1,16 @@
+name: Questions I got at the visa test
+description: Help the next person with your degree
+labels: [test questions]
+body:
+  - type: input
+    attributes: { label: What did you study for your bachelor's?, placeholder: Economics }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Month of your appointment, placeholder: December 2026 }
+  - type: textarea
+    attributes: { label: The questions you remember, description: One on each line. Roughly is fine. }
+    validations: { required: true }
+  - type: input
+    attributes: { label: How many questions and how many minutes?, placeholder: 9 questions in 10 minutes }
+  - type: markdown
+    attributes: { value: "Please leave out names, passport numbers and phone numbers." }

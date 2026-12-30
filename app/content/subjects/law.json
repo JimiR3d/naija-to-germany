@@ -1,0 +1,418 @@
+{
+"label":"Law",
+"topics":[
+"Constitutional & International Law",
+"Nigerian Legal System & Sources",
+"Contract Law",
+"Tort & Criminal Law",
+"Human Rights & Procedure",
+"Legal Calculations"
+],
+"cards":[
+{
+"id":"ca9890fad",
+"t":0,
+"q":"What are the main international laws binding countries in trade?",
+"a":"Countries are bound by international trade treaties, mainly the World Trade Organization (WTO) agreements such as GATT and GATS, plus regional agreements like AfCFTA. Under pacta sunt servanda, sovereign states must honour treaties they ratify.",
+"w":"International trade law rests on state consent through treaties and WTO rules.",
+"s":0,
+"r":1
+},
+{
+"id":"c7d841f6f",
+"t":0,
+"q":"What is sovereignty?",
+"a":"Sovereignty is the supreme, independent authority of a state to govern itself and make laws within its territory without outside interference. Internally it means final power over citizens, and externally it means legal equality with other states.",
+"w":"Sovereignty is the core feature that makes a country an independent state.",
+"s":0,
+"r":1
+},
+{
+"id":"caa664377",
+"t":0,
+"q":"What is the difference between democracy and autocracy?",
+"a":"In a democracy, power comes from the people through free elections, the rule of law, and protected rights. In an autocracy, power is held by one ruler or small group with little or no legal limit or public consent.",
+"w":"The key difference is whether government power is accountable to the people.",
+"s":0,
+"r":1
+},
+{
+"id":"c400e3162",
+"t":0,
+"q":"What is the rule of law?",
+"a":"The rule of law means no one is above the law, every person is equal before the law, and government actions must follow clear legal rules. It prevents the arbitrary use of state power.",
+"w":"A.V. Dicey popularized these three pillars to protect citizens from abuse of power.",
+"s":0,
+"r":0
+},
+{
+"id":"cd07fcdd7",
+"t":0,
+"q":"What is separation of powers?",
+"a":"Separation of powers divides government into three branches: the legislature makes laws, the executive enforces them, and the judiciary interprets them. Each branch checks the others so no single branch holds absolute power.",
+"w":"Dividing state power stops any one office from becoming a dictatorship.",
+"s":0,
+"r":0
+},
+{
+"id":"cb2299885",
+"t":0,
+"q":"What is constitutional supremacy?",
+"a":"Constitutional supremacy means the constitution is the highest law in the land. Under Section 1 of the 1999 Nigerian Constitution, any other law that conflicts with it is void to the extent of the inconsistency.",
+"w":"Every statute and government act must obey the constitution to stay valid.",
+"s":0,
+"r":0
+},
+{
+"id":"c3e4c11ea",
+"t":0,
+"q":"What is federalism?",
+"a":"Federalism is a system of government where power is shared constitutionally between a central government and state or regional governments. In Nigeria, powers are divided across the Exclusive, Concurrent, and Residual lists.",
+"w":"Each level of government has its own protected sphere of authority.",
+"s":0,
+"r":0
+},
+{
+"id":"c3a754d78",
+"t":0,
+"q":"What are the main sources of international law?",
+"a":"Under Article 38(1) of the ICJ Statute, the main sources are international treaties, customary international law, and general principles of law. Judicial decisions and expert writings serve as subsidiary aids.",
+"w":"Since there is no world parliament, international law comes from state agreements and consistent practice.",
+"s":0,
+"r":0
+},
+{
+"id":"c5018f606",
+"t":1,
+"q":"What are the main sources of Nigerian law?",
+"a":"The main sources are the Nigerian Constitution, local legislation (Acts and Laws), received English law, customary law, Islamic law, and judicial precedent. The Constitution sits at the top of this hierarchy.",
+"w":"Nigeria has a mixed legal system shaped by colonial history and local traditions.",
+"s":0,
+"r":0
+},
+{
+"id":"c889d5d18",
+"t":1,
+"q":"What is the doctrine of judicial precedent (stare decisis)?",
+"a":"Stare decisis means courts must follow the legal principles decided in earlier similar cases by higher courts. The binding part of a judgment is the ratio decidendi, while side remarks are obiter dicta.",
+"w":"Following past rulings keeps the law predictable and treats similar cases alike.",
+"s":0,
+"r":0
+},
+{
+"id":"ca81e1846",
+"t":1,
+"q":"What is the hierarchy of courts in Nigeria?",
+"a":"The Supreme Court is the highest court, followed by the Court of Appeal. Below it are the Federal High Court, State High Courts, National Industrial Court, Sharia and Customary Courts of Appeal, and lower magistrate or area courts.",
+"w":"A clear hierarchy decides where appeals go and which decisions bind lower courts.",
+"s":0,
+"r":0
+},
+{
+"id":"c4fd4ec56",
+"t":1,
+"q":"What is the difference between civil law and criminal law?",
+"a":"Civil law resolves private disputes between individuals or organizations, usually ending in damages or injunctions. Criminal law deals with offences against the state, leading to punishment such as fines or imprisonment.",
+"w":"Civil cases focus on compensation, while criminal cases focus on punishing wrongdoing.",
+"s":0,
+"r":0
+},
+{
+"id":"c2b7d965c",
+"t":1,
+"q":"What is the difference between the standard of proof in civil and criminal cases?",
+"a":"In criminal cases, the prosecution must prove guilt beyond reasonable doubt. In civil cases, the claimant only needs to prove their case on the balance of probabilities (more likely than not).",
+"w":"Criminal trials require higher proof because a person's liberty is at stake.",
+"s":0,
+"r":0
+},
+{
+"id":"c98e8e86f",
+"t":1,
+"q":"What are the validity tests for customary law in Nigeria?",
+"a":"Customary law is enforceable only if it is not repugnant to natural justice, equity, and good conscience, not incompatible with any written law, and not contrary to public policy.",
+"w":"These three tests filter out unfair customs while keeping valid local rules.",
+"s":0,
+"r":0
+},
+{
+"id":"ca3a0f35e",
+"t":1,
+"q":"What is the difference between common law and equity?",
+"a":"Common law is the body of rules developed by English royal courts, offering remedies mainly as money damages. Equity developed later to soften harsh common law rules with fairer remedies like injunctions and specific performance.",
+"w":"Where common law and equity conflict, equity prevails to achieve a fairer result.",
+"s":0,
+"r":0
+},
+{
+"id":"cead307e1",
+"t":2,
+"q":"What are the essential elements of a valid contract?",
+"a":"A valid contract needs an offer, unconditional acceptance, consideration, intention to create legal relations, and legal capacity of the parties. Its purpose must also be lawful.",
+"w":"Without these elements, a promise is usually just a social agreement, not a binding contract.",
+"s":0,
+"r":0
+},
+{
+"id":"ce99b86d5",
+"t":2,
+"q":"What is the difference between an offer and an invitation to treat?",
+"a":"An offer is a clear promise to be bound as soon as the other party accepts. An invitation to treat, like goods on a shop shelf or an advert, only invites people to make an offer.",
+"w":"Accepting an invitation to treat does not yet form a contract.",
+"s":0,
+"r":0
+},
+{
+"id":"c48c4b491",
+"t":2,
+"q":"What is consideration in contract law?",
+"a":"Consideration is something of value exchanged by each party, such as money, goods, services, or a promise to act or not act. It must be sufficient in law, though it does not need to match full market value.",
+"w":"Courts generally enforce bargains, not one-sided gifts.",
+"s":0,
+"r":0
+},
+{
+"id":"cb97991f7",
+"t":2,
+"q":"What is privity of contract?",
+"a":"Privity of contract means only the parties who made a contract can sue or be sued under it. A third party generally cannot enforce benefits from a contract they did not sign, subject to limited exceptions like agency or trusts.",
+"w":"Contractual duties and rights stay between the people who agreed to them.",
+"s":0,
+"r":0
+},
+{
+"id":"c389923d5",
+"t":2,
+"q":"What is the difference between a void contract and a voidable contract?",
+"a":"A void contract has no legal effect from the start, such as an agreement to commit a crime. A voidable contract is valid until the injured party chooses to cancel it, for example due to duress or misrepresentation.",
+"w":"Void means it never existed legally; voidable gives the victim a choice to end it.",
+"s":0,
+"r":0
+},
+{
+"id":"c8ddd201e",
+"t":2,
+"q":"What are the main remedies for breach of contract?",
+"a":"The main remedy is damages, which is money to put the injured party in the position they would have been in if the contract was performed. Courts may also grant specific performance or an injunction where money is not enough, and the injured party can terminate the contract for a serious breach.",
+"w":"Contract remedies aim to compensate loss rather than punish the breaching party.",
+"s":0,
+"r":0
+},
+{
+"id":"c50c68c96",
+"t":3,
+"q":"What are the elements of the tort of negligence?",
+"a":"The claimant must prove three things: the defendant owed a duty of care, the defendant breached that duty by falling below a reasonable standard, and the breach caused foreseeable damage.",
+"w":"Established in Donoghue v Stevenson, this test separates careless legal wrongs from pure accidents.",
+"s":0,
+"r":0
+},
+{
+"id":"c71e23a39",
+"t":3,
+"q":"What is vicarious liability?",
+"a":"Vicarious liability holds an employer legally responsible for torts committed by an employee while acting in the course of employment. The employee remains personally liable too, but the victim can sue the employer.",
+"w":"Employers benefit from employees' work and are better placed to compensate injured victims.",
+"s":0,
+"r":0
+},
+{
+"id":"cd51404f9",
+"t":3,
+"q":"What is the difference between libel and slander in defamation?",
+"a":"Libel is defamation in a permanent form, such as writing, print, or online posts, and is actionable without proving financial loss. Slander is spoken or temporary defamation and usually requires proof of actual loss.",
+"w":"Permanent statements cause wider and longer-lasting harm to reputation.",
+"s":0,
+"r":0
+},
+{
+"id":"c9d7e8bd7",
+"t":3,
+"q":"What are actus reus and mens rea in criminal law?",
+"a":"Actus reus is the guilty physical act or unlawful omission, while mens rea is the guilty state of mind such as intention or recklessness. For most crimes, both must occur together for a conviction.",
+"w":"Criminal law generally punishes a bad act combined with a blameworthy mind.",
+"s":0,
+"r":0
+},
+{
+"id":"c1e805c25",
+"t":3,
+"q":"What is a strict liability offence?",
+"a":"A strict liability offence is a crime that does not require proof of mens rea (guilty intent) for one or more elements. Proving the prohibited act alone is enough, as in many traffic or food safety offences.",
+"w":"Strict liability makes it easier to enforce public safety and regulatory laws.",
+"s":0,
+"r":0
+},
+{
+"id":"cd37c2043",
+"t":3,
+"q":"What is the presumption of innocence?",
+"a":"The presumption of innocence means every person accused of a crime is treated as innocent until proven guilty by a competent court. It is guaranteed under Section 36(5) of the 1999 Nigerian Constitution.",
+"w":"This rule places the duty to prove guilt squarely on the state, not the accused.",
+"s":0,
+"r":0
+},
+{
+"id":"cb6ceba6c",
+"t":4,
+"q":"What are fundamental human rights under Chapter IV of the Nigerian Constitution?",
+"a":"They are basic rights guaranteed to individuals, including the right to life, human dignity, personal liberty, fair hearing, privacy, and freedom of expression, movement, and religion. Citizens can enforce them in the High Court.",
+"w":"Constitutional rights protect individuals against unlawful action by the state and others.",
+"s":0,
+"r":0
+},
+{
+"id":"c660b6e81",
+"t":4,
+"q":"What are the two main principles of natural justice?",
+"a":"The two principles are audi alteram partem (hear the other side before deciding) and nemo judex in causa sua (no one should be a judge in their own case). Together they ensure a fair and unbiased hearing.",
+"w":"Decisions made without hearing both sides or by a biased decision-maker are unfair and void.",
+"s":0,
+"r":0
+},
+{
+"id":"c87aced59",
+"t":4,
+"q":"What is habeas corpus?",
+"a":"Habeas corpus is a court order requiring a person or authority holding someone in custody to bring the detainee before a judge and justify the detention. If there is no lawful ground, the court orders immediate release.",
+"w":"It is a fast legal shield against unlawful arrest and indefinite detention.",
+"s":0,
+"r":0
+},
+{
+"id":"cebd48c0f",
+"t":4,
+"q":"What is the difference between arbitration and litigation?",
+"a":"Litigation resolves disputes in public state courts before a judge with formal procedures. Arbitration is a private process where parties choose a neutral arbitrator whose decision (award) is usually final and binding.",
+"w":"Businesses often prefer arbitration because it is faster, private, and flexible.",
+"s":0,
+"r":0
+},
+{
+"id":"c0b909993",
+"t":5,
+"q":"A court awards 200,000 naira with 10% simple interest per year for 2 years. What is the total interest?",
+"a":"Total interest is 40,000 naira. Working: 10% of 200,000 is 20,000 per year, and 20,000 x 2 years = 40,000.",
+"w":"Simple interest is Principal x Rate x Time.",
+"s":1,
+"r":0
+},
+{
+"id":"cfce5258e",
+"t":5,
+"q":"A borrower defaults on a 50,000 naira loan at 8% simple interest per year for 3 years. What is the total amount owed?",
+"a":"The total amount owed is 62,000 naira. Working: 8% of 50,000 is 4,000 per year; 4,000 x 3 = 12,000 interest; 50,000 + 12,000 = 62,000.",
+"w":"Total repayment equals the principal plus the accumulated interest.",
+"s":1,
+"r":0
+},
+{
+"id":"c5e65a431",
+"t":5,
+"q":"A contract charges 12% simple interest per year on an overdue invoice of 80,000 naira. How much interest is due after 6 months?",
+"a":"The interest due is 4,800 naira. Working: 12% of 80,000 is 9,600 for one year, and half of 9,600 for 6 months is 4,800.",
+"w":"Always convert months into a fraction of a year when the rate is annual.",
+"s":1,
+"r":0
+},
+{
+"id":"c1be1de48",
+"t":5,
+"q":"A claimant suffers 400,000 naira in damages, but the court finds them 25% liable for contributory negligence. How much will they receive?",
+"a":"The claimant receives 300,000 naira. Working: 25% of 400,000 is 100,000, so 400,000 - 100,000 = 300,000.",
+"w":"Contributory negligence reduces damages in proportion to the claimant's own share of fault.",
+"s":1,
+"r":0
+},
+{
+"id":"c3b70bbac",
+"t":5,
+"q":"Two defendants are jointly liable for 150,000 naira in damages, split 60% to A and 40% to B. How much is B's share?",
+"a":"B's share is 60,000 naira. Working: 10% of 150,000 is 15,000, so 40% is 15,000 x 4 = 60,000.",
+"w":"Courts can apportion damages among joint wrongdoers according to each party's blame.",
+"s":1,
+"r":0
+},
+{
+"id":"caa396f7c",
+"t":5,
+"q":"In an injury case, the court awards 35,000 naira for hospital bills, 15,000 naira for lost wages, and 100,000 naira for pain and suffering. What are the total damages?",
+"a":"Total damages are 150,000 naira. Working: 35,000 + 15,000 = 50,000 (special damages), plus 100,000 (general damages) = 150,000.",
+"w":"Total compensation combines quantifiable special damages with general damages for non-financial harm.",
+"s":1,
+"r":0
+},
+{
+"id":"cbb528e7c",
+"t":5,
+"q":"A supplier breaches a 120,000 naira contract. The buyer buys the same goods elsewhere for 145,000 naira and pays 5,000 naira extra delivery. What are the recoverable damages?",
+"a":"Recoverable damages are 30,000 naira. Working: price difference is 145,000 - 120,000 = 25,000, plus 5,000 extra delivery = 30,000.",
+"w":"Expectation damages cover the extra cost needed to get the same result after a breach.",
+"s":1,
+"r":0
+},
+{
+"id":"c322812b0",
+"t":5,
+"q":"A building contract sets liquidated damages at 2,500 naira per day of delay. If the contractor finishes 12 days late, how much is owed?",
+"a":"The contractor owes 30,000 naira. Working: 2,500 x 10 = 25,000, plus 2,500 x 2 = 5,000, giving 30,000.",
+"w":"Liquidated damages are a pre-agreed genuine estimate of loss payable for a specific breach.",
+"s":1,
+"r":0
+},
+{
+"id":"c5ea057c5",
+"t":5,
+"q":"A lawyer recovers 600,000 naira for a client under an agreed 15% legal fee. How much does the client keep?",
+"a":"The client keeps 510,000 naira. Working: 10% of 600,000 is 60,000 and 5% is 30,000, so the 15% fee is 90,000; 600,000 - 90,000 = 510,000.",
+"w":"Breaking 15% into 10% plus 5% makes mental subtraction quick and accurate.",
+"s":1,
+"r":0
+},
+{
+"id":"cb06e9894",
+"t":5,
+"q":"A law firm bills 40,000 naira for drafting a lease plus 7.5% VAT. What is the total bill?",
+"a":"The total bill is 43,000 naira. Working: 5% of 40,000 is 2,000 and 2.5% is 1,000, so 7.5% VAT is 3,000; 40,000 + 3,000 = 43,000.",
+"w":"Nigeria's standard VAT rate is 7.5%, which you can find by adding 5% and 2.5%.",
+"s":1,
+"r":0
+},
+{
+"id":"c2b98e68f",
+"t":5,
+"q":"A buyer purchases land for 2,000,000 naira and must pay 2% stamp duty. How much is the stamp duty?",
+"a":"The stamp duty is 40,000 naira. Working: 1% of 2,000,000 is 20,000, so 2% is 20,000 x 2 = 40,000.",
+"w":"Stamp duty is a tax on legal documents transferring property or rights.",
+"s":1,
+"r":0
+},
+{
+"id":"c516e332a",
+"t":5,
+"q":"An estate worth 900,000 naira pays 100,000 naira in debts first, then splits the rest equally among 4 children. How much does each child get?",
+"a":"Each child gets 200,000 naira. Working: 900,000 - 100,000 debts = 800,000 left; 800,000 / 4 = 200,000.",
+"w":"In estate administration, valid debts are settled before beneficiaries receive their shares.",
+"s":1,
+"r":0
+},
+{
+"id":"c58d85332",
+"t":5,
+"q":"A tenant owes 3 months of rent at 30,000 naira per month, and the landlord holds a 25,000 naira security deposit. How much balance does the tenant still owe?",
+"a":"The tenant still owes 65,000 naira. Working: 3 x 30,000 = 90,000 total rent, minus the 25,000 deposit = 65,000.",
+"w":"A security deposit can be set off against proven unpaid rent at the end of a tenancy.",
+"s":1,
+"r":0
+},
+{
+"id":"cda3c422e",
+"t":5,
+"q":"An appeal court reduces a 250,000 naira fine by 20%. What is the new fine?",
+"a":"The new fine is 200,000 naira. Working: 20% of 250,000 is 50,000, so 250,000 - 50,000 = 200,000.",
+"w":"Reducing an amount by 20% is the same as taking 80% of the original figure.",
+"s":1,
+"r":0
+}
+]
+}

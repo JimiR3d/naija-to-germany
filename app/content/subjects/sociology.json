@@ -1,0 +1,418 @@
+{
+"label":"Sociology, psychology and social work",
+"topics":[
+"Socialization & Groups",
+"Society & Theories",
+"Research Methods",
+"Basic Psychology",
+"Social Work",
+"Survey Math"
+],
+"cards":[
+{
+"id":"c085afd03",
+"t":0,
+"q":"What is the concept of socialization?",
+"a":"Socialization is the lifelong process through which people learn the norms, values, language, and skills of their society. It helps individuals fit into groups and take on social roles.",
+"w":"Without socialization, people would not know how to communicate or cooperate with others.",
+"s":0,
+"r":1
+},
+{
+"id":"cb9a85062",
+"t":0,
+"q":"What are primary and secondary groups?",
+"a":"Primary groups are small, close, and lasting groups with strong emotional ties, like family and close friends. Secondary groups are larger, formal, and goal-focused, like coworkers or a university class.",
+"w":"The main difference is emotional closeness versus shared practical goals.",
+"s":0,
+"r":1
+},
+{
+"id":"c07a55c09",
+"t":0,
+"q":"What are social norms and social values?",
+"a":"Social values are shared beliefs about what is good, right, or important, such as honesty or respect. Social norms are the specific rules of behavior that put those values into practice, like greeting elders.",
+"w":"Values are the big ideals, and norms are the daily rules that protect them.",
+"s":0,
+"r":1
+},
+{
+"id":"c8efd5fd8",
+"t":1,
+"q":"What is social stratification?",
+"a":"Social stratification is the way a society ranks people into layers based on wealth, income, education, power, or status. It creates unequal access to resources and life chances.",
+"w":"Think of society like layers of rock where some groups sit above others.",
+"s":0,
+"r":1
+},
+{
+"id":"c9b7067e1",
+"t":1,
+"q":"What is the difference between classism and capitalism in society?",
+"a":"Capitalism is an economic system where private owners control businesses and aim for profit in a market. Classism is prejudice or discrimination against people based on their social class.",
+"w":"Capitalism is how an economy runs, while classism is unfair treatment tied to class.",
+"s":0,
+"r":1
+},
+{
+"id":"c2d9f2c7d",
+"t":0,
+"q":"What are the main agents of socialization?",
+"a":"The main agents of socialization are the family, school, peer groups, mass media, and religion. The family is the first and most influential agent during childhood.",
+"w":"Each agent teaches different rules for different stages of life.",
+"s":0,
+"r":0
+},
+{
+"id":"c94408710",
+"t":0,
+"q":"What is the difference between ascribed status and achieved status?",
+"a":"Ascribed status is a social position you are born into or receive without choice, like age or sex. Achieved status is a position you earn through effort or choice, like becoming a graduate or nurse.",
+"w":"Ascribed is given to you, while achieved is earned by your actions.",
+"s":0,
+"r":0
+},
+{
+"id":"c335de064",
+"t":1,
+"q":"What are social institutions? Give three examples.",
+"a":"Social institutions are stable patterns of rules and organizations that meet basic needs of society. Common examples are the family, education, government, economy, and religion.",
+"w":"Institutions keep society organized across generations even as individual people change.",
+"s":0,
+"r":0
+},
+{
+"id":"c7dd698c5",
+"t":1,
+"q":"What is functionalism in sociology?",
+"a":"Functionalism sees society as a system of connected parts that work together to keep order and stability. Each institution, like family or law, has a useful job that helps society survive.",
+"w":"It compares society to a human body where every organ has a role.",
+"s":0,
+"r":0
+},
+{
+"id":"c8b53845f",
+"t":1,
+"q":"What is conflict theory in sociology?",
+"a":"Conflict theory argues that society is shaped by competition between groups over limited resources like wealth and power. Linked to Karl Marx, it focuses on inequality and how dominant groups keep control.",
+"w":"It asks who benefits from the current rules and who loses out.",
+"s":0,
+"r":0
+},
+{
+"id":"cb224e5e9",
+"t":1,
+"q":"What is symbolic interactionism?",
+"a":"Symbolic interactionism focuses on small-scale, face-to-face interactions and how people create meaning through symbols like words and gestures. It shows that society is built through everyday communication.",
+"w":"Unlike big-picture theories, it zooms in on how people interpret daily life.",
+"s":0,
+"r":0
+},
+{
+"id":"cd72860ed",
+"t":1,
+"q":"What is culture, and how do material and non-material culture differ?",
+"a":"Culture is the shared way of life of a group, passed down through learning. Material culture includes physical objects like clothes and tools, while non-material culture includes beliefs, language, and customs.",
+"w":"Material culture can be touched, while non-material culture lives in people's minds and habits.",
+"s":0,
+"r":0
+},
+{
+"id":"ce590162e",
+"t":1,
+"q":"What are deviance and social control?",
+"a":"Deviance is any behavior that breaks a society's norms, from minor rudeness to serious crime. Social control is the set of rewards, rules, and punishments used to encourage people to follow norms.",
+"w":"Deviance depends on the rules of a given group, not just the act itself.",
+"s":0,
+"r":0
+},
+{
+"id":"ca9a5cd0b",
+"t":2,
+"q":"What is the difference between qualitative and quantitative research?",
+"a":"Quantitative research uses numbers, surveys, and statistics to measure patterns across large groups. Qualitative research uses interviews, observations, and words to understand deeper meanings and experiences.",
+"w":"Quantitative asks how many or how much, while qualitative asks why and how.",
+"s":0,
+"r":0
+},
+{
+"id":"ceae7a8a5",
+"t":2,
+"q":"What is a hypothesis in social research?",
+"a":"A hypothesis is a clear, testable statement predicting a relationship between two or more variables. Researchers collect data to see whether the evidence supports or rejects it.",
+"w":"It turns a broad research question into something you can actually test.",
+"s":0,
+"r":0
+},
+{
+"id":"c9933d45b",
+"t":2,
+"q":"What is random sampling, and why is it useful?",
+"a":"Random sampling gives every person in the target population an equal chance of being chosen for a study. It reduces selection bias and helps findings represent the wider population.",
+"w":"Fair selection makes survey results much more trustworthy.",
+"s":0,
+"r":0
+},
+{
+"id":"c2b16f5b8",
+"t":2,
+"q":"What is the difference between reliability and validity in research?",
+"a":"Reliability means a test or survey gives consistent results when repeated under the same conditions. Validity means the tool actually measures what it claims to measure.",
+"w":"A broken scale can be reliable by giving the same wrong weight every time, yet not valid.",
+"s":0,
+"r":0
+},
+{
+"id":"cad228cfa",
+"t":2,
+"q":"What are independent and dependent variables?",
+"a":"The independent variable is the factor the researcher changes or believes is the cause. The dependent variable is the outcome that is measured to see if it changes.",
+"w":"The dependent variable depends on what happens to the independent variable.",
+"s":0,
+"r":0
+},
+{
+"id":"c50a5d2c6",
+"t":3,
+"q":"What is Pavlov's classical conditioning?",
+"a":"Classical conditioning is learning by pairing a neutral stimulus with one that naturally triggers a response. In Pavlov's experiment, dogs learned to salivate at the sound of a bell paired with food.",
+"w":"It explains how automatic habits and fears form through association.",
+"s":0,
+"r":0
+},
+{
+"id":"c3d93557b",
+"t":3,
+"q":"What is Skinner's operant conditioning?",
+"a":"Operant conditioning is learning through the consequences of behavior. Rewards (reinforcement) make a behavior more likely to happen again, while punishments make it less likely.",
+"w":"People repeat actions that bring good outcomes and avoid those that bring bad ones.",
+"s":0,
+"r":0
+},
+{
+"id":"cdd29558c",
+"t":3,
+"q":"What are Freud's three parts of personality?",
+"a":"Freud divided personality into the id, ego, and superego. The id seeks instant pleasure, the superego holds moral rules, and the ego balances both with reality.",
+"w":"The ego acts like a referee between basic urges and conscience.",
+"s":0,
+"r":0
+},
+{
+"id":"c09395bf7",
+"t":3,
+"q":"What is Maslow's hierarchy of needs?",
+"a":"Maslow's hierarchy ranks human needs in five levels from basic survival to self-actualization. People generally satisfy physical and safety needs before focusing on love, esteem, and personal growth.",
+"w":"It is hard to focus on self-growth when food or safety is missing.",
+"s":0,
+"r":0
+},
+{
+"id":"c1adab091",
+"t":3,
+"q":"How do short-term memory and long-term memory differ?",
+"a":"Short-term memory holds a small amount of information for a few seconds, like a phone number you just heard. Long-term memory stores vast amounts of information for days, years, or a lifetime.",
+"w":"Rehearsal and meaning help move information from short-term to long-term storage.",
+"s":0,
+"r":0
+},
+{
+"id":"c7a5db6f4",
+"t":3,
+"q":"What is the nature versus nurture debate in psychology?",
+"a":"The debate asks how much of human behavior comes from genetics and biology (nature) versus environment and life experience (nurture). Most psychologists agree that both interact to shape a person.",
+"w":"Genes set potentials, while environment shapes how those traits develop.",
+"s":0,
+"r":0
+},
+{
+"id":"c7cc14c77",
+"t":3,
+"q":"What is Bandura's observational learning?",
+"a":"Observational learning means people learn new behaviors by watching and imitating others, called models. Bandura's Bobo doll study showed children copy aggressive actions they see adults perform.",
+"w":"You do not need direct rewards to learn; watching someone else can be enough.",
+"s":0,
+"r":0
+},
+{
+"id":"c55f6ec7b",
+"t":3,
+"q":"What is cognitive dissonance?",
+"a":"Cognitive dissonance is the mental discomfort people feel when their beliefs and actions clash. To reduce the discomfort, people either change their behavior or justify it by changing their attitude.",
+"w":"It explains why people make excuses when they act against their own values.",
+"s":0,
+"r":0
+},
+{
+"id":"c44b65a0f",
+"t":4,
+"q":"What is the main goal of social work?",
+"a":"Social work is a practice-based profession that helps individuals, families, and communities solve problems and improve well-being. It promotes social justice, human rights, and empowerment.",
+"w":"Social work links personal support with fairer social conditions.",
+"s":0,
+"r":0
+},
+{
+"id":"c4dda6246",
+"t":4,
+"q":"What are micro, mezzo, and macro levels of social work?",
+"a":"Micro social work supports individuals and families directly, such as counseling. Mezzo work focuses on groups and local communities, while macro work targets policies, laws, and large systems.",
+"w":"The three levels move from one person, to local groups, to whole-society change.",
+"s":0,
+"r":0
+},
+{
+"id":"c727d33e6",
+"t":4,
+"q":"Why are confidentiality and informed consent important in social work?",
+"a":"Confidentiality keeps a client's personal information private unless there is a legal duty to prevent serious harm, and informed consent means clients clearly understand and agree to the help being offered. They are important because they build trust, protect privacy and client choice, and encourage honest communication.",
+"w":"Both principles build trust and respect the client's right to decide.",
+"s":0,
+"r":0
+},
+{
+"id":"cfe0bfc24",
+"t":4,
+"q":"What is the difference between social casework and social group work?",
+"a":"Social casework works one-on-one with an individual or family to address personal challenges. Social group work brings people with shared needs together to learn and support each other.",
+"w":"Casework tailors help to one client, while group work uses peer support.",
+"s":0,
+"r":0
+},
+{
+"id":"ce546d0c5",
+"t":4,
+"q":"What do empowerment and advocacy mean in social work?",
+"a":"Empowerment helps clients build the skills and confidence to take control of their own lives. Advocacy means speaking up for or alongside clients so they receive fair treatment and needed services.",
+"w":"Empowerment builds strength from within, while advocacy removes outside barriers.",
+"s":0,
+"r":0
+},
+{
+"id":"ca9ba960a",
+"t":5,
+"q":"Five survey respondents gave stress scores of 4, 6, 8, 6, and 6. What is the mean score?",
+"a":"Add all five scores: 4 + 6 + 8 + 6 + 6 = 30. Divide by 5 respondents: 30 / 5 = 6. The mean score is 6.",
+"w":"The mean is the total of all values divided by how many values there are.",
+"s":1,
+"r":0
+},
+{
+"id":"c9dd5df92",
+"t":5,
+"q":"In a survey of 200 students, 50 said they live with family. What percentage is that?",
+"a":"Divide 50 by 200 to get 0.25. Multiply by 100 to convert to a percentage: 0.25 x 100 = 25%.",
+"w":"A percentage is the part divided by the whole, times 100.",
+"s":1,
+"r":0
+},
+{
+"id":"c67f817d5",
+"t":5,
+"q":"In a community survey of 80 people, 30% reported feeling lonely. How many people is that?",
+"a":"Find 10% of 80, which is 8. Multiply by 3 for 30%: 8 x 3 = 24 people.",
+"w":"Breaking a percentage into 10% chunks makes mental math fast and accurate.",
+"s":1,
+"r":0
+},
+{
+"id":"c0859ee0c",
+"t":5,
+"q":"A researcher sent out 250 questionnaires and received 150 back. What is the response rate in percent?",
+"a":"Divide 150 by 250, which simplifies to 3 / 5 = 0.6. Multiply by 100 to get a 60% response rate.",
+"w":"Reducing the fraction first makes division without a calculator much easier.",
+"s":1,
+"r":0
+},
+{
+"id":"cf3080d6a",
+"t":5,
+"q":"Seven clients rated a workshop as 3, 7, 5, 9, 4, 6, and 8. What is the median rating?",
+"a":"Sort the numbers from lowest to highest: 3, 4, 5, 6, 7, 8, 9. The middle value (4th number) is 6.",
+"w":"Always sort the data first before picking the middle value.",
+"s":1,
+"r":0
+},
+{
+"id":"cf2b3393f",
+"t":5,
+"q":"Six students scored 10, 14, 12, 18, 16, and 20 on a memory quiz. What is the median score?",
+"a":"Sort the scores: 10, 12, 14, 16, 18, 20. Average the two middle numbers: (14 + 16) / 2 = 15.",
+"w":"When there is an even count of values, the median is the average of the middle two.",
+"s":1,
+"r":0
+},
+{
+"id":"c838c6900",
+"t":5,
+"q":"In a client group, anxiety scores were 12, 18, 25, 9, and 21. What is the range?",
+"a":"Find the highest score (25) and the lowest score (9). Subtract them: 25 - 9 = 16.",
+"w":"Range shows how spread out the scores are from lowest to highest.",
+"s":1,
+"r":0
+},
+{
+"id":"cbaedb9ec",
+"t":5,
+"q":"Monthly visits to a youth center rose from 40 to 50. What is the percentage increase?",
+"a":"Find the increase: 50 - 40 = 10. Divide by the starting number and multiply by 100: (10 / 40) x 100 = 25%.",
+"w":"Always divide the change by the original starting value, not the new value.",
+"s":1,
+"r":0
+},
+{
+"id":"c93bb741d",
+"t":5,
+"q":"A support program had 60 clients in week one and 45 in week four. What is the percentage drop?",
+"a":"Find the drop: 60 - 45 = 15. Divide by the starting number and multiply by 100: (15 / 60) x 100 = 25%.",
+"w":"Percentage drop measures how much was lost compared to where you started.",
+"s":1,
+"r":0
+},
+{
+"id":"c67340f4f",
+"t":5,
+"q":"Group A has 10 students with a mean score of 60, and Group B has 10 students with a mean score of 80. What is the overall mean?",
+"a":"Total points = (10 x 60) + (10 x 80) = 600 + 800 = 1400. Divide by 20 students: 1400 / 20 = 70.",
+"w":"Multiply each group size by its mean to get totals before dividing by the full count.",
+"s":1,
+"r":0
+},
+{
+"id":"c31443d54",
+"t":5,
+"q":"In a poll of 120 adults, 45% agreed and 35% disagreed. How many adults were undecided?",
+"a":"Find the remaining percent: 100% - (45% + 35%) = 20%. Calculate 20% of 120: 0.20 x 120 = 24 adults.",
+"w":"All survey categories add up to 100%, so you can find the missing share first.",
+"s":1,
+"r":0
+},
+{
+"id":"cbb9bf9a0",
+"t":5,
+"q":"A sample of 100 people has a 3:2 ratio of women to men. How many women are in the sample?",
+"a":"Add the ratio parts: 3 + 2 = 5 parts. Each part is 100 / 5 = 20, so women = 3 x 20 = 60.",
+"w":"Divide the total by the sum of the ratio parts to find the value of one part.",
+"s":1,
+"r":0
+},
+{
+"id":"c1858d376",
+"t":5,
+"q":"In a survey, 2 households had 1 child, 3 had 2 children, and 5 had 3 children. What is the mean number of children?",
+"a":"Total children = (2 x 1) + (3 x 2) + (5 x 3) = 2 + 6 + 15 = 23. Total households = 2 + 3 + 5 = 10, so the mean is 23 / 10 = 2.3.",
+"w":"Multiply each value by its frequency, add them up, then divide by the total count.",
+"s":1,
+"r":0
+},
+{
+"id":"ce0104a77",
+"t":5,
+"q":"In a survey, 36 people said yes, which was 40% of all respondents. How many people took the survey?",
+"a":"Divide 36 by 0.40, or find 10% first: 36 / 4 = 9 people per 10%. Multiply by 10 to get 90 respondents.",
+"w":"Finding 10% first is an easy way to work backwards to 100% without a calculator.",
+"s":1,
+"r":0
+}
+]
+}

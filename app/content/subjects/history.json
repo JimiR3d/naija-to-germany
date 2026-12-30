@@ -1,0 +1,418 @@
+{
+"label":"History, philosophy and religious studies",
+"topics":[
+"Historical Method",
+"Nigerian and African History",
+"World History and Wars",
+"Philosophy and Logic",
+"Ethics and World Religions",
+"Dates, Centuries and Percentages"
+],
+"cards":[
+{
+"id":"cc40d2c8c",
+"t":4,
+"q":"What is ethics and why is it important in philosophy?",
+"a":"Ethics is the branch of philosophy that studies right and wrong human conduct. It is important because it gives clear standards for judging actions, making fair laws, and living well with others.",
+"w":"Ethics turns ideas about goodness into practical guides for everyday decisions.",
+"s":0,
+"r":1
+},
+{
+"id":"c2416f4d6",
+"t":4,
+"q":"What is utilitarianism?",
+"a":"Utilitarianism is an ethical theory that says the right action is the one that creates the greatest happiness for the greatest number of people. It judges actions by their results rather than by intentions alone.",
+"w":"Thinkers like Jeremy Bentham and John Stuart Mill used overall well-being to test laws and choices.",
+"s":0,
+"r":1
+},
+{
+"id":"c49b81230",
+"t":3,
+"q":"Name one philosopher and briefly describe their contribution to philosophy.",
+"a":"Aristotle was an ancient Greek philosopher who founded formal logic through the syllogism. He also shaped ethics by teaching that virtue is a balanced habit between two extremes.",
+"w":"Choosing a major thinker with two clear achievements makes your answer fast and easy to remember.",
+"s":0,
+"r":1
+},
+{
+"id":"cc7f8f8a5",
+"t":0,
+"q":"What is historical causation?",
+"a":"Historical causation is the study of why past events happened and how earlier actions or conditions led to later outcomes. Historians separate long-term background causes from immediate triggers.",
+"w":"History is more than a list of dates; causation explains how one event leads to another.",
+"s":0,
+"r":1
+},
+{
+"id":"c3bb952e0",
+"t":0,
+"q":"What is historiography?",
+"a":"Historiography is the study of how history is written and how historians' methods and views change over time. It examines the sources, biases, and debates behind historical books and articles.",
+"w":"History studies the past itself, while historiography studies how people write about the past.",
+"s":0,
+"r":1
+},
+{
+"id":"cb4d68d94",
+"t":2,
+"q":"What was the Treaty of Versailles in modern history?",
+"a":"The Treaty of Versailles was the 1919 peace agreement that officially ended World War I between Germany and the Allied powers. It forced Germany to accept war guilt, lose territory, cut its military, and pay heavy reparations.",
+"w":"Signed in France, it redrew European borders and set up the League of Nations.",
+"s":0,
+"r":1
+},
+{
+"id":"cbb1bccb9",
+"t":3,
+"q":"What is the meaning of existentialism?",
+"a":"Existentialism is a philosophy focused on individual freedom, personal responsibility, and the search for meaning in life. Thinkers like Jean-Paul Sartre argued that humans are not born with a fixed purpose and must create their own through choices.",
+"w":"Its famous idea is that existence comes before essence, meaning your actions define who you become.",
+"s":0,
+"r":1
+},
+{
+"id":"c87e3f4c7",
+"t":2,
+"q":"Why was the Treaty of Versailles important in modern history?",
+"a":"The Treaty of Versailles reshaped Europe after World War I and created the League of Nations to keep peace. Its harsh terms caused anger and economic hardship in Germany, which helped bring about World War II.",
+"w":"Note that test reports sometimes mistype Versailles as versatility, so connect both to the 1919 peace treaty.",
+"s":0,
+"r":1
+},
+{
+"id":"c076fbca0",
+"t":3,
+"q":"What is the difference between metaphysics and epistemology?",
+"a":"Metaphysics studies what exists and the basic nature of reality, such as mind, matter, and free will. Epistemology studies what knowledge is, how we gain it, and how we prove a belief is true.",
+"w":"Metaphysics asks what is real, while epistemology asks how we know it.",
+"s":0,
+"r":1
+},
+{
+"id":"c518ff948",
+"t":0,
+"q":"What is the difference between primary and secondary sources in historical research?",
+"a":"A primary source is first-hand evidence from the time being studied, such as a diary, treaty, or speech. A secondary source is a later work that analyzes or explains primary sources, such as a history textbook or journal article.",
+"w":"Primary sources take you straight to the event, while secondary sources show how later scholars interpret it.",
+"s":0,
+"r":1
+},
+{
+"id":"ca603dae4",
+"t":0,
+"q":"What is oral tradition and why does it matter in African history?",
+"a":"Oral tradition is historical knowledge passed down by word of mouth through stories, songs, and proverbs. It is vital in African history because many pre-colonial societies kept their records orally rather than in writing.",
+"w":"Historians check oral accounts against archaeology and written records to guard against memory changes.",
+"s":0,
+"r":0
+},
+{
+"id":"cca8b131d",
+"t":0,
+"q":"What is the difference between external and internal criticism of a historical source?",
+"a":"External criticism checks whether a source is genuine by testing its age, author, and origin. Internal criticism checks whether the content is accurate and free from bias or error.",
+"w":"External criticism asks if the document is real; internal criticism asks if its claims are true.",
+"s":0,
+"r":0
+},
+{
+"id":"c355bf438",
+"t":1,
+"q":"What was the 1914 Amalgamation of Nigeria?",
+"a":"In 1914, British Governor-General Lord Frederick Lugard merged the Northern and Southern Protectorates into one colony called Nigeria. Britain did this mainly for administrative ease and to use revenue from the South to fund the North.",
+"w":"Amalgamation created Nigeria's modern borders without consulting the different peoples inside them.",
+"s":0,
+"r":0
+},
+{
+"id":"cce561c09",
+"t":1,
+"q":"What was Indirect Rule in colonial Nigeria?",
+"a":"Indirect Rule was the British system of governing colonies through existing local chiefs and traditional institutions. It worked smoothly in Northern Nigeria where emirates were centralized, but faced strong resistance in the East, such as the 1929 Aba Women's War.",
+"w":"Britain used local rulers to save money and reduce the number of European officers needed.",
+"s":0,
+"r":0
+},
+{
+"id":"cc34a1ca0",
+"t":1,
+"q":"What happened at the Berlin Conference of 1884 to 1885?",
+"a":"European powers met in Berlin to set rules for claiming and dividing African territory during the Scramble for Africa. No African leaders were invited, and the new borders ignored existing ethnic and political boundaries.",
+"w":"Many modern African national borders still trace back to the colonial lines drawn after Berlin.",
+"s":0,
+"r":0
+},
+{
+"id":"c3fb283ab",
+"t":1,
+"q":"How did the Trans-Atlantic Slave Trade affect West Africa?",
+"a":"The Trans-Atlantic Slave Trade forcibly removed millions of young West Africans between the 16th and 19th centuries. It caused severe population loss, fueled wars between kingdoms, and weakened local economies and societies.",
+"w":"Losing millions of productive people slowed economic growth across West Africa for generations.",
+"s":0,
+"r":0
+},
+{
+"id":"c0565ee2d",
+"t":1,
+"q":"What changed in Nigeria between independence in 1960 and becoming a republic in 1963?",
+"a":"Nigeria gained political independence from Britain on October 1, 1960, but the British Queen remained head of state. On October 1, 1963, Nigeria became a republic, replacing the Queen with a Nigerian president, Nnamdi Azikiwe.",
+"w":"Independence gave self-rule, while republican status ended the last constitutional link to the British crown.",
+"s":0,
+"r":0
+},
+{
+"id":"ccc5f7ba8",
+"t":1,
+"q":"What was the Nigerian Civil War (1967 to 1970)?",
+"a":"The Nigerian Civil War was a three-year conflict between the Federal Government of Nigeria and the breakaway Eastern Region, called Biafra. It followed political crises, two military coups in 1966, and severe ethnic tensions.",
+"w":"The war ended in 1970 with Biafra's surrender and the federal policy of no victor, no vanquished.",
+"s":0,
+"r":0
+},
+{
+"id":"c1f86ce26",
+"t":2,
+"q":"What were the main causes of World War I?",
+"a":"The four main long-term causes were militarism, rival alliances, imperialism, and nationalism. The immediate trigger was the assassination of Archduke Franz Ferdinand of Austria-Hungary in Sarajevo in June 1914.",
+"w":"You can remember the four long-term causes with the word MAIN.",
+"s":0,
+"r":0
+},
+{
+"id":"c31974ef8",
+"t":2,
+"q":"What were the main causes of World War II?",
+"a":"Major causes included harsh Treaty of Versailles terms, the rise of fascist regimes in Germany and Italy, and the failure of appeasement. The war began in Europe when Germany invaded Poland in September 1939.",
+"w":"Unresolved problems from World War I and weak international enforcement let aggression grow.",
+"s":0,
+"r":0
+},
+{
+"id":"cca9a28ee",
+"t":2,
+"q":"What was the Cold War?",
+"a":"The Cold War (1947 to 1991) was a political, military, and ideological rivalry between the United States and the Soviet Union. It was called cold because the two superpowers avoided direct war with each other, fighting through alliances and proxy conflicts instead.",
+"w":"It split the world into Western capitalist and Eastern communist blocs until the Soviet Union collapsed in 1991.",
+"s":0,
+"r":0
+},
+{
+"id":"cba80679f",
+"t":2,
+"q":"What was the Industrial Revolution?",
+"a":"The Industrial Revolution was the shift from hand-made goods to machine-based factory production that began in Britain in the 18th century. It sped up transport, grew cities, and changed how people worked and traded worldwide.",
+"w":"Steam power and factories turned mainly farming economies into modern industrial ones.",
+"s":0,
+"r":0
+},
+{
+"id":"c98f1588b",
+"t":3,
+"q":"What is the difference between deductive and inductive reasoning?",
+"a":"Deductive reasoning starts from general premises to reach a logically certain conclusion. Inductive reasoning starts from specific observations to reach a general conclusion that is probable, not guaranteed.",
+"w":"Deduction goes from general to specific with certainty; induction goes from specific to general with probability.",
+"s":0,
+"r":0
+},
+{
+"id":"c170cf546",
+"t":3,
+"q":"What is the difference between rationalism and empiricism?",
+"a":"Rationalism holds that reason and logical thought are the primary sources of knowledge, as argued by Rene Descartes. Empiricism holds that knowledge comes mainly from sensory experience and observation, as argued by John Locke.",
+"w":"Rationalists trust the mind first; empiricists trust the senses and evidence first.",
+"s":0,
+"r":0
+},
+{
+"id":"ccc02d4db",
+"t":3,
+"q":"What is a logical fallacy? Give one example.",
+"a":"A logical fallacy is an error in reasoning that makes an argument invalid or weak. One common example is ad hominem, which attacks the speaker's character instead of answering their argument.",
+"w":"Spotting fallacies helps you tell the difference between a persuasive trick and a sound proof.",
+"s":0,
+"r":0
+},
+{
+"id":"c6c3185c9",
+"t":3,
+"q":"What is the Socratic method?",
+"a":"The Socratic method is a way of teaching and thinking that uses a series of careful questions to examine beliefs. By exposing weak assumptions or contradictions, it guides people toward clearer definitions and truth.",
+"w":"Named after Socrates, it tests ideas through dialogue instead of just giving lectures.",
+"s":0,
+"r":0
+},
+{
+"id":"c69b4a9ad",
+"t":3,
+"q":"What is social contract theory?",
+"a":"Social contract theory says governments get their rightful authority from an agreement among the people to follow laws in exchange for safety and rights. Key thinkers include Thomas Hobbes, John Locke, and Jean-Jacques Rousseau.",
+"w":"This idea laid the foundation for modern democracy and human rights.",
+"s":0,
+"r":0
+},
+{
+"id":"ca431bcdd",
+"t":4,
+"q":"What is the difference between deontology and utilitarianism?",
+"a":"Deontology, linked to Immanuel Kant, says an action is right if it follows a moral duty or universal rule, regardless of the outcome. Utilitarianism judges an action by its consequences, aiming for the greatest overall happiness.",
+"w":"Deontology asks whether the rule is right; utilitarianism asks whether the result is good.",
+"s":0,
+"r":0
+},
+{
+"id":"cf7ca63f0",
+"t":4,
+"q":"What is the difference between monotheism and polytheism?",
+"a":"Monotheism is the belief in one single God, as practiced in Christianity, Islam, and Judaism. Polytheism is the belief in many gods and goddesses, as seen in ancient Greek and Roman religions.",
+"w":"Mono means one and poly means many; theos means god.",
+"s":0,
+"r":0
+},
+{
+"id":"cb8f969c9",
+"t":4,
+"q":"What are the Five Pillars of Islam?",
+"a":"The Five Pillars of Islam are the core religious duties of a Muslim: faith (Shahada), five daily prayers (Salat), charity to the poor (Zakat), fasting during Ramadan (Sawm), and pilgrimage to Mecca (Hajj) if able.",
+"w":"They form the practical framework of worship and community life in Islam.",
+"s":0,
+"r":0
+},
+{
+"id":"cf197beea",
+"t":4,
+"q":"What are the main features of African Traditional Religion?",
+"a":"African Traditional Religion generally includes belief in a Supreme Being, respect for ancestors and spiritual forces, and strong moral duties to the community. Its teachings are preserved through rituals, shrines, and oral traditions rather than one sacred book.",
+"w":"Although beliefs vary across ethnic groups, reverence for God, ancestors, and community harmony are shared themes.",
+"s":0,
+"r":0
+},
+{
+"id":"c84f5e4e8",
+"t":5,
+"q":"Nigeria was amalgamated in 1914 and gained independence in 1960. How many years passed between these two events?",
+"a":"Subtract 1914 from 1960: 1960 - 1914 = 46 years.",
+"w":"For two AD dates, simply subtract the earlier year from the later year.",
+"s":1,
+"r":0
+},
+{
+"id":"c8bf354d0",
+"t":5,
+"q":"Socrates was born in 470 BC and died in 399 BC. How old was he when he died?",
+"a":"For two BC dates, subtract the smaller number from the larger: 470 - 399 = 71 years old.",
+"w":"BC dates count backward toward year 1, so the birth year has the larger number.",
+"s":1,
+"r":0
+},
+{
+"id":"c5054f5da",
+"t":5,
+"q":"Emperor Augustus was born in 63 BC and died in AD 14. How many years separate 63 BC and AD 14?",
+"a":"Add the two numbers and subtract 1 because there is no year zero: 63 + 14 - 1 = 76 years.",
+"w":"When crossing from BC to AD, always add the years and take away 1 for the missing year zero.",
+"s":1,
+"r":0
+},
+{
+"id":"ce70ea298",
+"t":5,
+"q":"Which century does the year 1884 belong to?",
+"a":"Take the first two digits (18) and add 1: 18 + 1 = 19. The year 1884 is in the 19th century.",
+"w":"Because years 1 to 100 are the 1st century, the century number is always one more than the number of whole hundreds for years not ending in 00.",
+"s":1,
+"r":0
+},
+{
+"id":"c767df8dc",
+"t":5,
+"q":"Which century does the year 1900 belong to?",
+"a":"Years ending in 00 are the final year of their century, so divide 1900 by 100: 1900 / 100 = 19. The year 1900 is in the 19th century.",
+"w":"The 19th century ran from 1801 to 1900, and the 20th century started in 1901.",
+"s":1,
+"r":0
+},
+{
+"id":"c1d92466e",
+"t":5,
+"q":"World War II started in 1939 and ended in 1945. How many years did it last?",
+"a":"Subtract the start year from the end year: 1945 - 1939 = 6 years.",
+"w":"Quick date differences are common short sums in history tests.",
+"s":1,
+"r":0
+},
+{
+"id":"c57201468",
+"t":5,
+"q":"World War I ended in 1918 and World War II began in 1939. How many years were between the two wars?",
+"a":"Subtract 1918 from 1939: 1939 - 1918 = 21 years.",
+"w":"This 21-year gap is known in modern history as the interwar period.",
+"s":1,
+"r":0
+},
+{
+"id":"c9793b567",
+"t":5,
+"q":"An archive holds 200 historical documents, and 25% are primary sources. How many primary sources are in the archive?",
+"a":"25% is one quarter. Multiply 200 by 25 and divide by 100 (or divide 200 by 4): 200 / 4 = 50 primary sources.",
+"w":"Turning common percentages like 25% into fractions (1/4) makes mental math fast.",
+"s":1,
+"r":0
+},
+{
+"id":"c02ac40a8",
+"t":5,
+"q":"In a class of 50 students, 15 study religious studies. What percentage of the class studies religious studies?",
+"a":"Divide 15 by 50 and multiply by 100: (15 / 50) * 100 = 30%.",
+"w":"When the total is 50, you can also just double the part (15 * 2 = 30) to get the percentage.",
+"s":1,
+"r":0
+},
+{
+"id":"c4e86b00c",
+"t":5,
+"q":"A museum had 400 visitors in May and 500 visitors in June. What was the percentage increase?",
+"a":"First find the increase: 500 - 400 = 100. Divide by the original number (400) and multiply by 100: (100 / 400) * 100 = 25%.",
+"w":"Always divide the change by the starting value, not the new value.",
+"s":1,
+"r":0
+},
+{
+"id":"c344aa156",
+"t":5,
+"q":"A town's population fell from 800 to 600 after a conflict. What was the percentage decrease?",
+"a":"First find the decrease: 800 - 600 = 200. Divide by the original population (800) and multiply by 100: (200 / 800) * 100 = 25%.",
+"w":"200 out of 800 simplifies to 1/4, which is 25%.",
+"s":1,
+"r":0
+},
+{
+"id":"c02306450",
+"t":5,
+"q":"30 artifacts make up 15% of a museum collection. How many artifacts are in the whole collection?",
+"a":"If 15% equals 30, then 1% equals 30 / 15 = 2. Multiply by 100 to find 100%: 2 * 100 = 200 artifacts.",
+"w":"Finding 1% first is the easiest way to work backward to the total without a calculator.",
+"s":1,
+"r":0
+},
+{
+"id":"c40d83948",
+"t":5,
+"q":"A faculty has 120 students in a 3:2 ratio of history to philosophy majors. How many are philosophy majors?",
+"a":"Add the ratio parts: 3 + 2 = 5 parts. One part is 120 / 5 = 24, so 2 parts equal 24 * 2 = 48 philosophy majors.",
+"w":"In ratio problems, always find the value of one part first.",
+"s":1,
+"r":0
+},
+{
+"id":"cd5c10bd5",
+"t":5,
+"q":"Four historical dynasties lasted 20, 30, 40, and 50 years. What is their average length?",
+"a":"Add the four lengths: 20 + 30 + 40 + 50 = 140. Divide by 4: 140 / 4 = 35 years.",
+"w":"The average (mean) is the sum of all values divided by how many values there are.",
+"s":1,
+"r":0
+}
+]
+}

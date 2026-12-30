@@ -1,0 +1,417 @@
+{
+"label":"Economics",
+"topics":[
+"Basics & Demand",
+"Costs & Firms",
+"Market Structures",
+"Macro & Policy",
+"Trade & Finance"
+],
+"cards":[
+{
+"id":"cdfbdcc80",
+"t":0,
+"q":"What is opportunity cost?",
+"a":"Opportunity cost is the value of the next best alternative you give up when you make a choice. Because resources are scarce, choosing one option means giving up another.",
+"w":"It shows the real cost of any decision, not just the money spent.",
+"s":0,
+"r":1
+},
+{
+"id":"cbe3dbc3f",
+"t":0,
+"q":"What is a scale of preference?",
+"a":"A scale of preference is a list of a person's or firm's wants arranged in order of importance, from the most urgent to the least urgent. It helps people decide how to spend limited resources first.",
+"w":"Listing needs in order makes choice easier when money or time is limited.",
+"s":0,
+"r":1
+},
+{
+"id":"c0710892a",
+"t":0,
+"q":"What is the difference between microeconomics and macroeconomics?",
+"a":"Microeconomics studies individual choices, such as households, firms, and single markets. Macroeconomics studies the whole economy, including GDP, inflation, and unemployment.",
+"w":"Micro looks at one tree, while macro looks at the whole forest.",
+"s":0,
+"r":1
+},
+{
+"id":"c711be5b8",
+"t":0,
+"q":"What are the main types of economic systems?",
+"a":"The main types are capitalist (market) economy, socialist (command) economy, and mixed economy. In a market system private owners decide, in a command system the state decides, and a mixed system combines both.",
+"w":"Most countries, including Nigeria and Germany, run mixed economies.",
+"s":0,
+"r":1
+},
+{
+"id":"ca33b8b20",
+"t":1,
+"q":"What are the factors of production?",
+"a":"The four factors of production are land (natural resources), labour (human effort), capital (tools and machines), and enterprise (the entrepreneur who combines them). Their rewards are rent, wages, interest, and profit.",
+"w":"Exams sometimes call these the means or keys of production.",
+"s":0,
+"r":1
+},
+{
+"id":"c5fceea57",
+"t":0,
+"q":"What is demand?",
+"a":"Demand is the willingness and ability of buyers to purchase a good or service at different prices over a given period. Wanting something without the money to pay for it is not effective demand.",
+"w":"Both desire and ability to pay must be present for demand to count.",
+"s":0,
+"r":1
+},
+{
+"id":"c65cc6076",
+"t":0,
+"q":"What is quantity demanded?",
+"a":"Quantity demanded is the exact number of units of a good that buyers are willing and able to buy at one specific price during a given period. It is represented by a single point on a demand curve.",
+"w":"Along a given demand curve, it changes only when the price of that good changes.",
+"s":0,
+"r":1
+},
+{
+"id":"cfa38e6ad",
+"t":0,
+"q":"What is the difference between demand and quantity demanded?",
+"a":"Demand is the whole relationship between prices and quantities (the entire demand curve), and it shifts when income or tastes change. Quantity demanded is the amount buyers are willing and able to buy at one specific price, and along a given demand curve it changes only when price changes.",
+"w":"A price change moves along the curve; other factors shift the whole curve.",
+"s":0,
+"r":1
+},
+{
+"id":"cf379c51b",
+"t":0,
+"q":"What is supply?",
+"a":"Supply is the willingness and ability of producers to offer a good or service for sale at various prices over a given period. Usually, higher prices encourage firms to supply more.",
+"w":"Sellers produce more when higher prices make production more profitable.",
+"s":0,
+"r":1
+},
+{
+"id":"c43844a66",
+"t":0,
+"q":"What is market equilibrium?",
+"a":"Market equilibrium is the state where quantity demanded equals quantity supplied at a given price. At this equilibrium price, there is no shortage and no surplus, so the price stays stable.",
+"w":"The market clears because everyone willing to buy or sell at that price can do so.",
+"s":0,
+"r":1
+},
+{
+"id":"c3c7f4ff4",
+"t":0,
+"q":"What is marginal utility?",
+"a":"Marginal utility is the extra satisfaction a consumer gets from consuming one additional unit of a good or service. According to the law of diminishing marginal utility, this extra satisfaction falls as you consume more.",
+"w":"The first cup of cold water gives more satisfaction than the fourth cup.",
+"s":0,
+"r":1
+},
+{
+"id":"c8fd1edae",
+"t":1,
+"q":"What is the difference between fixed cost and variable cost?",
+"a":"Fixed cost does not change with the level of output, such as rent or insurance. Variable cost rises and falls directly with output, such as raw materials and direct wages.",
+"w":"Even if a factory produces zero units, it still pays fixed costs.",
+"s":0,
+"r":1
+},
+{
+"id":"c7f04f59b",
+"t":1,
+"q":"What is average cost?",
+"a":"Average cost is the cost of producing one unit of output. It is found by dividing total cost by total quantity produced (AC = TC / Q).",
+"w":"Firms compare average cost to price to see if they make a profit per unit.",
+"s":0,
+"r":1
+},
+{
+"id":"cc6fafc5c",
+"t":1,
+"q":"What are economies of scale?",
+"a":"Economies of scale occur when a firm's average cost per unit falls as its output increases. This happens through bulk buying, specialized workers, and better use of machines.",
+"w":"Larger production spreads fixed costs over more units and improves efficiency.",
+"s":0,
+"r":1
+},
+{
+"id":"c83e3a179",
+"t":1,
+"q":"What is the difference between revenue and profit?",
+"a":"Revenue is the total money a business receives from selling its goods or services (Price x Quantity). Profit is what remains after subtracting total costs from total revenue.",
+"w":"A firm can have high revenue and still make a loss if its costs are higher.",
+"s":0,
+"r":1
+},
+{
+"id":"c2f01747d",
+"t":4,
+"q":"What is working capital?",
+"a":"Working capital is the money a business has available for its day-to-day operations. It is calculated as current assets minus current liabilities.",
+"w":"Positive working capital shows a firm can pay its short-term bills on time.",
+"s":0,
+"r":1
+},
+{
+"id":"c0b5777ec",
+"t":4,
+"q":"What is a balance sheet?",
+"a":"A balance sheet is a financial statement that shows a company's assets, liabilities, and owner's equity at a specific point in time. Assets always equal liabilities plus equity.",
+"w":"It gives a snapshot of what a business owns and owes on a single date.",
+"s":0,
+"r":1
+},
+{
+"id":"c602ab8fd",
+"t":1,
+"q":"What is a cooperative society?",
+"a":"A cooperative society is a business owned and run jointly by its members for their shared economic benefit. Each member usually has one vote, and profits are shared among members.",
+"w":"Pooling resources helps small farmers, traders, or savers get better terms.",
+"s":0,
+"r":1
+},
+{
+"id":"c8c7a5dd0",
+"t":2,
+"q":"What is market segmentation?",
+"a":"Market segmentation is dividing a broad market into smaller groups of buyers who share similar needs, ages, incomes, or locations. Firms use it to target each group with the right product and price.",
+"w":"Not all customers want the same thing, so targeting groups improves sales.",
+"s":0,
+"r":1
+},
+{
+"id":"c72c881ae",
+"t":3,
+"q":"What is GDP and how is it used in the Nigerian economy?",
+"a":"Gross Domestic Product (GDP) is the total monetary value of all final goods and services produced within a country in a year. In Nigeria, the government and investors use GDP to measure economic growth, compare sectors like oil and agriculture, and plan national budgets.",
+"w":"GDP is the main scorecard for how big an economy is and how fast it grows.",
+"s":0,
+"r":1
+},
+{
+"id":"ce3bb1fe3",
+"t":3,
+"q":"How is GDP measured?",
+"a":"GDP is measured in three ways: the output method (adding value added across industries), the income method (adding wages, rent, interest, and profits), and the expenditure method (C + I + G + X - M). All three should give the same total.",
+"w":"Every naira spent on final output becomes someone's income.",
+"s":0,
+"r":1
+},
+{
+"id":"c2e074193",
+"t":3,
+"q":"What is the average propensity to consume (APC)?",
+"a":"Average propensity to consume is the share of total income that households spend on consumption. It is calculated as total consumption divided by total income (APC = C / Y).",
+"w":"A high APC means people spend most of their income and save very little.",
+"s":0,
+"r":1
+},
+{
+"id":"cc35477ae",
+"t":3,
+"q":"What are the main functions of a central bank?",
+"a":"A central bank issues national currency, controls money supply and interest rates to keep prices stable, and acts as banker to the government and commercial banks. In Nigeria, this is the Central Bank of Nigeria (CBN).",
+"w":"It keeps the banking system safe and protects the value of the currency.",
+"s":0,
+"r":1
+},
+{
+"id":"cc8a1bdb4",
+"t":4,
+"q":"What is the difference between bilateral and multilateral trade?",
+"a":"Bilateral trade is the exchange of goods and services directly between two countries. Multilateral trade involves trade agreements and exchanges among three or more countries at once.",
+"w":"Bi means two, while multi means many.",
+"s":0,
+"r":1
+},
+{
+"id":"cdef73024",
+"t":4,
+"q":"A shop has current assets of 500,000 naira and current liabilities of 320,000 naira. What is its working capital?",
+"a":"Working capital = Current Assets - Current Liabilities. 500,000 - 320,000 = 180,000 naira.",
+"w":"Subtract short-term debts from short-term assets to see daily cash headroom.",
+"s":1,
+"r":1
+},
+{
+"id":"c1593e5c6",
+"t":1,
+"q":"A firm sells 100 units at 70 naira per unit, and its cost of goods sold is 5,000 naira. What is the gross profit?",
+"a":"Total Revenue = 100 x 70 = 7,000 naira. Gross Profit = Total Revenue - Cost of Goods Sold = 7,000 - 5,000 = 2,000 naira.",
+"w":"Always find total revenue first, then subtract cost of goods sold.",
+"s":1,
+"r":1
+},
+{
+"id":"cfa6e2e25",
+"t":1,
+"q":"Total output is 400 units sold at 40 per unit. What is the total revenue?",
+"a":"Total Revenue = Quantity x Price. 400 x 40 = 16,000.",
+"w":"Multiply 4 by 4 to get 16, then add the three zeros.",
+"s":1,
+"r":1
+},
+{
+"id":"c3f2c1eb9",
+"t":0,
+"q":"If 1 apple costs $15, how much will 4 apples cost?",
+"a":"Total Cost = Price per unit x Quantity. 15 x 4 = $60.",
+"w":"Multiplying 15 by 2 gives 30, and doubling 30 gives 60.",
+"s":1,
+"r":1
+},
+{
+"id":"cefec9857",
+"t":0,
+"q":"If 5 notebooks cost 15 naira, how much does 1 notebook cost?",
+"a":"Unit Price = Total Cost / Quantity. 15 / 5 = 3 naira.",
+"w":"Divide the total amount paid by the number of items bought.",
+"s":1,
+"r":1
+},
+{
+"id":"cb00927c5",
+"t":3,
+"q":"If consumption is 800 and income is 1,000, what is the average propensity to consume?",
+"a":"APC = Consumption / Income. 800 / 1,000 = 0.8 (or 80%).",
+"w":"Dividing by 1,000 simply moves the decimal point three places left.",
+"s":1,
+"r":1
+},
+{
+"id":"ccd3277a5",
+"t":0,
+"q":"What are the law of demand and the law of supply?",
+"a":"The law of demand says that when price rises, quantity demanded falls, all else being equal. The law of supply says that when price rises, quantity supplied rises, all else being equal.",
+"w":"Buyers prefer lower prices, while sellers prefer higher prices.",
+"s":0,
+"r":0
+},
+{
+"id":"cf70687a4",
+"t":0,
+"q":"What is price elasticity of demand?",
+"a":"Price elasticity of demand measures how strongly quantity demanded responds to a change in price. It is the percentage change in quantity demanded divided by the percentage change in price.",
+"w":"Necessities like salt are inelastic, while goods with many substitutes are elastic.",
+"s":0,
+"r":0
+},
+{
+"id":"cb2880ce6",
+"t":2,
+"q":"What is the difference between perfect competition and monopoly?",
+"a":"In perfect competition, many small firms sell identical products and no single firm can set the price. In a monopoly, one single firm controls the whole market and is a price maker.",
+"w":"Competition keeps prices close to cost, while monopoly power lets a firm raise prices.",
+"s":0,
+"r":0
+},
+{
+"id":"c66978a6c",
+"t":2,
+"q":"What is the difference between oligopoly and monopolistic competition?",
+"a":"In an oligopoly, a few large firms dominate the market and watch each other closely, like telecom providers. In monopolistic competition, many firms sell similar but slightly differentiated products, like restaurants or hair salons.",
+"w":"Oligopoly has high entry barriers and few firms; monopolistic competition has many firms and easy entry.",
+"s":0,
+"r":0
+},
+{
+"id":"cdf083dda",
+"t":3,
+"q":"What is inflation and what are its two main causes?",
+"a":"Inflation is a sustained rise in the general price level of goods and services over time. Its two main causes are demand-pull (too much spending chasing too few goods) and cost-push (higher production costs like fuel or wages).",
+"w":"Inflation reduces the purchasing power of every unit of currency.",
+"s":0,
+"r":0
+},
+{
+"id":"c71aabb00",
+"t":3,
+"q":"What are the main types of unemployment?",
+"a":"The main types are frictional (short-term job switching), structural (mismatch between workers' skills and available jobs), and cyclical (job losses caused by an economic recession).",
+"w":"Knowing the type helps governments pick the right fix, such as training or stimulus.",
+"s":0,
+"r":0
+},
+{
+"id":"c24096933",
+"t":3,
+"q":"What is the difference between fiscal policy and monetary policy?",
+"a":"Fiscal policy is the government's use of taxes and public spending to guide the economy. Monetary policy is the central bank's control of interest rates and the money supply.",
+"w":"The ministry of finance runs fiscal policy; the central bank runs monetary policy.",
+"s":0,
+"r":0
+},
+{
+"id":"ca63df11b",
+"t":4,
+"q":"What is comparative advantage in international trade?",
+"a":"A country has a comparative advantage when it can produce a good at a lower opportunity cost than another country. Even if one country is better at making everything, both gain by specializing and trading.",
+"w":"Trade works best when each country focuses on what it gives up least to make.",
+"s":0,
+"r":0
+},
+{
+"id":"c4d372529",
+"t":0,
+"q":"Price rises from 10 to 12, and quantity demanded falls from 100 to 80. What is the price elasticity of demand (ignore the minus sign)?",
+"a":"Percentage change in quantity = (100 - 80) / 100 = 20%. Percentage change in price = (12 - 10) / 10 = 20%. Elasticity = 20% / 20% = 1.",
+"w":"An elasticity of 1 is called unitary elastic.",
+"s":1,
+"r":0
+},
+{
+"id":"c4c381a5b",
+"t":1,
+"q":"A firm has fixed cost of 200 and variable cost of 600 to produce 40 units. What is the average cost per unit?",
+"a":"Total Cost = 200 + 600 = 800. Average Cost = Total Cost / Output = 800 / 40 = 20.",
+"w":"Add fixed and variable costs first to get total cost, then divide by output.",
+"s":1,
+"r":0
+},
+{
+"id":"c0609e645",
+"t":1,
+"q":"Total cost rises from 500 for 10 units to 620 for 12 units. What is the marginal cost per extra unit?",
+"a":"Change in Total Cost = 620 - 500 = 120. Change in Quantity = 12 - 10 = 2. Marginal Cost = 120 / 2 = 60.",
+"w":"Marginal cost is the extra cost divided by the extra units made.",
+"s":1,
+"r":0
+},
+{
+"id":"c5652ee66",
+"t":0,
+"q":"Demand is Qd = 100 - 2P and supply is Qs = 20 + 2P. What is the equilibrium price P?",
+"a":"Set Qd = Qs: 100 - 2P = 20 + 2P. Rearranging gives 80 = 4P, so P = 80 / 4 = 20.",
+"w":"Equilibrium is always found by setting quantity demanded equal to quantity supplied.",
+"s":1,
+"r":0
+},
+{
+"id":"c98f3c614",
+"t":3,
+"q":"Consumption is 500, investment is 150, government spending is 200, exports are 100, and imports are 50. What is GDP?",
+"a":"GDP = C + I + G + (X - M). 500 + 150 + 200 + (100 - 50) = 850 + 50 = 900.",
+"w":"Imports are subtracted because they were produced abroad, not at home.",
+"s":1,
+"r":0
+},
+{
+"id":"c9a6622c2",
+"t":3,
+"q":"The consumer price index rises from 200 last year to 220 this year. What is the inflation rate in percent?",
+"a":"Inflation Rate = ((New CPI - Old CPI) / Old CPI) x 100. ((220 - 200) / 200) x 100 = (20 / 200) x 100 = 10%.",
+"w":"Always divide the price change by the starting (old) index, not the new one.",
+"s":1,
+"r":0
+},
+{
+"id":"c9dbba800",
+"t":3,
+"q":"An economy has 180 employed people and 20 unemployed people actively seeking work. What is the unemployment rate in percent?",
+"a":"Labour Force = 180 + 20 = 200. Unemployment Rate = (20 / 200) x 100 = 10%.",
+"w":"Divide the unemployed by the total labour force (employed plus unemployed).",
+"s":1,
+"r":0
+}
+]
+}
