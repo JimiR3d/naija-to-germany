@@ -151,7 +151,9 @@ export function createApi({ db, googleId, owners, googleKeys, now = Date.now }: 
     const n = (pings.get(from) ?? 0) + 1;
     pings.set(from, n);
     const agent = request.headers.get('user-agent') ?? '';
-    if (!BOT.test(agent) && n <= PINGS_A_MINUTE) {
+    const session = body.first === true ? await sessionOf(request, on) : undefined;
+    // The owner's own phones and laptops, and automatic tests, are not visitors.
+    if (!BOT.test(agent) && n <= PINGS_A_MINUTE && body.mine !== true && !session?.owner) {
       if (id && (here.has(id) || here.size < HERE_MAX)) here.set(id, now());
       if (body.first === true && typeof body.page === 'string' && PAGES.includes(body.page)) {
         count('page', body.page);
@@ -165,7 +167,6 @@ export function createApi({ db, googleId, owners, googleKeys, now = Date.now }: 
       if (typeof body.stage === 'number' && [0, 1, 2, 3, 4, 5].includes(body.stage)) count('stage', String(body.stage));
     }
     await write(on);
-    const session = body.first === true ? await sessionOf(request, on) : undefined;
     return reply({ on: true, online: online(), ...(body.first === true && { google: googleId ?? null, me: session ? { id: session.person, name: session.name, owner: session.owner, updates: session.updates } : null }) });
   }
 
@@ -230,15 +231,17 @@ export function createApi({ db, googleId, owners, googleKeys, now = Date.now }: 
     await write(on, true);
     const days = [7, 30, 90].find((d) => String(d) === url.searchParams.get('days')) ?? 30;
     const since = `day > ${TODAY} - ${days}`;
-    const [daily, totals, people, joined, messages, emails] = await Promise.all([
+    const others = 'from guide.people p where p.id <> $1 and not exists (select 1 from guide.sessions s where s.person = p.id and s.owner)';
+    const [daily, totals, accounts, joined, people, messages, emails] = await Promise.all([
       on.query<{ day: string; kind: string; name: string; n: number }>(`select to_char(day, 'YYYY-MM-DD') as day, case kind when 'page' then 'page' else name end as name, kind, sum(n)::int as n from guide.daily where ${since} and kind in ('visitor', 'page') group by 1, 2, 3 order by 1`),
       on.query<{ kind: string; name: string; n: number }>(`select kind, name, sum(n)::int as n from guide.daily where ${since} and kind <> 'visitor' group by 1, 2 order by 3 desc, 2`),
-      on.query<{ n: number }>('select count(*)::int as n from guide.people'),
-      on.query<{ n: number }>(`select count(*)::int as n from guide.people where joined > ${TODAY} - ${days}`),
+      on.query<{ n: number }>(`select count(*)::int as n ${others}`, [session.person]),
+      on.query<{ n: number }>(`select count(*)::int as n ${others} and p.joined > ${TODAY} - ${days}`, [session.person]),
+      on.query<{ name: string; joined: string; updates: boolean }>(`select p.name, to_char(p.joined, 'YYYY-MM-DD') as joined, p.email is not null as updates ${others} order by p.joined desc, p.name limit 200`, [session.person]),
       on.query<{ id: string; kind: string; subject: string; body: string; sent: string }>(`select id, kind, subject, body, to_char(sent at time zone 'Africa/Lagos', 'YYYY-MM-DD') as sent from guide.messages order by id desc limit 100`),
       on.query<{ id: string; email: string; since: string }>(`select id, email, to_char(email_since, 'YYYY-MM-DD') as since from guide.people where email is not null order by email_since, email`),
     ]);
-    return reply({ days, today: today(), online: online(), accounts: people.rows[0]?.n ?? 0, joined: joined.rows[0]?.n ?? 0, daily: daily.rows, totals: totals.rows, messages: messages.rows, emails: emails.rows });
+    return reply({ days, today: today(), online: online(), accounts: accounts.rows[0]?.n ?? 0, joined: joined.rows[0]?.n ?? 0, people: people.rows, daily: daily.rows, totals: totals.rows, messages: messages.rows, emails: emails.rows });
   }
 
   const routes: Record<string, (request: Request, on: Db, url: URL) => Promise<Response>> = {
