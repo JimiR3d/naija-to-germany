@@ -88,11 +88,16 @@ GROUPS = [("need", "Everyone needs these", "For each one, bring one A4 black and
           ("late", "Close to the appointment", "Nothing to do yet if you are still waiting."),
           ("maybe", "Only if it applies to you", "Leave these if they aren’t about you.")]
 
+# also shown on the timeline page, under the date checker
+PASSED = ("The list has passed my date, but I got no email. What should I do?", "Count from the day you joined the waiting list, not the day you opened the account. Search your email and spam folder, then log in to the portal and look for a request there. The emails don’t arrive in exact date order, so a gap of a few days can be normal.\nIf it’s been longer, write to the consulate with the day you joined and your application number, and choose “Consulate General Lagos - Visa and Consular Section” on the form.\nIn June 2026, several members whose dates were skipped wrote in, and they got appointments by the end of the month. They had used the old booking system. Someone reported the same problem on the new portal in December, but not yet how it ended.",
+          "https://nigeria.diplo.de/ng-en/service/kontaktformular", "Write to the consulate")
+
 QA = [
     ("Is this an official site?", "No. It is a free, independent guide. The rules come from the consulate’s own pages and the rest comes from what people reported in two Telegram groups. If this app and the consulate disagree, follow the consulate."),
     ("What is the written test like?", "Members say it is about 9 short questions in 5 to 10 minutes, on the basics of your bachelor’s degree. Around 5 are theory and 3 or 4 are small sums. Most people are also asked for one course and the lecturer who taught it."),
     ("What if my degree isn’t in the list?", "Choose Another subject. You get the sums and general questions that people from many courses were asked, and you can change it any time under Your details."),
     ("Can an agent get me an earlier date?", "Members say no. The list goes by registration date. Be careful with anyone who asks for money to move you up."),
+    PASSED,
     ("Do I pay VFS before I submit, or at the appointment?", "Both, because there are two fees. Members say you pay the VFS service fee online, about ₦55,000, and upload the receipt before you submit. You pay the visa fee of €75, in naira, at the appointment."),
     ("My names don’t match. Is that a problem?", "It can be. Names and dates of birth should be the same on every paper. An affidavit can explain a name difference, and it is common."),
     ("My passport runs out soon. Should I renew it?", "The rule is at least 6 more months. A visa and residence permit can’t run past the passport, so a longer one saves you a renewal in Germany. Keep the old passport and bring both."),

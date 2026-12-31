@@ -38,7 +38,7 @@ write("subjects.js", f"window.SUBJECTS = {dumps(subs)};\nwindow.STAGES = {dumps(
 
 # ---- My visa ----
 SITE_LD = {"@context": "https://schema.org", "@type": "WebSite", "name": ui.BRAND, "url": ui.SITE + "/", "description": "Free guide to the German student visa for Nigerian applicants.", "inLanguage": "en", "license": "https://creativecommons.org/licenses/by-sa/4.0/"}
-fold = lambda q, x: f'<details class="fold"><summary><span>{e(q)}</span></summary><div class="in"><p>{e(x)}</p></div></details>'
+fold = lambda q, x, url="", label="": f'<details class="fold"><summary><span>{e(q)}</span></summary><div class="in">' + "".join(f"<p>{e(y)}</p>" for y in x.split("\n")) + (f'<a class="btn btn--small" href="{e(url)}" rel="noopener">{e(label)}</a>' if url else "") + "</div></details>"
 nums = {c["n"] for c in official["checklist"]}
 covered = {n for d in P.DOCS for n in (["1", "2", "3"] if d[1] == "1-3" else [d[1]] if d[1] else [])}
 assert nums == covered, f"papers list and the consulate's list differ: {nums ^ covered}"
@@ -55,7 +55,7 @@ body = f"""<div class="two"><section class="hero" id="hero"></section>
   <div id="t-papers" hidden><h2>Your papers</h2><p class="small" style="margin-top:4px">From the consulate’s sorting list (June 2026).</p><div class="nums mt" id="counts"></div><div id="docs" data-one></div></div>
   <div id="t-rem" hidden><div id="rembox"></div></div>
   <div id="t-help" hidden data-one><a class="go" href="notes.html"><span class="badge">{ui.icon("messages-square")}</span><span><b>Notes from the groups</b><span class="small">What {notes["messages"]:,} messages say, in short</span></span>{ui.icon("chevron-right")}</a>
-    <h2 class="mt2" style="margin-bottom:16px">Questions</h2>{"".join(fold(q, x) for q, x in P.QA)}
+    <h2 class="mt2" style="margin-bottom:16px">Questions</h2>{"".join(fold(*r) for r in P.QA)}
     <h2 class="mt2" style="margin-bottom:16px">How it all goes</h2><div class="card"><ol class="tl">{"".join(f'<li><b>{e(t)}</b><p class="small">{e(x)}</p></li>' for t, x in P.TIMELINE)}</ol></div>
     <h2 class="mt2" style="margin-bottom:16px">Good to know</h2>{"".join(fold(q, x) for q, x in P.WATCH)}
     <h2 class="mt2" style="margin-bottom:16px">Official pages</h2><div class="card"><ul class="list">{src}</ul><p class="small mt">Rules checked on {e(official["checked"])}. They can change, so look again before you act.</p></div></div>
@@ -134,7 +134,7 @@ rows = "".join(f'<tr><td>{month(m + "-01").split()[0]}</td><td>{e(who)}</td><td 
 body = f"""<h1>Lagos waiting list: who is being called now</h1>
 <p class="lead">For the regular German student visa in Lagos. The consulate doesn’t publish this, so it comes from dates people shared in two Telegram groups.</p>
 <section class="hero" style="margin-top:28px"><p class="small">Being called now: people who registered around</p><strong class="big" style="margin:6px 0 12px">{day(q1[1])}</strong><p>Reported on {day(q1[0])}. A month before, it was {day(q0[1])}.</p></section>
-<section><h2>When could it be your turn?</h2><div class="card stack mt" style="max-width:46rem"><label class="lab">The day you joined the waiting list <input class="field" type="date" id="reg"></label><p id="guess" aria-live="polite">Add your date to compare it with the list.</p></div></section>
+<section><h2>When could it be your turn?</h2><div class="card stack mt" style="max-width:46rem"><label class="lab">The day you joined the waiting list <input class="field" type="date" id="reg"></label><p id="guess" aria-live="polite">Add your date to compare it with the list.</p></div><div class="mt" style="max-width:46rem">{fold(*P.PASSED)}</div></section>
 <section><h2>How it moved in 2026</h2><p class="small" style="margin:4px 0 16px">Called means they were asked to update the application, or were given a date.</p><div class="card tbl"><table class="waits"><thead><tr><th>Called in</th><th>Had registered in</th><th>Months</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="small mt">Some months have only a few reports. PhD admissions, public scholarships and recent first-class graduates are in a separate category that usually moves faster.</p></section>
 <section><h2>What happens after they call you</h2><div class="card mt"><ol class="tl">{"".join(f'<li><b>{e(t)}</b><p class="small">{e(x)}</p></li>' for t, x in P.TIMELINE[3:])}</ol></div></section>
