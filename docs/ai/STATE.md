@@ -22,9 +22,14 @@
 - Branch `clearer-paper-rules` states five rules in full: who swears the declaration of age, what an obligation letter must show, what the portal asks for, where interviews happen, and insurance from 30. Type check, 15 of 15 server tests and 19 of 19 browser tests pass. Merged as PR 4 and published on 30 December from `8b97554`.
 - Nobody has signed in yet: 0 accounts.
 
-**New dates and VFS fees, 31 December 2026** (branch `new-dates-vfs-fees`, not published yet)
+**New dates and VFS fees, published on 31 December 2026** from `867d29d`
 - Queue now reaches 22 March 2026, reported on 30 December. The comparison starts from 26 November, so “a month before” stays true. Pace changed from 2.7 to 2.6 days a day.
 - The VFS service fee is paid online before submitting and the visa fee at the appointment. VFS sells its own courier envelope.
+- Checks: types pass, 15 of 15 server tests, 19 of 19 browser tests.
+
+**Passed date answer, 31 December 2026** (branch `passed-date-answer`, live once it's merged)
+- New answer for people whose date has passed without an email, under the date checker on the timeline page and in Help. It links to the consulate's contact form.
+- From the groups: dates skipped in June 2026 (old booking system, many solved on 30 June) and one report on the new portal from 18 December with no known ending.
 - Checks: types pass, 15 of 15 server tests, 19 of 19 browser tests.
 
 **Neutral wording, published on 30 December 2026** from `9dc105a`
