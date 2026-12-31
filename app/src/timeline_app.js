@@ -1,7 +1,7 @@
 // A careful guess for one registration date: the pace of the last six months, and a slow case of one day for each day.
 (() => {
-  const PACE = 2.7, nice = d => d.toLocaleDateString("en-GB", { month: "long", year: "numeric" }), box = $("reg");
-  // 2.7: between 22 June and 18 December 2026 the list moved from November 2024 to March 2026, 486 days in 179
+  const PACE = 2.6, nice = d => d.toLocaleDateString("en-GB", { month: "long", year: "numeric" }), box = $("reg");
+  // 2.6: between 22 June and 30 December 2026 the list moved from November 2024 to 22 March 2026, 498 days in 191
   function guess() {
     const v = box.value; if (!/^20[2-9]\d-/.test(v)) return;
     const gap = Math.round((new Date(v) - new Date(QUEUE.reached)) / DAY_MS), from = new Date(QUEUE.reported + "T12:00:00"), at = k => new Date(Math.max(Date.now(), from.getTime() + k * DAY_MS));

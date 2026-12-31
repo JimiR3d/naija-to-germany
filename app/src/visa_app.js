@@ -6,7 +6,7 @@
   function hero() {
     const q = D.queue, H = {
       0: ["You’re here", "Get your admission", "You need an admission letter before you can join the consulate’s waiting list."],
-      1: ["You’re here", "Join the waiting list", "The day you register is your place in the queue, so do it soon."],
+      1: ["You’re here", "Join the waiting list", "The day you join is your place in the queue, so do it soon."],
       2: ["The queue has reached", niceDate(q.reached), `That’s the registration date a member reported on ${niceDate(q.reported)}. ${!ME.reg ? "Add your own date to compare." : ME.reg <= q.reached ? `You registered on ${niceDate(ME.reg)}, so your email may already be there. Check your inbox and spam today.` : `You registered on ${niceDate(ME.reg)}, ${n(Math.round((new Date(ME.reg) - new Date(q.reached)) / DAY_MS), "day", "days")} later.`}`],
       3: ME.mail ? [`Email came ${niceDate(ME.mail)}`, 30 - -daysTo(ME.mail) > 0 ? `About ${n(30 + daysTo(ME.mail), "day", "days")} left` : "Check the portal today", "This counts 30 days from the email, which is what members usually report. The date in your portal is the one that counts."] : ["You’re here", "Edit and submit", "Members usually report about 30 days. Look up your real deadline in the portal today."],
       4: ME.appt && daysTo(ME.appt) >= 0 ? [`Appointment on ${niceDate(ME.appt)}`, daysTo(ME.appt) === 0 ? "It’s today" : n(daysTo(ME.appt), "day to go", "days to go"), daysTo(ME.appt) < 8 ? "Print everything, put the originals in order and sleep early." : "Get the papers ready and practise a few test questions every day."] : ["You’re here", "Get ready for the day", "Papers in order, originals with you, and the written test practised."],
@@ -58,7 +58,7 @@
     if (stage < 5) out.push({ t: "Check email and spam for the consulate", d: t0, h: "09:00", r: every, w: "Every day at 09:00" });
     if (stage === 1 || stage === 2) out.push({ t: "Log in to the consular portal", d: plus(t0, 7), h: "10:00", r: `RRULE:FREQ=WEEKLY;UNTIL=${until}T220000Z`, w: "Once a week at 10:00" });
     if (ME.mail) for (const [k, t] of [[1, "Consulate form: look up the real deadline and start"], [10, "Consulate form: are all new documents uploaded?"], [20, "Consulate form: submit this week"]]) out.push({ t, d: plus(ME.mail, k), h: "09:00" });
-    if (ME.appt) for (const [k, t] of [[-7, "Appointment in a week: certificates, prints, photo, envelope"], [-3, "Appointment in 3 days: mock test and check every original"], [-1, "Appointment tomorrow: pack everything, sleep early"]]) out.push({ t, d: plus(ME.appt, k), h: "09:00" });
+    if (ME.appt) for (const [k, t] of [[-7, "Appointment in a week: certificates, prints, photo"], [-3, "Appointment in 3 days: mock test and check every original"], [-1, "Appointment tomorrow: pack everything, sleep early"]]) out.push({ t, d: plus(ME.appt, k), h: "09:00" });
     return out.filter(x => x.r || x.d >= t0);
   }
   const gcal = x => "https://calendar.google.com/calendar/render?" + new URLSearchParams({ action: "TEMPLATE", text: x.t, dates: `${at(x.d, x.h)}/${at(x.d, x.h.slice(0, 3) + String(Math.min(59, +x.h.slice(3) + 15)).padStart(2, "0"))}`, ctz: "Africa/Lagos", ...(x.r ? { recur: x.r } : {}) });
