@@ -22,11 +22,16 @@
 - Branch `clearer-paper-rules` states five rules in full: who swears the declaration of age, what an obligation letter must show, what the portal asks for, where interviews happen, and insurance from 30. Type check, 15 of 15 server tests and 19 of 19 browser tests pass. Merged as PR 4 and published on 30 December from `8b97554`.
 - Nobody has signed in yet: 0 accounts.
 
-**Neutral wording, 30 December 2026** (not published yet)
+**New dates and VFS fees, 31 December 2026** (branch `new-dates-vfs-fees`, not published yet)
+- Queue now reaches 22 March 2026, reported on 30 December. The comparison starts from 26 November, so “a month before” stays true. Pace changed from 2.7 to 2.6 days a day.
+- The VFS service fee is paid online before submitting and the visa fee at the appointment. VFS sells its own courier envelope.
+- Checks: types pass, 15 of 15 server tests, 19 of 19 browser tests.
+
+**Neutral wording, published on 30 December 2026** from `9dc105a`
 - Pages speak for the guide and not for one person. Lesson examples use invented people. 57 recordings were made again, and the share picture is new.
 - The licence texts are on the site as `licences.txt`. A browser test fails if a page tells a story about its maker.
 - Type check, 15 of 15 server tests and 19 of 19 browser tests pass.
 
 **Not checked yet:** signing in with a real Google account (the owner's, then one that isn't in the Google project, which shows that the app is open to everybody), iPhone Safari on a real phone.
 
-**Known limits:** answers and lessons were written and checked by AI. Dates come from group members, and the newest is from 18 December 2026.
+**Known limits:** answers and lessons were written and checked by AI. Dates come from group members, and the newest is from 30 December 2026 (22 March 2026 registrations).

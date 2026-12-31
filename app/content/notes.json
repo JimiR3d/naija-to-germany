@@ -1,10 +1,10 @@
 {
-"checked": "2026-12-29",
+"checked": "2026-12-31",
 "messages": 55000, "from": "2022-03", "to": "2026-12",
-"queue": [["2026-11-17","2025-11-19"],["2026-11-26","2025-12-19"],["2026-12-03","2026-01-08"],["2026-12-08","2026-01-26"],["2026-12-12","2026-02-02"],["2026-12-16","2026-02-11"],["2026-12-18","2026-03-10"]],
+"queue": [["2026-11-26","2025-12-19"],["2026-12-03","2026-01-08"],["2026-12-08","2026-01-26"],["2026-12-12","2026-02-02"],["2026-12-16","2026-02-11"],["2026-12-18","2026-03-10"],["2026-12-22","2026-03-16"],["2026-12-30","2026-03-22"]],
 "waits": [["2026-01","Feb 2024",23],["2026-03","Apr to June 2024",22],["2026-05","Aug 2024",21],["2026-06","Sep to Nov 2024",20],["2026-07","Nov 2024 to Jan 2025",18],["2026-09","Apr to July 2025",16],["2026-11","Nov to Dec 2025",12],["2026-12","Jan to Mar 2026",10]],
 "topics": [
-{"id":"wait","icon":"clock","title":"The waiting list","short":"The day you register is your place in the queue.","points":[
+{"id":"wait","icon":"clock","title":"The waiting list","short":"The day you join the list is your place in the queue.","points":[
 ["m","In December 2026 the email was reaching people who had registered about 9 to 11 months earlier. In June 2026 people had waited around 20 months, so don’t plan around one number."],
 ["m","The portal asks for your admission letter and your blocked account confirmation, or the paper that says the account was opened, before you can join."],
 ["m","It writes to you every month to ask if you are still interested. People lost their place by not answering."],
