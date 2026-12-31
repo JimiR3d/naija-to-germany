@@ -27,7 +27,12 @@
 - The VFS service fee is paid online before submitting and the visa fee at the appointment. VFS sells its own courier envelope.
 - Checks: types pass, 15 of 15 server tests, 19 of 19 browser tests.
 
-**Passed date answer, 31 December 2026** (branch `passed-date-answer`, live once it's merged)
+**Who signed in, 31 December 2026** (branch `who-signed-in`, live once it's merged)
+- The numbers page lists the first name and joining day of everyone who signed in, without the owner. "Your data" on the About page says so.
+- Not counted any more: the owner (signed in, or on a browser where the owner has signed in once, kept as `mine-v1`) and browsers that say they are automatic (`navigator.webdriver`).
+- Two test runs on 30 December had counted as 18 visitors. They were taken out of `guide.daily`.
+
+**Passed date answer, published on 31 December 2026** from `eefa4c3`
 - New answer for people whose date has passed without an email, under the date checker on the timeline page and in Help. It links to the consulate's contact form.
 - From the groups: dates skipped in June 2026 (old booking system, many solved on 30 June) and one report on the new portal from 18 December with no known ending.
 - Checks: types pass, 15 of 15 server tests, 19 of 19 browser tests.

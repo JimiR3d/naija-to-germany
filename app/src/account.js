@@ -7,6 +7,7 @@ const Account = window.Account = (() => {
   const keep = () => st ? localStorage.setItem("sync-v1", JSON.stringify(st)) : localStorage.removeItem("sync-v1");
   const send = (method, path, body) => fetch("/api/" + path, { method, ...(body ? { headers: { "content-type": "application/json" }, body: JSON.stringify(body) } : {}) }).then(async r => ({ status: r.status, ...(await r.json().catch(() => ({}))) }));
   const beacon = body => navigator.sendBeacon?.("/api/ping", new Blob([JSON.stringify(body)], { type: "application/json" }));
+  const mine = () => navigator.webdriver || load("mine-v1", false);      // the owner's own phones and laptops, and automatic tests: not visitors
   const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
   // ---- joining two copies: nothing that was done on either phone gets lost ----
@@ -127,13 +128,13 @@ const Account = window.Account = (() => {
   const badge = n => { const b = $("online"); if (!b) return; b.hidden = !(n > 1); b.innerHTML = `<i></i>${n}<span class="vh"> people online</span>`; b.title = `${n} people online now`; };
   let gone = false;
   async function ping(first) {
-    const via = new URLSearchParams(location.search).get("via"), day = load("seen-v1", ""), body = { id, page: name };
+    const via = new URLSearchParams(location.search).get("via"), day = load("seen-v1", ""), body = { id, page: name, ...(mine() && { mine: true }) };
     if (first) {
       const outside = document.referrer && new URL(document.referrer).host !== location.host ? new URL(document.referrer).hostname : "";
       Object.assign(body, { first: true, from: via || outside }); if (day !== dayKey()) { body.visitor = day ? "back" : "new"; localStorage.setItem("seen-v1", JSON.stringify(dayKey())); }
       if (via) { const u = new URL(location); u.searchParams.delete("via"); history.replaceState(history.state, "", u); }
     }
-    try { const r = await send("POST", "ping", body); if (!r.on) return false; badge(r.online); if (first) { google = r.google; me = r.me; if (st && !me) state = "out"; if (st && me && st.who !== me.id) forget(); paint(); if (me && !st) { st = { who: me.id, rev: {}, dirty: {} }; keep(); } sync(); } return true; } catch { return null; }
+    try { const r = await send("POST", "ping", body); if (!r.on) return false; badge(r.online); if (first) { google = r.google; me = r.me; if (me?.owner) localStorage.setItem("mine-v1", "true"); if (st && !me) state = "out"; if (st && me && st.who !== me.id) forget(); paint(); if (me && !st) { st = { who: me.id, rev: {}, dirty: {} }; keep(); } sync(); } return true; } catch { return null; }
   }
   if (live) {
     const start = async () => { const on = await ping(true); document.body.dataset.server = on ? "on" : "off"; if (on) document.querySelectorAll(".if-on").forEach(x => { x.hidden = false; }); document.dispatchEvent(new Event("server")); if (on === false) return;
@@ -141,11 +142,11 @@ const Account = window.Account = (() => {
       addEventListener("pagehide", () => { gone = true; beacon({ id, bye: true }); }); addEventListener("pageshow", ev => { if (ev.persisted && gone) { gone = false; ping(false); } });
       let last = Date.now(); document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && Date.now() - last > 60000) { last = Date.now(); ping(false); sync(); } }); };
     setTimeout(start, 0);
-    if (location.hostname.endsWith("vercel.app")) { const s = document.createElement("script"); s.defer = true; s.src = "/_vercel/insights/script.js"; document.head.append(s); }
+    if (location.hostname.endsWith("vercel.app") && !mine()) { const s = document.createElement("script"); s.defer = true; s.src = "/_vercel/insights/script.js"; document.head.append(s); }
   }
   return {
     changed, paint, sync, joined, send,
-    chose: (subject, stage) => { if (live) beacon({ subject, stage }); },
+    chose: (subject, stage) => { if (live && !mine()) beacon({ subject, stage }); },
     wipe: async () => { if (me) { clearTimeout(timer); const r = await send("DELETE", "saves").catch(() => ({})); if (r.status !== 200) return false; st = { who: me.id, rev: {}, dirty: {} }; keep(); } return true; },
     get me() { return me; }, get google() { return google; },
   };

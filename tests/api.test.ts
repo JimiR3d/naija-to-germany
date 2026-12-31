@@ -104,6 +104,16 @@ test('visits are counted once a day as totals, and robots are not', async () => 
   const owner = browser(); await owner.login({ sub: '7', email: 'owner@gmail.com', email_verified: true }); const d = await owner.call('GET', 'numbers?days=7'); assert.deepEqual(d.daily.map((x: { name: string; n: number }) => [x.name, x.n]).sort(), [['new', 1], ['page', 2]]);
 });
 
+test('the owner sees who signed in, and is never counted as a visitor', async () => {
+  await db.exec('delete from guide.daily; delete from guide.people'); const ping = { page: 'index', first: true, visitor: 'new' }, claims = { sub: '7', given_name: 'Jo', email: 'owner@gmail.com', email_verified: true };
+  const ada = browser('10.1.0.1'), bola = browser('10.1.0.2'), phone = browser('10.1.0.3'), laptop = browser('10.1.0.4');
+  await ada.login({ sub: '20', given_name: 'Ada' }); const google = { sub: '21', given_name: 'Bola', email: 'bola@gmail.com', email_verified: true }; await bola.login(google); await db.exec("update guide.people set email = 'bola@gmail.com' where google_id = '21'");
+  await phone.login(claims); const before = (await ada.call('POST', 'ping', { ...ping, id: crypto.randomUUID() })).online;
+  assert.equal((await phone.call('POST', 'ping', { ...ping, id: crypto.randomUUID() })).online, before, 'signed in as the owner'); assert.equal((await laptop.call('POST', 'ping', { ...ping, id: crypto.randomUUID(), mine: true })).online, before, 'signed out on the owner\u2019s laptop'); await laptop.call('POST', 'ping', { mine: true, subject: 'law', stage: 1 });
+  const d = await phone.call('GET', 'numbers'); assert.deepEqual(d.daily.map((x: { name: string; n: number }) => [x.name, x.n]).sort(), [['new', 1], ['page', 1]]); assert.deepEqual(d.totals.filter((x: { kind: string }) => /subject|stage/.test(x.kind)), []);
+  assert.deepEqual([d.accounts, d.joined, d.people.map((x: { name: string; updates: boolean }) => [x.name, x.updates])], [2, 2, [['Ada', false], ['Bola', true]]]); assert.deepEqual(Object.keys(d.people[0]).sort(), ['joined', 'name', 'updates'], 'nothing else about them');
+});
+
 /** Plays visits against a clock we control. Remembers when the database was asked to write, and what. */
 function quietly(fail = () => false) {
   let clock = Date.UTC(2026, 11, 29, 6), total = 0; const writes: number[] = [];
