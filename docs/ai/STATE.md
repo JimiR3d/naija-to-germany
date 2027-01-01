@@ -27,7 +27,10 @@
 - The VFS service fee is paid online before submitting and the visa fee at the appointment. VFS sells its own courier envelope.
 - Checks: types pass, 15 of 15 server tests, 19 of 19 browser tests.
 
-**Who signed in, 31 December 2026** (branch `who-signed-in`, live once it's merged)
+**The groups are named, 1 January 2027** (branch `name-the-groups`)
+- Every page that uses reports from the two Telegram groups says which groups they are, and About thanks their admins.
+
+**Who signed in, published on 31 December 2026** from `ab69889`
 - The numbers page lists the first name and joining day of everyone who signed in, without the owner. "Your data" on the About page says so.
 - Not counted any more: the owner (signed in, or on a browser where the owner has signed in once, kept as `mine-v1`) and browsers that say they are automatic (`navigator.webdriver`).
 - Two test runs on 30 December had counted as 18 visitors. They were taken out of `guide.daily`.

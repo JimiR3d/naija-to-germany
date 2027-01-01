@@ -93,7 +93,7 @@ PASSED = ("The list has passed my date, but I got no email. What should I do?", 
           "https://nigeria.diplo.de/ng-en/service/kontaktformular", "Write to the consulate")
 
 QA = [
-    ("Is this an official site?", "No. It is a free, independent guide. The rules come from the consulate’s own pages and the rest comes from what people reported in two Telegram groups. If this app and the consulate disagree, follow the consulate."),
+    ("Is this an official site?", "No. It is a free, independent guide. The rules come from the consulate’s own pages and the rest comes from what people reported in two Telegram groups, “Nigerian Students and Experts in Germany” and “Study in Germany”. If this app and the consulate disagree, follow the consulate."),
     ("What is the written test like?", "Members say it is about 9 short questions in 5 to 10 minutes, on the basics of your bachelor’s degree. Around 5 are theory and 3 or 4 are small sums. Most people are also asked for one course and the lecturer who taught it."),
     ("What if my degree isn’t in the list?", "Choose Another subject. You get the sums and general questions that people from many courses were asked, and you can change it any time under Your details."),
     ("Can an agent get me an earlier date?", "Members say no. The list goes by registration date. Be careful with anyone who asks for money to move you up."),

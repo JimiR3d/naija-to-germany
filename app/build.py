@@ -121,7 +121,7 @@ def topic(t):
 q = notes["queue"]
 body = f"""<a class="back" href="index.html#help">{ui.icon("chevron-left")}My visa</a>
 <h1>Notes from the groups</h1>
-<p class="lead">These notes come from {notes["messages"]:,} messages in two Telegram groups for Nigerians going to Germany, from {month(notes["from"] + "-01")} to {month(notes["to"] + "-01")}.</p>
+<p class="lead">These notes come from {notes["messages"]:,} messages in two Telegram groups, “Nigerian Students and Experts in Germany” and “Study in Germany”, from {month(notes["from"] + "-01")} to {month(notes["to"] + "-01")}.</p>
 <p class="small mt">These are other people’s experiences, so some may be wrong or out of date. Lines marked Official come from the consulate’s own pages.</p>
 <section class="hero" style="margin-top:28px"><p class="small">The waiting list has reached</p><strong class="big" style="margin:6px 0 12px">{day(q[-1][1])}</strong><p>That is the registration date a member reported on {day(q[-1][0])}. A month before, it was {day(q[0][1])}.</p><a class="btn btn--white btn--small mt" href="timeline.html">See the timeline</a></section>
 <section style="margin-top:28px"><div class="folds" data-one>{"".join(map(topic, notes["topics"]))}</div></section>
@@ -132,7 +132,7 @@ write("notes.html", ui.page("notes.html", "German student visa in Lagos: what ap
 q0, q1 = q[0], q[-1]
 rows = "".join(f'<tr><td>{month(m + "-01").split()[0]}</td><td>{e(who)}</td><td class="wait"><b>{n}</b><i style="--w:{n / 24:.2f}"></i></td></tr>' for m, who, n in reversed(notes["waits"]))
 body = f"""<h1>Lagos waiting list: who is being called now</h1>
-<p class="lead">For the regular German student visa in Lagos. The consulate doesn’t publish this, so it comes from dates people shared in two Telegram groups.</p>
+<p class="lead">For the regular German student visa in Lagos. The consulate doesn’t publish this, so it comes from dates people shared in two Telegram groups, “Nigerian Students and Experts in Germany” and “Study in Germany”.</p>
 <section class="hero" style="margin-top:28px"><p class="small">Being called now: people who registered around</p><strong class="big" style="margin:6px 0 12px">{day(q1[1])}</strong><p>Reported on {day(q1[0])}. A month before, it was {day(q0[1])}.</p></section>
 <section><h2>When could it be your turn?</h2><div class="card stack mt" style="max-width:46rem"><label class="lab">The day you joined the waiting list <input class="field" type="date" id="reg"></label><p id="guess" aria-live="polite">Add your date to compare it with the list.</p></div><div class="mt" style="max-width:46rem">{fold(*P.PASSED)}</div></section>
 <section><h2>How it moved in 2026</h2><p class="small" style="margin:4px 0 16px">Called means they were asked to update the application, or were given a date.</p><div class="card tbl"><table class="waits"><thead><tr><th>Called in</th><th>Had registered in</th><th>Months</th></tr></thead><tbody>{rows}</tbody></table></div>
@@ -152,7 +152,7 @@ for s in subs:
 <h1>German student visa test: {e(s["label"])}</h1>
 <p class="lead">At the student visa appointment in Lagos you get a short written test on your bachelor’s subject. Members report about 9 questions in 5 to 10 minutes.</p>
 <p class="mt2"><a class="btn btn--main" href="../test.html?subject={s["id"]}">{ui.icon("play")}Practise with a timer</a></p>
-{f'<section><h2>Questions people reported</h2><p class="small" style="margin:4px 0 16px">From two Telegram groups, sometimes by people with a related degree. Tap one for the answer.</p><div class="folds" data-one>{qa(asked)}</div></section>' if asked else ""}
+{f'<section><h2>Questions people reported</h2><p class="small" style="margin:4px 0 16px">From two Telegram groups, “Nigerian Students and Experts in Germany” and “Study in Germany”, sometimes by people with a related degree. Tap one for the answer.</p><div class="folds" data-one>{qa(asked)}</div></section>' if asked else ""}
 <section><h2>{"More questions to expect" if asked else "Questions to expect"}</h2><p class="small" style="margin:4px 0 16px">{"" if asked else "Nobody has reported questions for this subject yet. "}These are likely ones on the basics of the degree.</p><div class="folds" data-one>{qa(likely)}</div></section>
 <section><p class="small">No lecturer has checked these answers, so compare them with your own notes. <a href="../about.html#tell">Report a mistake</a>.</p></section>"""
     write(name, ui.page(name, f"{s['label']}: German student visa test questions", f"Practice questions and answers for the German student visa written test in Lagos for {s['label']} graduates{', including ' + str(len(asked)) + ' that applicants reported' if len(asked) > 2 else ''}.", body, CORE, area="test", tab="test.html")); links.append((s["label"], name))

@@ -12,7 +12,7 @@ A free guide to the German student visa for Nigerians, from admission to the fir
 - **Waiting list timeline**: which registration dates are being called now, from dates applicants shared
 - **Visa test practice**: timed mock tests and questions with answers for 23 degrees, including questions applicants really got
 - **German from zero**: 72 short lessons with 4,286 recordings, quizzes and flashcards that come back when you're about to forget them
-- **Short notes** from 55,000 messages in two Telegram groups, with no names in them
+- **Short notes** from 55,000 messages in two Telegram groups, “Nigerian Students and Experts in Germany” and “Study in Germany”, with no members’ names in them
 
 It works without an account. If you sign in, your progress follows you to another phone.
 
