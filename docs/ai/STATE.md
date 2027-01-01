@@ -27,7 +27,7 @@
 - The VFS service fee is paid online before submitting and the visa fee at the appointment. VFS sells its own courier envelope.
 - Checks: types pass, 15 of 15 server tests, 19 of 19 browser tests.
 
-**The groups are named, 1 January 2027** (branch `name-the-groups`)
+**The groups are named, published on 1 January 2027** from `9aa9a8d`
 - Every page that uses reports from the two Telegram groups says which groups they are, and About thanks their admins.
 
 **Who signed in, published on 31 December 2026** from `ab69889`
@@ -45,6 +45,8 @@
 - The licence texts are on the site as `licences.txt`. A browser test fails if a page tells a story about its maker.
 - Type check, 15 of 15 server tests and 19 of 19 browser tests pass.
 
-**Not checked yet:** signing in with a real Google account (the owner's, then one that isn't in the Google project, which shows that the app is open to everybody), iPhone Safari on a real phone.
+**Signing in works for real accounts:** the owner and six other people had signed in by 2 January 2027.
+
+**Not checked yet:** iPhone Safari on a real phone.
 
 **Known limits:** answers and lessons were written and checked by AI. Dates come from group members, and the newest is from 30 December 2026 (22 March 2026 registrations).
